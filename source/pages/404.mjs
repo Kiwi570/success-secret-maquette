@@ -12,6 +12,7 @@ export default (c) => html`
       <h1 data-anime="lignes">${c.t('introuvable.titre')}</h1>
       <p class="intro masque-petit masque-ecran-tres-bas" data-anime>${c.t('introuvable.texte')}</p>
       <p data-anime>${c.lien('accueil', { classe: 'bouton', texte: c.t('introuvable.retour'), attrs: 'data-action-principale' })}</p>
+      <p class="liens-404 masque-petit masque-ecran-tres-bas">${c.t('introuvable.liens')} ${c.lien('bilans')} · ${c.lien('reserver')} · ${c.lien('contact')}</p>
       <p class="tete-info" data-info-cle>${c.t('commun.ecrire')} <span class="email-texte">${c.site.contact.email}</span></p>
     </div>
   </div>

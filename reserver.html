@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="fr" data-v="1">
+<html lang="fr" data-v="2">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -34,14 +34,14 @@ if (alt) location.replace(new URL(alt.href).pathname + location.search + locatio
 setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('secours'); }, 2000);
 })();</script>
 <link rel="preload" href="/assets/fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/css/socle.css?v=1">
-<link rel="stylesheet" href="/assets/css/site.css?v=1">
-<link rel="modulepreload" href="/assets/js/site.js?v=1">
-<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<link rel="stylesheet" href="/assets/css/socle.css?v=2">
+<link rel="stylesheet" href="/assets/css/site.css?v=2">
+<link rel="modulepreload" href="/assets/js/site.js?v=2">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=2">
 <script src="/assets/vendor/gsap.min.js" defer></script>
 <script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
 <script src="/assets/vendor/SplitText.min.js" defer></script>
-<script type="module" src="/assets/js/site.js?v=1"></script>
+<script type="module" src="/assets/js/site.js?v=2"></script>
 <meta name="theme-color" content="#0B0E2A">
 <link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
@@ -106,7 +106,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 </div>
 <main id="contenu" tabindex="-1">
 <section class="tete-plein" id="debut">
-  <figure class="media " data-fx="zoom" data-fx-force="8" style="--cadrage:58% 45%">
+  <figure class="media " data-fx="zoom" data-fx-force="8" style="--cadrage:70% 45%">
   <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/reserver-ouverture-mobile-640.webp 640w, /assets/images/reserver-ouverture-mobile-1080.webp 1080w" sizes="100vw">
     <img src="/assets/images/reserver-ouverture-1280.webp" srcset="/assets/images/reserver-ouverture-640.webp 640w, /assets/images/reserver-ouverture-1280.webp 1280w, /assets/images/reserver-ouverture-1920.webp 1920w, /assets/images/reserver-ouverture-2560.webp 2560w" sizes="100vw" alt="Un joueur en maillot Success Secret conduit le ballon sur le terrain" width="1280" height="720" fetchpriority="high" loading="eager" decoding="async">
   </picture>
@@ -115,63 +115,151 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
     <div>
       <p class="sur" data-anime>Réserver</p>
       <h1 data-anime="lignes">Votre prochaine <em>séance.</em></h1>
-      <p class="intro masque-ecran-bas masque-petit" data-anime>Séances à l&#39;unité, bilans, abonnements ou camps : choisissez, puis réservez en trois étapes.</p>
+      <p class="intro masque-ecran-bas masque-petit" data-anime>Séances, bilans, abonnements ou camps : touchez une offre, choisissez un créneau, laissez vos coordonnées.</p>
       <p class="actions" data-anime><a href="/reserver#reservation" class="bouton" data-libelle="Réserver" data-action-principale data-survol="magnetique">Commencer la réservation</a></p>
     </div>
     <p class="pastille" data-iris-centre="disque" data-info-cle><span>dès</span><strong data-prix>60 CHF</strong><span>la séance de groupe</span></p>
   </div>
 </section>
-<section class="section clair" id="offres">
-  <div class="conteneur">
-    <div class="onglets" role="tablist" aria-label="Choisir le type d&#39;offre">
-      <button type="button" role="tab" id="onglet-seances" aria-controls="panneau-seances" aria-selected="true">Séances et bilans</button>
-      <button type="button" role="tab" id="onglet-abos" aria-controls="panneau-abos" aria-selected="false">Abonnements</button>
-      <button type="button" role="tab" id="onglet-camps" aria-controls="panneau-camps" aria-selected="false">Camps 2027</button>
-    </div>
-    <div class="panneau-offre" id="panneau-seances" role="tabpanel" aria-labelledby="onglet-seances">
-      <h2 class="h2" data-anime="lignes">À l&#39;unité</h2>
-      <p class="intro">Une heure au Success Center ou sur le terrain.</p>
-      <ul class="offres" data-anime="cascade">
-        <li class="offre"><h3>Spécifique technique en groupe</h3><p class="offre-prix" data-prix>dès 60 CHF</p><p>1 h</p><a href="/reserver?offre=groupe#reservation" class="bouton" data-libelle="Réserver" data-choisir="groupe" aria-label="Choisir : Spécifique technique en groupe">Choisir</a></li><li class="offre"><h3>Spécifique technique individuel</h3><p class="offre-prix" data-prix>dès 100 CHF</p><p>durée selon la séance</p><a href="/reserver?offre=individuel#reservation" class="bouton" data-libelle="Réserver" data-choisir="individuel" aria-label="Choisir : Spécifique technique individuel">Choisir</a></li><li class="offre"><h3>Bilan postural</h3><p class="offre-prix" data-prix>150 CHF</p><p>1 h</p><a href="/reserver?offre=bilan-postural#reservation" class="bouton" data-libelle="Réserver" data-choisir="bilan-postural" aria-label="Choisir : Bilan postural">Choisir</a></li><li class="offre"><h3>Évaluation NeuroTracker</h3><p class="offre-prix" data-prix>80 CHF</p><p>1 h · sur demande</p><a href="/reserver?offre=bilan-neurotracker#reservation" class="bouton" data-libelle="Réserver" data-choisir="bilan-neurotracker" aria-label="Choisir : Évaluation NeuroTracker">Choisir</a></li><li class="offre"><h3>Évaluation Senaptec</h3><p class="offre-prix" data-prix>100 CHF</p><p>1 h</p><a href="/reserver?offre=senaptec#reservation" class="bouton" data-libelle="Réserver" data-choisir="senaptec" aria-label="Choisir : Évaluation Senaptec">Choisir</a></li><li class="offre"><h3>Conseils</h3><p class="offre-prix" data-prix>100 CHF</p><p>1 h · sur demande</p><a href="/reserver?offre=conseils#reservation" class="bouton" data-libelle="Réserver" data-choisir="conseils" aria-label="Choisir : Conseils">Choisir</a></li>
-      </ul>
-    </div>
-    <div class="panneau-offre" id="panneau-abos" role="tabpanel" aria-labelledby="onglet-abos">
-      <h2 class="h2" data-anime="lignes">Toute la saison</h2>
-      <p class="intro">Des formules mensuelles, avec un engagement de 6 ou 12 mois.</p>
-      <ul class="offres" style="grid-template-columns:repeat(auto-fit,minmax(220px,1fr))">
-        <li class="offre"><h3>Abo Starter</h3><p class="offre-prix" data-prix>199 CHF</p><p>par mois · engagement de 6 mois minimum</p><p>4 séances techniques spécifiques en groupe par mois</p><a href="/reserver?offre=abo-starter#reservation" class="bouton" data-libelle="Réserver" data-choisir="abo-starter" aria-label="Choisir : Abo Starter">Choisir</a></li><li class="offre offre--elite"><span class="badge" style="position:static;justify-self:start">Populaire</span><h3>Abo Élite</h3><p class="offre-prix" data-prix>299 CHF</p><p>par mois · engagement de 6 mois minimum</p><p>8 sessions techniques spécifiques en groupe par mois, et une première évaluation Senaptec sensori-cognitive offerte</p><a href="/reserver?offre=abo-elite#reservation" class="bouton" data-libelle="Réserver" data-choisir="abo-elite" aria-label="Choisir : Abo Élite">Choisir</a></li><li class="offre"><h3>Abo Senaptec</h3><p class="offre-prix" data-prix>98 CHF</p><p>par mois · engagement de 6 mois</p><p>4 séances par mois au Success Center, après une première évaluation</p><a href="/reserver?offre=abo-senaptec#reservation" class="bouton" data-libelle="Réserver" data-choisir="abo-senaptec" aria-label="Choisir : Abo Senaptec">Choisir</a></li><li class="offre"><h3>Abo NeuroTracker</h3><p class="offre-prix" data-prix>50 CHF</p><p>par mois · engagement de 12 mois</p><p>Entraînement cognitif suivi par un coach certifié, plus 15 CHF pour les lunettes 3D</p><a href="/reserver?offre=abo-neurotracker#reservation" class="bouton" data-libelle="Réserver" data-choisir="abo-neurotracker" aria-label="Choisir : Abo NeuroTracker">Choisir</a></li>
-      </ul>
-    </div>
-    <div class="panneau-offre" id="panneau-camps" role="tabpanel" aria-labelledby="onglet-camps">
-      <h2 class="h2" data-anime="lignes">Les camps 2027</h2>
-      <p class="intro">À Saint-Prex. Âges, horaires et programme communiqués à l&#39;inscription.</p>
-      <ul class="offres" style="grid-template-columns:repeat(auto-fit,minmax(260px,1fr))">
-        <li class="offre" data-camp="2027-02-08"><figure class="media " style="--cadrage:50% 50%;aspect-ratio:16/9">
-  <picture>
-    <img src="/assets/images/camp-hiver-1600.webp" srcset="/assets/images/camp-hiver-640.webp 640w, /assets/images/camp-hiver-1024.webp 1024w, /assets/images/camp-hiver-1600.webp 1600w" sizes="(max-width: 760px) 92vw, 40vw" alt="Jeunes joueurs et coachs d’un camp Success Secret" width="1600" height="1066" loading="lazy" decoding="async">
-  </picture>
-</figure><p class="camp-date"><span>Lundi 8 février 2027</span><span class="camp-compte" data-compte hidden></span></p><h3>SFC Winter Session 2027</h3><p>Saint-Prex · Affûte ton jeu et prépare-toi pour la suite. Tarif communiqué à l&#39;inscription.</p><a href="/reserver?offre=camp-winter#reservation" class="bouton" data-libelle="Réserver" data-choisir="camp-winter" aria-label="S'inscrire : SFC Winter Session 2027">S&#39;inscrire</a></li><li class="offre" data-camp="2027-04-05"><figure class="media " style="--cadrage:50% 50%;aspect-ratio:16/9">
-  <picture>
-    <img src="/assets/images/camp-printemps-1600.webp" srcset="/assets/images/camp-printemps-640.webp 640w, /assets/images/camp-printemps-1024.webp 1024w, /assets/images/camp-printemps-1600.webp 1600w" sizes="(max-width: 760px) 92vw, 40vw" alt="Jeunes joueurs et coachs d’un camp Success Secret" width="1600" height="1067" loading="lazy" decoding="async">
-  </picture>
-</figure><p class="camp-date"><span>Lundi 5 avril 2027</span><span class="camp-compte" data-compte hidden></span></p><h3>SFC Spring Session 2027</h3><p>Saint-Prex · Un coup de boost pour finir la saison en force. Tarif communiqué à l&#39;inscription.</p><a href="/reserver?offre=camp-spring#reservation" class="bouton" data-libelle="Réserver" data-choisir="camp-spring" aria-label="S'inscrire : SFC Spring Session 2027">S&#39;inscrire</a></li>
-      </ul>
-    </div>
-  </div>
-</section>
-<section class="section" id="reservation">
-  <div class="conteneur">
+<section class="section clair" id="reservation">
+  <div class="conteneur" id="offres">
     <p class="sur">Choix · Créneau · Coordonnées</p>
     <h2 class="h2" data-anime="lignes">Réserver en trois étapes</h2>
-    <p class="intro">Démonstration : les créneaux sont fictifs et rien n&#39;est envoyé.</p>
-    <div class="reservation" style="margin-top:32px">
+    <p class="intro" data-anime>Démonstration : les créneaux sont fictifs et rien n&#39;est envoyé.</p>
+    <div class="reservation" style="margin-top:28px">
       <form data-formulaire data-reservation action="#" method="post">
         <ol class="etapes-liste" aria-label="Étapes"><li>Choix</li><li>Créneau</li><li>Coordonnées</li></ol>
-        <fieldset class="etape">
+        <fieldset class="etape etape-offres">
           <legend>Choix</legend>
-          <div class="champ"><label for="r-offre">Ce que vous réservez</label>
-            <select id="r-offre" name="offre" required><option value="">·</option><optgroup label="Séances et bilans"><option value="groupe">Spécifique technique en groupe · dès 60 CHF</option><option value="individuel">Spécifique technique individuel · dès 100 CHF</option><option value="bilan-postural">Bilan postural · 150 CHF</option><option value="bilan-physique">Bilan physique · dès 40 CHF</option><option value="bilan-technique">Bilan technique · tarif sur demande</option><option value="bilan-tactique">Bilan tactique · tarif sur demande</option><option value="bilan-neurotracker">Évaluation NeuroTracker · 80 CHF</option><option value="senaptec">Évaluation Senaptec · 100 CHF</option><option value="bilan-personnalite">Bilan personnalité · sur demande</option><option value="conseils">Conseils · 100 CHF</option></optgroup><optgroup label="Abonnements"><option value="abo-starter">Abo Starter · 199 CHF par mois</option><option value="abo-elite">Abo Élite · 299 CHF par mois</option><option value="abo-senaptec">Abo Senaptec · 98 CHF par mois</option><option value="abo-neurotracker">Abo NeuroTracker · 50 CHF par mois</option></optgroup><optgroup label="Camps 2027"><option value="camp-winter">SFC Winter Session · 8 février 2027</option><option value="camp-spring">SFC Spring Session · 5 avril 2027</option></optgroup></select></div>
-          <div class="champ"><label for="r-categorie">Catégorie du joueur</label>
+          <p class="etape-aide">Touchez une offre : elle s&#39;ajoute à votre demande.</p>
+          <div class="onglets" role="tablist" aria-label="Choisir le type d&#39;offre">
+            <button type="button" role="tab" id="onglet-seances" aria-controls="panneau-seances" aria-selected="true">Séances et bilans</button>
+            <button type="button" role="tab" id="onglet-abos" aria-controls="panneau-abos" aria-selected="false">Abonnements</button>
+            <button type="button" role="tab" id="onglet-camps" aria-controls="panneau-camps" aria-selected="false">Camps 2027</button>
+          </div>
+          <div class="panneau-offre" id="panneau-seances" role="tabpanel" aria-labelledby="onglet-seances">
+            <ul class="offres-choix" data-anime="cascade">
+              <li><label class="offre-choix">
+    <input type="radio" name="offre" value="groupe" required>
+    <span class="offre-nom">Spécifique technique en groupe</span>
+    <span class="offre-prix" data-prix>dès 60 CHF</span>
+    <span class="offre-detail">1 h</span>
+    <span class="offre-coche" aria-hidden="true"></span>
+  </label></li><li><label class="offre-choix">
+    <input type="radio" name="offre" value="individuel" required>
+    <span class="offre-nom">Spécifique technique individuel</span>
+    <span class="offre-prix" data-prix>dès 100 CHF</span>
+    <span class="offre-detail">durée selon la séance</span>
+    <span class="offre-coche" aria-hidden="true"></span>
+  </label></li><li><label class="offre-choix">
+    <input type="radio" name="offre" value="bilan-postural" required>
+    <span class="offre-nom">Bilan postural</span>
+    <span class="offre-prix" data-prix>150 CHF</span>
+    <span class="offre-detail">1 h</span>
+    <span class="offre-coche" aria-hidden="true"></span>
+  </label></li><li><label class="offre-choix">
+    <input type="radio" name="offre" value="bilan-neurotracker" required>
+    <span class="offre-nom">Évaluation NeuroTracker</span>
+    <span class="offre-prix" data-prix>80 CHF</span>
+    <span class="offre-detail">1 h · sur demande</span>
+    <span class="offre-coche" aria-hidden="true"></span>
+  </label></li><li><label class="offre-choix">
+    <input type="radio" name="offre" value="senaptec" required>
+    <span class="offre-nom">Évaluation Senaptec</span>
+    <span class="offre-prix" data-prix>100 CHF</span>
+    <span class="offre-detail">1 h</span>
+    <span class="offre-coche" aria-hidden="true"></span>
+  </label></li><li><label class="offre-choix">
+    <input type="radio" name="offre" value="conseils" required>
+    <span class="offre-nom">Conseils</span>
+    <span class="offre-prix" data-prix>100 CHF</span>
+    <span class="offre-detail">1 h · sur demande</span>
+    <span class="offre-coche" aria-hidden="true"></span>
+  </label></li>
+              <li><label class="offre-choix">
+    <input type="radio" name="offre" value="bilan-physique" required>
+    <span class="offre-nom">Bilan physique</span>
+    <span class="offre-prix" data-prix>dès 40 CHF</span>
+    <span class="offre-detail">six tests, prix selon l’âge et le groupe</span>
+    <span class="offre-coche" aria-hidden="true"></span>
+  </label></li><li><label class="offre-choix">
+    <input type="radio" name="offre" value="bilan-technique" required>
+    <span class="offre-nom">Bilan technique</span>
+    <span class="offre-prix" data-prix>sur demande</span>
+    <span class="offre-detail">tests selon le poste</span>
+    <span class="offre-coche" aria-hidden="true"></span>
+  </label></li><li><label class="offre-choix">
+    <input type="radio" name="offre" value="bilan-tactique" required>
+    <span class="offre-nom">Bilan tactique</span>
+    <span class="offre-prix" data-prix>sur demande</span>
+    <span class="offre-detail">analyse vidéo des matchs</span>
+    <span class="offre-coche" aria-hidden="true"></span>
+  </label></li><li><label class="offre-choix">
+    <input type="radio" name="offre" value="bilan-personnalite" required>
+    <span class="offre-nom">Bilan personnalité</span>
+    <span class="offre-prix" data-prix>sur demande</span>
+    <span class="offre-detail">sixième rayon de la roue</span>
+    <span class="offre-coche" aria-hidden="true"></span>
+  </label></li>
+            </ul>
+          </div>
+          <div class="panneau-offre" id="panneau-abos" role="tabpanel" aria-labelledby="onglet-abos">
+            <ul class="offres-choix">
+              <li><label class="offre-choix">
+    <input type="radio" name="offre" value="abo-starter" required>
+    <span class="offre-nom">Abo Starter</span>
+    <span class="offre-prix" data-prix>199 CHF par mois</span>
+    <span class="offre-detail">4 séances techniques spécifiques en groupe par mois · engagement de 6 mois minimum</span>
+    <span class="offre-coche" aria-hidden="true"></span>
+  </label></li><li><label class="offre-choix offre--elite">
+    <input type="radio" name="offre" value="abo-elite" required>
+    <span class="offre-nom">Abo Élite</span>
+    <span class="offre-prix" data-prix>299 CHF par mois</span>
+    <span class="offre-detail">8 sessions techniques spécifiques en groupe par mois, et une première évaluation Senaptec sensori-cognitive offerte · engagement de 6 mois minimum</span>
+    <span class="offre-coche" aria-hidden="true"></span>
+  </label></li><li><label class="offre-choix">
+    <input type="radio" name="offre" value="abo-senaptec" required>
+    <span class="offre-nom">Abo Senaptec</span>
+    <span class="offre-prix" data-prix>98 CHF par mois</span>
+    <span class="offre-detail">4 séances par mois au Success Center, après une première évaluation · engagement de 6 mois</span>
+    <span class="offre-coche" aria-hidden="true"></span>
+  </label></li><li><label class="offre-choix">
+    <input type="radio" name="offre" value="abo-neurotracker" required>
+    <span class="offre-nom">Abo NeuroTracker</span>
+    <span class="offre-prix" data-prix>50 CHF par mois</span>
+    <span class="offre-detail">Entraînement cognitif suivi par un coach certifié, plus 15 CHF pour les lunettes 3D · engagement de 12 mois</span>
+    <span class="offre-coche" aria-hidden="true"></span>
+  </label></li>
+            </ul>
+          </div>
+          <div class="panneau-offre" id="panneau-camps" role="tabpanel" aria-labelledby="onglet-camps">
+            <ul class="offres-choix offres-choix--camps">
+              <li data-camp="2027-02-08"><label class="offre-choix">
+                <input type="radio" name="offre" value="camp-winter" required>
+                <figure class="media " style="--cadrage:50% 50%;aspect-ratio:16/9">
+  <picture>
+    <img src="/assets/images/camp-hiver-1600.webp" srcset="/assets/images/camp-hiver-640.webp 640w, /assets/images/camp-hiver-1024.webp 1024w, /assets/images/camp-hiver-1600.webp 1600w" sizes="(max-width: 760px) 92vw, 30vw" alt="Jeunes joueurs et coachs d’un camp Success Secret" width="1600" height="1066" loading="lazy" decoding="async">
+  </picture>
+</figure>
+                <span class="offre-nom">SFC Winter Session 2027</span>
+                <span class="offre-prix">Lundi 8 février 2027</span>
+                <span class="offre-detail">Saint-Prex · Tarif communiqué à l&#39;inscription <span class="camp-compte" data-compte hidden></span></span>
+                <span class="offre-coche" aria-hidden="true"></span>
+              </label></li><li data-camp="2027-04-05"><label class="offre-choix">
+                <input type="radio" name="offre" value="camp-spring" required>
+                <figure class="media " style="--cadrage:50% 50%;aspect-ratio:16/9">
+  <picture>
+    <img src="/assets/images/camp-printemps-1600.webp" srcset="/assets/images/camp-printemps-640.webp 640w, /assets/images/camp-printemps-1024.webp 1024w, /assets/images/camp-printemps-1600.webp 1600w" sizes="(max-width: 760px) 92vw, 30vw" alt="Jeunes joueurs et coachs d’un camp Success Secret" width="1600" height="1067" loading="lazy" decoding="async">
+  </picture>
+</figure>
+                <span class="offre-nom">SFC Spring Session 2027</span>
+                <span class="offre-prix">Lundi 5 avril 2027</span>
+                <span class="offre-detail">Saint-Prex · Tarif communiqué à l&#39;inscription <span class="camp-compte" data-compte hidden></span></span>
+                <span class="offre-coche" aria-hidden="true"></span>
+              </label></li>
+            </ul>
+          </div>
+          <div class="champ champ-categorie"><label for="r-categorie">Catégorie du joueur</label>
             <select id="r-categorie" name="categorie"><option value="kids">Kids, 10 à 15 ans</option><option value="junior" selected>Junior, 16 à 21 ans</option><option value="adultes">Adulte, plus de 21 ans</option></select></div>
           <p class="etape-nav"><button type="button" class="bouton" data-suivant>Continuer</button></p>
         </fieldset>
@@ -190,28 +278,29 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
           <div class="champ"><label for="r-email">E-mail</label><input id="r-email" name="email" type="email" autocomplete="email" required></div>
           <div class="champ"><label for="r-tel">Téléphone</label><input id="r-tel" name="tel" type="tel" autocomplete="tel"></div>
           <div class="champ"><label for="r-message">Club, poste, objectif (facultatif)</label><textarea id="r-message" name="message" rows="3"></textarea></div>
-          <p class="mention-donnees">Vos données servent seulement à répondre à votre demande. Politique de confidentialité (nLPD) : à compléter.</p>
+          <p class="mention-donnees">Vos données servent seulement à répondre à votre demande.</p>
           <p class="etape-nav"><button type="button" class="bouton bouton--contour" data-retour>Retour</button><button type="submit" class="bouton">Confirmer la demande</button></p>
-          <p data-message-envoi data-texte="Demande simulée : rien n&#39;a été envoyé. Sur le site final, l&#39;équipe vous confirmera le créneau par e-mail." tabindex="-1" hidden></p>
+          <p data-message-envoi data-texte="Démonstration : rien n&#39;a été envoyé. Sur le site final, l&#39;équipe confirme le créneau par e-mail." tabindex="-1" hidden></p>
         </fieldset>
       </form>
       <aside class="recap" data-recap data-vide="Choisissez une offre." aria-live="polite">
+        <div class="ticket" data-ticket data-grille="retour" aria-hidden="true">
+          <img class="ticket-tampon" src="/assets/images/logo.svg" alt="" width="40" height="52">
+          <p class="ticket-titre">Demande reçue</p>
+        </div>
         <h3>Votre demande</h3>
         <dl>
           <div><dt>Ce que vous réservez</dt><dd data-r="offre">Choisissez une offre.</dd></div>
           <div><dt>Catégorie du joueur</dt><dd data-r="categorie">Junior, 16 à 21 ans</dd></div>
           <div><dt>Créneau</dt><dd data-r="quand">·</dd></div>
         </dl>
+        <button type="button" class="lien-fleche recap-modifier" data-modifier hidden>Modifier</button>
       </aside>
     </div>
   </div>
 </section>
 </main>
 <footer class="pied" id="pied">
-  <div class="conteneur pied-haut">
-    <p class="pied-devise" aria-hidden="true">Believe in <em>success.</em></p>
-    <a href="/reserver" class="bouton" data-libelle="Réserver" aria-current="page">Réserver</a>
-  </div>
   <div class="conteneur pied-grille">
     <div>
       <p class="pied-marque"><img src="/assets/images/logo-clair.svg" alt="" width="22" height="28"><strong>Success Secret</strong></p>

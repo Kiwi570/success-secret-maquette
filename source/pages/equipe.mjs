@@ -28,7 +28,7 @@ export default (c) => {
 <section class="section clair" id="fondateurs">
   <div class="conteneur">
     <p class="sur">${c.t('equipe.fondateurs.sur')}</p>
-    <h2 class="h2" data-anime="lignes">${c.t('equipe.fondateurs.titre')}</h2>
+    <h2 class="h2 phrase" data-anime="lignes">${c.t('equipe.fondateurs.titre')}</h2>
     <ul class="fondateurs" data-anime="cascade">
       ${e.fondateurs.map((p) => html`<li class="fondateur">
         ${c.media({ nom: p.image, alt: p.nom, cadrage: '50% 30%', sizes: '(max-width: 860px) 150px, 30vw' })}

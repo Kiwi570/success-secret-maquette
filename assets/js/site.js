@@ -1,7 +1,7 @@
 /* Effets propres à Success Secret. Le socle gère l'ouverture, les transitions, l'en-tête, le menu, les boucles,
    les mesures et la bibliothèque d'effets. Chaque effet propre porte data-effet="nom-du-plan" dans les pages :
    spheres, roue, ballons, grille-tarifs, demo-neurotracker. */
-import { demarrer, boucle, etat, versObjet, quand, rafraichir } from './socle/index.js?v=1';
+import { demarrer, boucle, etat, versObjet, quand, rafraichir } from './socle/index.js?v=2';
 
 const gsap = window.gsap;
 const ST = window.ScrollTrigger;
@@ -76,7 +76,7 @@ function spheresPage() {
       t0 = t;
       dessinerSpheres(ctx, dims.w, dims.h, liste, {
         rotY: t * .12 + vx * .6, rotX: -.15 + vy * .4, ecart: 1 + defile * .9,
-        cx: hero ? (grand() ? .76 : .74) : .74, cy: hero ? (grand() ? .5 : .3) : .5, echelle: hero ? (grand() ? .4 : .3) : .38, etire: hero ? (grand() ? .62 : .75) : 1.1,
+        cx: hero ? (grand() ? .76 : .5) : .74, cy: hero ? (grand() ? .5 : .2) : .5, echelle: hero ? (grand() ? .4 : .26) : .38, etire: hero ? (grand() ? .62 : 1.5) : 1.1,
         allume: .5 + .5 * Math.sin(t * 1.6) ** 2, alpha: 1 - defile * .6,
       });
     });
@@ -109,37 +109,46 @@ function roues() {
     const segments = [...el.querySelectorAll('.roue-segment')];
     const scene = el.closest('[data-roue-scene]');
     const liste = scene ? [...scene.querySelectorAll('.roue-liste li')] : [];
-    const activer = (i) => {
-      segments.forEach((s, k) => { s.style.opacity = k === i ? 1 : .32; });
+    const choix = scene ? [...scene.querySelectorAll('[data-roue-i]')] : [];
+    const lien = scene ? scene.querySelector('[data-roue-lien]') : null;
+    const cles = ['postural', 'physique', 'technique', 'tactique', 'mental', 'personnalite'];
+    const manip = el.hasAttribute('data-roue-manip'), ancres = el.hasAttribute('data-roue-ancres');
+    const angle = (i) => 60 - 60 * i;
+    const segmentA = (r) => { const t = ((-r + 90) % 360 + 360) % 360; return Math.floor(t / 60) % 6; };
+    let actif = manip && !ancres ? 0 : -1, base = actif >= 0 ? angle(0) : 0, ext = 0, auto = 0, tire = null, bouge = 0;
+    const dessiner = () => { if (gsap) gsap.set(rot, { rotation: base + ext + auto, svgOrigin: '0 0' }); };
+    const allumer = (i) => {
+      segments.forEach((s, k) => { s.style.opacity = i < 0 || k === i ? 1 : .55; });
       liste.forEach((li, k) => li.classList.toggle('actif', k === i));
+      choix.forEach((b, k) => b.setAttribute('aria-pressed', String(k === i)));
+      if (lien && i >= 0) lien.setAttribute('href', `${lien.getAttribute('href').split('#')[0]}#${cles.at(i)}`);
     };
-    /* La flèche est à droite (3 h) : le segment i a son milieu à -90° + (i + .5) × 60°, il faut tourner de -(i + .5) × 60 + 90 degrés. */
-    const angle = (i) => 90 - (i + .5) * 60;
-    if (!gsap || !ST) { activer(0); return; }
-    if (scene && grand()) {
-      const etat0 = { p: 0 };
-      gsap.set(rot, { rotation: angle(0), svgOrigin: '0 0' });
-      activer(0);
-      gsap.to(etat0, {
-        p: 5, ease: 'none',
-        scrollTrigger: {
-          trigger: scene, start: 'top top', end: () => '+=' + innerHeight * 1.1, pin: true, scrub: .6, invalidateOnRefresh: true,
-          onUpdate: (s) => {
-            const p = s.progress * 5;
-            gsap.set(rot, { rotation: angle(0) - p * 60 });
-            activer(Math.min(5, Math.round(p)));
-          },
-        },
-      });
-    } else {
-      /* Téléphone, ou roue d'ouverture : elle tourne doucement toute seule et suit le défilement. */
-      gsap.set(rot, { svgOrigin: '0 0' });
-      activer(-1);
-      segments.forEach((s) => { s.style.opacity = 1; });
-      let ext = 0;
-      if (ST) ST.create({ trigger: el, start: 'top bottom', end: 'bottom top', onUpdate: (s) => { ext = (s.progress - .3) * 70; } });
-      boucle(el, (dt, t) => { gsap.set(rot, { rotation: Math.sin(t * .35) * 12 + ext }); });
-    }
+    const activer = (i, { aller: va = false } = {}) => {
+      actif = i;
+      const cible = angle(i), cur = base;
+      let d = ((cible - cur) % 360 + 540) % 360 - 180;
+      if (gsap) { const o = { v: cur }; gsap.to(o, { v: cur + d, duration: .7, ease: 'power3.out', onUpdate: () => { base = o.v; dessiner(); } }); } else { base = cible; }
+      allumer(i);
+      if (va && ancres) { const c = document.getElementById(cles.at(i)); if (c) setTimeout(() => c.scrollIntoView({ behavior: 'smooth', block: 'start' }), 350); }
+    };
+    if (!gsap) { allumer(actif); return; }
+    gsap.set(rot, { svgOrigin: '0 0' });
+    allumer(actif); dessiner();
+    if (ST) ST.create({ trigger: el, start: 'top bottom', end: 'bottom top', onUpdate: (s) => { ext = (s.progress - .5) * 40; dessiner(); } });
+    if (!manip) { boucle(el, (dt, t) => { auto = Math.sin(t * .35) * 12; dessiner(); }); return; }
+    if (ancres) boucle(el, (dt, t) => { if (!tire) { auto = Math.sin(t * .35) * 10; dessiner(); } });
+    choix.forEach((b) => b.addEventListener('click', () => activer(+b.dataset.roueI)));
+    const centre = () => { const r = el.getBoundingClientRect(); return [r.left + r.width / 2, r.top + r.height / 2]; };
+    const deg = (e, c) => Math.atan2(e.clientY - c[1], e.clientX - c[0]) * 180 / Math.PI;
+    el.addEventListener('pointerdown', (e) => { const c = centre(); tire = { c, a0: deg(e, c), b0: base, id: e.pointerId }; bouge = 0; el.classList.add('tire'); });
+    window.addEventListener('pointermove', (e) => { if (!tire || e.pointerId !== tire.id) return; const a = deg(e, tire.c); let d = a - tire.a0; d = ((d % 360) + 540) % 360 - 180; if (Math.abs(d) > 3) bouge = 1; if (bouge) { base = tire.b0 + d; tire.b0 = base; tire.a0 = a; dessiner(); } }, { passive: true });
+    window.addEventListener('pointerup', (e) => {
+      if (!tire || e.pointerId !== tire.id) return;
+      el.classList.remove('tire'); tire = null;
+      if (bouge) { activer(segmentA(base + ext + auto)); return; }
+      const seg = e.target.closest && e.target.closest('.roue-segment');
+      if (seg) activer(+seg.dataset.i, { aller: true });
+    });
   });
 }
 
@@ -156,6 +165,9 @@ function ballons() {
     points.forEach((p, i) => p.classList.toggle('plein', i < n * 40));
     const fin = 50 * n * 4 * 10;
     calc.textContent = calc.dataset.modele.replace('{n}', n);
+    const suite = bloc.querySelector('[data-ballons-suite]'), lienB = bloc.querySelector('[data-ballons-lien]');
+    if (suite) suite.textContent = suite.dataset['s' + n];
+    if (lienB) lienB.href = lienB.href.replace(/offre=[^&#]*/, `offre=${n === 1 ? 'abo-starter' : 'abo-elite'}`);
     if (!gsap || !animer) { total.textContent = fmt.format(fin).replace(/[  '’]/g, ' '); affiche = fin; return; }
     const o = { v: affiche };
     gsap.to(o, { v: fin, duration: .8, ease: 'power2.out', onUpdate: () => { total.textContent = fmt.format(Math.round(o.v)).replace(/[  '’]/g, ' '); }, onComplete: () => { affiche = fin; } });
@@ -206,66 +218,105 @@ function grilleTarifs() {
   maj();
 }
 
+function guides() {
+  document.querySelectorAll('[data-guide]').forEach((g) => {
+    const solo = JSON.parse(g.dataset.prixSolo), club = JSON.parse(g.dataset.prixClub);
+    const cartes = [...g.querySelectorAll('[data-reco]')];
+    const val = (n) => { const r = g.querySelector(`[data-q="${n}"] input:checked`); return r ? r.value : ''; };
+    let avant = '';
+    const maj = (anime) => {
+      const qui = val('qui'), age = val('age'), but = val('but');
+      const cle = but === 'camp' ? 'camp' : qui === 'club' ? 'club' : but;
+      cartes.forEach((c) => { const on = c.dataset.reco === cle; c.hidden = !on; if (on && anime && cle !== avant) { c.classList.remove('entre'); void c.offsetWidth; c.classList.add('entre'); } });
+      avant = cle;
+      const p = g.querySelector('[data-reco="point"] .guide-prix'); if (p) p.textContent = `${solo[age]} CHF en solo`;
+      const pc = g.querySelector('[data-reco="club"] .guide-prix'); if (pc) pc.textContent = `${club[age]} CHF par joueur`;
+      cartes.forEach((c) => { const a = c.querySelector('[data-guide-lien]'); if (!a || a.href.includes('/contact')) return; const u = new URL(a.href, location.href); u.searchParams.set('categorie', age); a.href = u.pathname + u.search + u.hash; });
+    };
+    g.addEventListener('change', () => maj(true));
+    maj(false);
+  });
+}
+
 /* ---------- Mini-jeu : suivez les trois sphères ---------- */
 function demo() {
-  const zone = document.querySelector('[data-demo]');
-  if (!zone) return;
-  const terrain = zone.querySelector('.demo-terrain'), etatTxt = zone.querySelector('[data-demo-etat]'), lancer = zone.querySelector('[data-demo-lancer]');
-  const boutons = [...zone.querySelectorAll('.demo-sphere')];
-  const T = zone.dataset;
-  let W = 0, H = 0, spheres = [], phase = 'attente', choisies = [], t0 = 0;
-  boutons.forEach((b) => { b.style.left = '0'; b.style.top = '0'; });
-  const mesurer = () => { W = terrain.clientWidth; H = terrain.clientHeight; };
-  mesurer(); new ResizeObserver(mesurer).observe(terrain);
-  const placer = () => spheres.forEach((s, i) => { boutons[i].style.transform = `translate(${s.x * W}px, ${s.y * H}px)`; });
-  const init = () => {
-    spheres = boutons.map((_, i) => ({ x: .15 + (i % 4) * .23, y: .3 + Math.floor(i / 4) * .38, bx: .15 + (i % 4) * .23, by: .3 + Math.floor(i / 4) * .38, vx: 0, vy: 0 }));
-    placer();
-  };
-  init();
-  const desactiver = (v) => boutons.forEach((b) => { b.setAttribute('aria-disabled', String(v)); b.tabIndex = v ? -1 : 0; });
-  desactiver(false);
-  boucle(terrain, (dt, t) => {
-    if (phase === 'attente' || phase === 'fin') {
-      if (phase === 'attente') { spheres.forEach((s, i) => { s.x = s.bx + Math.sin(t * .8 + i * 1.7) * .025; s.y = s.by + Math.cos(t * .7 + i) * .03; }); placer(); }
-      return;
-    }
-    if (phase !== 'mouvement') return;
-    const d = Math.min(dt, .05);
-    spheres.forEach((s) => {
-      s.x += s.vx * d; s.y += s.vy * d;
-      if (s.x < .1 || s.x > .9) { s.vx *= -1; s.x = Math.max(.1, Math.min(.9, s.x)); }
-      if (s.y < .16 || s.y > .9) { s.vy *= -1; s.y = Math.max(.16, Math.min(.9, s.y)); }
+  document.querySelectorAll('[data-demo]').forEach((zone) => {
+    const terrain = zone.querySelector('.demo-terrain'), etatTxt = zone.querySelector('[data-demo-etat]'), lancer = zone.querySelector('[data-demo-lancer]');
+    const chrono = zone.querySelector('[data-demo-chrono]'), suite = zone.querySelector('[data-demo-suite]');
+    const boutons = [...zone.querySelectorAll('.demo-sphere')];
+    const T = zone.dataset;
+    const VITESSE = { 1: .26, 2: .4, 3: .58 };
+    let W = 0, H = 0, spheres = [], phase = 'attente', choisies = [], t0 = 0;
+    if (suite) suite.classList.add('cache');
+    boutons.forEach((b) => { b.style.left = '0'; b.style.top = '0'; });
+    const mesurer = () => { W = terrain.clientWidth; H = terrain.clientHeight; };
+    mesurer(); new ResizeObserver(mesurer).observe(terrain);
+    const placer = () => spheres.forEach((s, i) => { boutons[i].style.transform = `translate(${s.x * W}px, ${s.y * H}px)`; });
+    const init = () => {
+      spheres = boutons.map((_, i) => ({ x: .15 + (i % 4) * .23, y: .3 + Math.floor(i / 4) * .38, bx: .15 + (i % 4) * .23, by: .3 + Math.floor(i / 4) * .38, vx: 0, vy: 0 }));
+      placer();
+    };
+    init();
+    const desactiver = (v) => boutons.forEach((b) => { b.setAttribute('aria-disabled', String(v)); b.tabIndex = v ? -1 : 0; });
+    desactiver(false);
+    const niveau = () => { const r = zone.querySelector('.demo-niveaux input:checked'); return r ? r.value : '1'; };
+    boucle(terrain, (dt, t) => {
+      if (phase === 'attente') { spheres.forEach((s, i) => { s.x = s.bx + Math.sin(t * .8 + i * 1.7) * .025; s.y = s.by + Math.cos(t * .7 + i) * .03; }); placer(); return; }
+      if (phase !== 'mouvement') return;
+      const d = Math.min(dt, .05);
+      spheres.forEach((s) => {
+        s.x += s.vx * d; s.y += s.vy * d;
+        if (s.x < .1 || s.x > .9) { s.vx *= -1; s.x = Math.max(.1, Math.min(.9, s.x)); }
+        if (s.y < .16 || s.y > .9) { s.vy *= -1; s.y = Math.max(.16, Math.min(.9, s.y)); }
+      });
+      /* Les sphères rebondissent l'une sur l'autre : jamais superposées, toujours touchables. */
+      const min = 52;
+      for (let i = 0; i < spheres.length; i++) for (let k = i + 1; k < spheres.length; k++) {
+        const a = spheres[i], b = spheres[k];
+        const dx = (b.x - a.x) * W, dy = (b.y - a.y) * H, dist = Math.hypot(dx, dy) || 1;
+        if (dist >= min) continue;
+        const nx = dx / dist, ny = dy / dist, pousse = (min - dist) / 2;
+        a.x -= nx * pousse / W; a.y -= ny * pousse / H; b.x += nx * pousse / W; b.y += ny * pousse / H;
+        const va = a.vx * W * nx + a.vy * H * ny, vb = b.vx * W * nx + b.vy * H * ny;
+        if (va - vb <= 0) continue;
+        const d = vb - va;
+        a.vx += d * nx / W; a.vy += d * ny / H; b.vx -= d * nx / W; b.vy -= d * ny / H;
+      }
+      placer();
+      const reste = Math.max(0, 5.2 - (performance.now() - t0) / 1000);
+      if (chrono) chrono.textContent = `${reste.toFixed(1).replace('.', ',')} s`;
+      if (reste <= 0) { phase = 'choix'; if (chrono) chrono.textContent = ''; etatTxt.textContent = T.trouver; desactiver(false); boutons.at(0).focus({ preventScroll: true }); }
     });
-    placer();
-    if (performance.now() - t0 > 5200) { phase = 'choix'; etatTxt.textContent = T.trouver; desactiver(false); boutons[0].focus({ preventScroll: true }); }
+    lancer.addEventListener('click', () => {
+      init(); choisies = [];
+      boutons.forEach((b) => b.classList.remove('cible', 'choisie', 'juste', 'faux'));
+      const cibles = [0, 1, 2, 3, 4, 5, 6, 7].sort(() => Math.random() - .5).slice(0, 3);
+      cibles.forEach((i) => boutons.at(i).classList.add('cible'));
+      zone.dataset.cibles = cibles.join(',');
+      lancer.hidden = true; phase = 'memoire'; etatTxt.textContent = T.consigne; desactiver(true);
+      const v = VITESSE[niveau()] || .3;
+      setTimeout(() => {
+        boutons.forEach((b) => b.classList.remove('cible'));
+        spheres.forEach((s) => { const a = Math.random() * Math.PI * 2, w = v * (.85 + Math.random() * .3); s.vx = Math.cos(a) * w; s.vy = Math.sin(a) * w; });
+        phase = 'mouvement'; etatTxt.textContent = T.suivre; t0 = performance.now();
+      }, 1600);
+    });
+    boutons.forEach((b, i) => b.addEventListener('click', () => {
+      if (phase === 'attente' || phase === 'fin') { lancer.click(); return; }
+      if (phase !== 'choix' || choisies.includes(i)) return;
+      choisies.push(i); b.classList.add('choisie');
+      if (choisies.length === 3) {
+        const cibles = zone.dataset.cibles.split(',').map(Number);
+        const bons = choisies.filter((k) => cibles.includes(k)).length;
+        boutons.forEach((x, k) => { if (cibles.includes(k)) x.classList.add('juste'); else if (choisies.includes(k)) x.classList.add('faux'); });
+        const nom = zone.querySelector('.demo-niveaux input:checked + span');
+        etatTxt.textContent = `${T.resultat.replace('{n}', bons)}${nom ? ` · ${nom.textContent}` : ''}`;
+        phase = 'fin';
+        lancer.textContent = T.relancer; lancer.hidden = false;
+        if (suite) { suite.classList.remove('cache'); suite.classList.add('montre'); }
+      }
+    }));
   });
-  lancer.addEventListener('click', () => {
-    init(); choisies = [];
-    boutons.forEach((b) => b.classList.remove('cible', 'choisie', 'juste', 'faux'));
-    const cibles = [0, 1, 2, 3, 4, 5, 6, 7].sort(() => Math.random() - .5).slice(0, 3);
-    cibles.forEach((i) => boutons[i].classList.add('cible'));
-    zone.dataset.cibles = cibles.join(',');
-    lancer.hidden = true; phase = 'memoire'; etatTxt.textContent = T.consigne; desactiver(true);
-    setTimeout(() => {
-      boutons.forEach((b) => b.classList.remove('cible'));
-      spheres.forEach((s) => { const a = Math.random() * Math.PI * 2, v = .32 + Math.random() * .12; s.vx = Math.cos(a) * v; s.vy = Math.sin(a) * v; });
-      phase = 'mouvement'; etatTxt.textContent = T.suivre; t0 = performance.now();
-    }, 1600);
-  });
-  boutons.forEach((b, i) => b.addEventListener('click', () => {
-    if (phase === 'attente' || phase === 'fin') { lancer.click(); return; }
-    if (phase !== 'choix' || choisies.includes(i)) return;
-    choisies.push(i); b.classList.add('choisie');
-    if (choisies.length === 3) {
-      const cibles = zone.dataset.cibles.split(',').map(Number);
-      const bons = choisies.filter((k) => cibles.includes(k)).length;
-      boutons.forEach((x, k) => { if (cibles.includes(k)) x.classList.add('juste'); else if (choisies.includes(k)) x.classList.add('faux'); });
-      etatTxt.textContent = T.resultat.replace('{n}', bons);
-      phase = 'fin';
-      lancer.textContent = T.relancer; lancer.hidden = false;
-    }
-  }));
 }
 
 /* ---------- Réserver : onglets, étapes, récapitulatif ---------- */
@@ -281,58 +332,67 @@ function onglets() {
   tabs.forEach((t, i) => {
     t.addEventListener('click', () => montrer(t));
     t.addEventListener('keydown', (e) => {
-      if (e.key === 'ArrowRight' || e.key === 'ArrowLeft') { e.preventDefault(); montrer(tabs[(i + (e.key === 'ArrowRight' ? 1 : tabs.length - 1)) % tabs.length], true); }
+      if (e.key === 'ArrowRight' || e.key === 'ArrowLeft') { e.preventDefault(); montrer(tabs.at((i + (e.key === 'ArrowRight' ? 1 : tabs.length - 1)) % tabs.length), true); }
     });
   });
-  const offre = new URLSearchParams(location.search).get('offre') || '';
-  const depart = offre.startsWith('abo') ? 1 : offre.startsWith('camp') ? 2 : 0;
-  montrer(tabs[depart]);
+  const coche = document.querySelector('[name="offre"]:checked');
+  const panneau = coche ? coche.closest('[role="tabpanel"]') : null;
+  montrer(tabs.find((t) => panneau && t.getAttribute('aria-controls') === panneau.id) || tabs.at(0));
 }
 
 function reservation() {
   const f = document.querySelector('[data-reservation]');
   if (!f) return;
   const etapes = [...f.querySelectorAll('.etape')], reperes = [...f.querySelectorAll('.etapes-liste li')];
-  const recap = document.querySelector('[data-recap]');
+  const recap = document.querySelector('[data-recap]'), modifier = recap ? recap.querySelector('[data-modifier]') : null;
   let cur = 0;
   const aller = (i, focus = true) => {
     cur = i;
     etapes.forEach((e, k) => e.classList.toggle('active', k === i));
     reperes.forEach((r, k) => (k === i ? r.setAttribute('aria-current', 'step') : r.removeAttribute('aria-current')));
-    const leg = etapes[i].querySelector('legend'); if (leg && focus) { leg.tabIndex = -1; leg.focus({ preventScroll: true }); }
+    if (modifier) modifier.hidden = i === 0 || !f.querySelector('[name="offre"]:checked');
+    const leg = etapes.at(i).querySelector('legend'); if (leg && focus) { leg.tabIndex = -1; leg.focus({ preventScroll: true }); }
     rafraichir && rafraichir();
   };
   const valide = (i) => {
-    const champs = [...etapes[i].querySelectorAll('[required]')];
+    const champs = [...etapes.at(i).querySelectorAll('[required]')];
     const vide = champs.find((c) => (c.type === 'radio' ? !f.querySelector(`[name="${c.name}"]:checked`) : !c.value.trim()));
-    if (vide) { vide.focus(); vide.setAttribute('aria-invalid', 'true'); return false; }
+    if (vide) { vide.focus(); if (vide.type !== 'radio') vide.setAttribute('aria-invalid', 'true'); return false; }
     return true;
   };
   f.querySelectorAll('[data-suivant]').forEach((b) => b.addEventListener('click', () => { if (valide(cur)) aller(Math.min(etapes.length - 1, cur + 1)); }));
   f.querySelectorAll('[data-retour]').forEach((b) => b.addEventListener('click', () => aller(Math.max(0, cur - 1))));
+  if (modifier) modifier.addEventListener('click', () => aller(0));
+  const texteOffre = () => {
+    const r = f.querySelector('[name="offre"]:checked'); if (!r) return '';
+    const l = r.closest('label');
+    return [l.querySelector('.offre-nom'), l.querySelector('.offre-prix')].filter(Boolean).map((x) => x.textContent.trim()).join(' · ');
+  };
   const majRecap = () => {
     if (!recap) return;
-    const sel = f.querySelector('[name="offre"]');
-    const o = sel.options[sel.selectedIndex];
-    recap.querySelector('[data-r="offre"]').textContent = o && o.value ? o.textContent : recap.dataset.vide;
+    recap.querySelector('[data-r="offre"]').textContent = texteOffre() || recap.dataset.vide;
     const cat = f.querySelector('[name="categorie"]');
     recap.querySelector('[data-r="categorie"]').textContent = cat.options[cat.selectedIndex].textContent;
     const j = f.querySelector('[name="jour"]'), cr = f.querySelector('[name="creneau"]:checked');
     recap.querySelector('[data-r="quand"]').textContent = [j.value ? j.options[j.selectedIndex].textContent : '', cr ? cr.value : ''].filter(Boolean).join(' · ') || '·';
   };
-  f.addEventListener('change', majRecap); f.addEventListener('input', majRecap);
-  /* Les boutons « Choisir » des offres préremplissent le formulaire sans recharger. */
-  document.querySelectorAll('[data-choisir]').forEach((a) => a.addEventListener('click', () => {
-    const sel = f.querySelector('[name="offre"]'); sel.value = a.dataset.choisir; majRecap(); aller(0, false);
-  }));
-  /* Jours fictifs : les 6 prochains jours ouvrables à partir d'aujourd'hui. */
+  f.addEventListener('change', (e) => {
+    majRecap();
+    if (e.target.name === 'offre' && cur === 0) setTimeout(() => aller(1, false), 320);
+  });
+  f.addEventListener('input', majRecap);
+  /* Jours fictifs : les 6 prochains jours ouvrables. */
   const jours = f.querySelector('[name="jour"]');
   const fmt = new Intl.DateTimeFormat('fr-CH', { weekday: 'long', day: 'numeric', month: 'long', timeZone: 'Europe/Zurich' });
   const d = new Date(); let ajoutes = 0;
   jours.querySelectorAll('option[data-auto]').forEach((o) => o.remove());
   while (ajoutes < 6) { d.setDate(d.getDate() + 1); if (d.getDay() === 0) continue; const o = new Option(fmt.format(d), d.toISOString().slice(0, 10)); o.dataset.auto = ''; jours.add(o); ajoutes++; }
-  aller(0, false); majRecap();
-  setTimeout(majRecap, 50);
+  /* Ticket « Demande reçue » quand le formulaire simulé confirme l'envoi. */
+  const msg = f.querySelector('[data-message-envoi]');
+  if (msg && recap) new MutationObserver(() => { if (!msg.hidden) recap.classList.add('recu'); }).observe(msg, { attributes: true, attributeFilter: ['hidden'] });
+  /* Offre déjà choisie depuis un bouton d'une autre page : on arrive au créneau. */
+  setTimeout(() => { majRecap(); aller(f.querySelector('[name="offre"]:checked') ? 1 : 0, false); }, 30);
+  aller(0, false);
 }
 
 /* ---------- Démarrage ---------- */
@@ -343,6 +403,7 @@ demarrer({
     ballons();
     camps();
     grilleTarifs();
+    guides();
     demo();
     onglets();
     reservation();

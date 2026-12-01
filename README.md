@@ -23,7 +23,7 @@ Pages du site actuel non reprises en v1 (disponibles en v2) : Camps (page à par
 
 **Mentions et légal**
 - Mentions légales : raison sociale (Success Secret Sàrl ?), adresse du siège, numéro IDE (CHE-183.303.450 d'après un registre tiers, à vérifier), responsable de la publication. **À compléter.**
-- Politique de confidentialité (nLPD suisse, et RGPD pour les visiteurs de l'UE) : données recueillies par les formulaires, finalité, durée, droits. **À compléter.**
+- Politique de confidentialité (nLPD suisse, et RGPD pour les visiteurs de l'UE) : données recueillies par les formulaires, finalité, durée, droits. **À compléter.** En v2, la phrase « Politique de confidentialité : à compléter » est retirée des formulaires (Réserver, Contact) ; le lien reste à ajouter avec le texte, et le pied de page le signale toujours.
 - Hébergeur : Vercel Inc., 440 N Barranca Ave #4133, Covina, CA 91723, États-Unis (adresse à vérifier sur vercel.com au moment de la mise en ligne).
 - Assurances et qualifications à afficher (certification des coachs NeuroTracker, diplômes) : **à compléter.**
 - Crédits : photos du site actuel (photographe à créditer : **à compléter**) ; 4 images marquées « Illustration générée » (terrain de nuit, ballon de la 404, analyse vidéo du bilan tactique), créées par IA : garder la mention sur le site final.

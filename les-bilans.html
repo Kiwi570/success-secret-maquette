@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="fr" data-v="1">
+<html lang="fr" data-v="2">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -34,14 +34,14 @@ if (alt) location.replace(new URL(alt.href).pathname + location.search + locatio
 setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('secours'); }, 2000);
 })();</script>
 <link rel="preload" href="/assets/fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/css/socle.css?v=1">
-<link rel="stylesheet" href="/assets/css/site.css?v=1">
-<link rel="modulepreload" href="/assets/js/site.js?v=1">
-<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<link rel="stylesheet" href="/assets/css/socle.css?v=2">
+<link rel="stylesheet" href="/assets/css/site.css?v=2">
+<link rel="modulepreload" href="/assets/js/site.js?v=2">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=2">
 <script src="/assets/vendor/gsap.min.js" defer></script>
 <script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
 <script src="/assets/vendor/SplitText.min.js" defer></script>
-<script type="module" src="/assets/js/site.js?v=1"></script>
+<script type="module" src="/assets/js/site.js?v=2"></script>
 <meta name="theme-color" content="#0B0E2A">
 <link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
@@ -115,14 +115,18 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
       <p class="tete-info" data-info-cle>Bilan postural : 1 h, 150 CHF</p>
     </div>
   </div>
-  <div class="roue" data-effet="roue">
+  <div class="roue" data-effet="roue" data-roue-manip data-roue-ancres data-grille="manipuler">
   <svg viewBox="-215 -215 430 430" aria-hidden="true" focusable="false">
     <defs><path id="arc-bilans-0" d="M0.57 -158.00 A158 158 0 0 1 136.55 -79.49"/><path id="arc-bilans-1" d="M137.12 -78.51 A158 158 0 0 1 137.12 78.51"/><path id="arc-bilans-2" d="M0.57 158.00 A158 158 0 0 0 136.55 79.49"/><path id="arc-bilans-3" d="M-136.55 79.49 A158 158 0 0 0 -0.57 158.00"/><path id="arc-bilans-4" d="M-137.12 78.51 A158 158 0 0 1 -137.12 -78.51"/><path id="arc-bilans-5" d="M-136.55 -79.49 A158 158 0 0 1 -0.57 -158.00"/></defs>
     <g class="roue-rotation"><g class="roue-segment" data-i="0"><path d="M2.40 -199.99 A200 200 0 0 1 171.99 -102.07 L110.08 -65.33 A128 128 0 0 0 1.54 -127.99 Z" fill="#FF6B00"/><text class="roue-texte" text-anchor="middle" dy="0"><textPath href="#arc-bilans-0" startOffset="50%">POSTURAL</textPath></text></g><g class="roue-segment" data-i="1"><path d="M174.39 -97.91 A200 200 0 0 1 174.39 97.91 L111.61 62.67 A128 128 0 0 0 111.61 -62.67 Z" fill="#E8365D"/><text class="roue-texte" text-anchor="middle" dy="0"><textPath href="#arc-bilans-1" startOffset="50%">PHYSIQUE</textPath></text></g><g class="roue-segment" data-i="2"><path d="M171.99 102.07 A200 200 0 0 1 2.40 199.99 L1.54 127.99 A128 128 0 0 0 110.08 65.33 Z" fill="#9B3DF5"/><text class="roue-texte" text-anchor="middle" dy="13"><textPath href="#arc-bilans-2" startOffset="50%">TECHNIQUE</textPath></text></g><g class="roue-segment" data-i="3"><path d="M-2.40 199.99 A200 200 0 0 1 -171.99 102.07 L-110.08 65.33 A128 128 0 0 0 -1.54 127.99 Z" fill="#6EE7F9"/><text class="roue-texte" text-anchor="middle" dy="13"><textPath href="#arc-bilans-3" startOffset="50%">TACTIQUE</textPath></text></g><g class="roue-segment" data-i="4"><path d="M-174.39 97.91 A200 200 0 0 1 -174.39 -97.91 L-111.61 -62.67 A128 128 0 0 0 -111.61 62.67 Z" fill="#7CF08E"/><text class="roue-texte" text-anchor="middle" dy="0"><textPath href="#arc-bilans-4" startOffset="50%">MENTAL</textPath></text></g><g class="roue-segment" data-i="5"><path d="M-171.99 -102.07 A200 200 0 0 1 -2.40 -199.99 L-1.54 -127.99 A128 128 0 0 0 -110.08 -65.33 Z" fill="#EAF54E"/><text class="roue-texte" text-anchor="middle" dy="0"><textPath href="#arc-bilans-5" startOffset="50%">PERSONNALITÉ</textPath></text></g></g>
   </svg>
   <div class="roue-coeur" data-iris-centre="disque"><img src="/assets/images/logo.svg" alt="" width="40" height="52"></div>
+  <span class="roue-repere" aria-hidden="true"></span>
 </div>
 </section>
+<nav class="sommaire-bilans" data-sommaire aria-label="Les six bilans">
+  <ul><li><a href="#postural" data-sans-transition style="--c:#FF6B00">Postural</a></li><li><a href="#physique" data-sans-transition style="--c:#E8365D">Physique</a></li><li><a href="#technique" data-sans-transition style="--c:#9B3DF5">Technique</a></li><li><a href="#tactique" data-sans-transition style="--c:#6EE7F9">Tactique</a></li><li><a href="#mental" data-sans-transition style="--c:#7CF08E">Mental</a></li><li><a href="#personnalite" data-sans-transition style="--c:#EAF54E">Personnalité</a></li></ul>
+</nav>
 <section class="section chapitre" id="postural" style="--c:#FF6B00">
   <div class="conteneur grille-2">
     <figure class="media " data-anime="rideau" style="aspect-ratio:16/11" style="--cadrage:50% 50%">
@@ -260,30 +264,60 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
       <p class="actions"><a href="/reserver?offre=bilan-personnalite#reservation" class="bouton" data-libelle="Réserver" aria-label="Réserver ce bilan : Personnalité">Réserver ce bilan</a></p></div>
   </div>
 </section>
-<section class="section appel-court nuit" id="fin">
-  <div class="appel-roue" aria-hidden="true" data-audit-ignorer><div class="roue" data-effet="roue">
-  <svg viewBox="-215 -215 430 430" aria-hidden="true" focusable="false">
-    <defs><path id="arc-bilans-fin-0" d="M0.57 -158.00 A158 158 0 0 1 136.55 -79.49"/><path id="arc-bilans-fin-1" d="M137.12 -78.51 A158 158 0 0 1 137.12 78.51"/><path id="arc-bilans-fin-2" d="M0.57 158.00 A158 158 0 0 0 136.55 79.49"/><path id="arc-bilans-fin-3" d="M-136.55 79.49 A158 158 0 0 0 -0.57 158.00"/><path id="arc-bilans-fin-4" d="M-137.12 78.51 A158 158 0 0 1 -137.12 -78.51"/><path id="arc-bilans-fin-5" d="M-136.55 -79.49 A158 158 0 0 1 -0.57 -158.00"/></defs>
-    <g class="roue-rotation"><g class="roue-segment" data-i="0"><path d="M2.40 -199.99 A200 200 0 0 1 171.99 -102.07 L110.08 -65.33 A128 128 0 0 0 1.54 -127.99 Z" fill="#FF6B00"/><text class="roue-texte" text-anchor="middle" dy="0"><textPath href="#arc-bilans-fin-0" startOffset="50%">POSTURAL</textPath></text></g><g class="roue-segment" data-i="1"><path d="M174.39 -97.91 A200 200 0 0 1 174.39 97.91 L111.61 62.67 A128 128 0 0 0 111.61 -62.67 Z" fill="#E8365D"/><text class="roue-texte" text-anchor="middle" dy="0"><textPath href="#arc-bilans-fin-1" startOffset="50%">PHYSIQUE</textPath></text></g><g class="roue-segment" data-i="2"><path d="M171.99 102.07 A200 200 0 0 1 2.40 199.99 L1.54 127.99 A128 128 0 0 0 110.08 65.33 Z" fill="#9B3DF5"/><text class="roue-texte" text-anchor="middle" dy="13"><textPath href="#arc-bilans-fin-2" startOffset="50%">TECHNIQUE</textPath></text></g><g class="roue-segment" data-i="3"><path d="M-2.40 199.99 A200 200 0 0 1 -171.99 102.07 L-110.08 65.33 A128 128 0 0 0 -1.54 127.99 Z" fill="#6EE7F9"/><text class="roue-texte" text-anchor="middle" dy="13"><textPath href="#arc-bilans-fin-3" startOffset="50%">TACTIQUE</textPath></text></g><g class="roue-segment" data-i="4"><path d="M-174.39 97.91 A200 200 0 0 1 -174.39 -97.91 L-111.61 -62.67 A128 128 0 0 0 -111.61 62.67 Z" fill="#7CF08E"/><text class="roue-texte" text-anchor="middle" dy="0"><textPath href="#arc-bilans-fin-4" startOffset="50%">MENTAL</textPath></text></g><g class="roue-segment" data-i="5"><path d="M-171.99 -102.07 A200 200 0 0 1 -2.40 -199.99 L-1.54 -127.99 A128 128 0 0 0 -110.08 -65.33 Z" fill="#EAF54E"/><text class="roue-texte" text-anchor="middle" dy="0"><textPath href="#arc-bilans-fin-5" startOffset="50%">PERSONNALITÉ</textPath></text></g></g>
-  </svg>
-  <div class="roue-coeur" ><img src="/assets/images/logo.svg" alt="" width="40" height="52"></div>
-</div></div>
-  <div class="conteneur">
-    <p class="sur">Réserver</p>
-    <h2 class="h2" data-anime="lignes">Par quel rayon commencer ?</h2>
-    <p class="intro" data-anime>Écrivez-nous ou réservez : nous vous orientons vers le bilan le plus utile pour le joueur.</p>
-    <p class="actions" data-anime>
-      <a href="/reserver?offre=bilan-postural#reservation" class="bouton" data-libelle="Réserver" data-survol="magnetique">Réserver un bilan</a>
-      <a href="/contact#message" class="bouton bouton--contour" data-libelle="Contact">Poser une question</a>
-    </p>
+<section class="section clair" id="fin">
+  <div class="conteneur commencer">
+    <div>
+      <p class="sur">Par où commencer ?</p>
+      <h2 class="h2" data-anime="lignes">Par quel rayon commencer ?</h2>
+      <p class="intro" data-anime>Écrivez-nous ou réservez : nous vous orientons vers le bilan le plus utile pour le joueur.</p>
+    </div>
+    <div class="guide" data-guide data-prix-solo='{"kids":80,"junior":100,"adultes":120}' data-prix-club='{"kids":40,"junior":60,"adultes":80}'>
+  <form class="guide-questions" action="#" data-anime="cascade">
+    <fieldset class="guide-q" data-q="qui"><legend>Vous êtes</legend><div class="guide-choix"><label><input type="radio" name="guide-bilans-qui" value="joueur" checked><span>Un joueur</span></label><label><input type="radio" name="guide-bilans-qui" value="parent"><span>Un parent</span></label><label><input type="radio" name="guide-bilans-qui" value="club"><span>Un club ou un entraîneur</span></label></div></fieldset>
+    <fieldset class="guide-q" data-q="age"><legend>Âge du joueur</legend><div class="guide-choix"><label><input type="radio" name="guide-bilans-age" value="kids" checked><span>10 à 15 ans</span></label><label><input type="radio" name="guide-bilans-age" value="junior"><span>16 à 21 ans</span></label><label><input type="radio" name="guide-bilans-age" value="adultes"><span>Plus de 21 ans</span></label></div></fieldset>
+    <fieldset class="guide-q" data-q="but"><legend>L&#39;objectif</legend><div class="guide-choix"><label><input type="radio" name="guide-bilans-but" value="point" checked><span>Faire le point</span></label><label><input type="radio" name="guide-bilans-but" value="technique"><span>Progresser techniquement</span></label><label><input type="radio" name="guide-bilans-but" value="lecture"><span>Mieux lire le jeu</span></label><label><input type="radio" name="guide-bilans-but" value="camp"><span>Un camp</span></label></div></fieldset>
+  </form>
+  <div class="guide-resultat" aria-live="polite">
+    <article class="guide-reco" data-reco="point">
+    <p class="guide-pour">Notre recommandation</p>
+    <h3>Le bilan physique</h3>
+    <p class="guide-prix" data-prix>dès 80 CHF</p>
+    <p>Six tests sur le terrain, comparés à la moyenne de la catégorie d&#39;âge. Le bilan postural (1 h, 150 CHF) complète le profil.</p>
+    <a href="/reserver?offre=bilan-physique#reservation" class="bouton" data-libelle="Réserver" data-guide-lien>Réserver cette étape</a>
+  </article>
+    <article class="guide-reco" data-reco="technique">
+    <p class="guide-pour">Notre recommandation</p>
+    <h3>Une séance spécifique en groupe</h3>
+    <p class="guide-prix" data-prix>dès 60 CHF</p>
+    <p>Une heure de situations de jeu propres au poste, environ 50 ballons. Pour continuer toute la saison : l&#39;Abo Starter, 199 CHF par mois.</p>
+    <a href="/reserver?offre=groupe#reservation" class="bouton" data-libelle="Réserver" data-guide-lien>Réserver cette étape</a>
+  </article>
+    <article class="guide-reco" data-reco="lecture">
+    <p class="guide-pour">Notre recommandation</p>
+    <h3>L&#39;évaluation NeuroTracker</h3>
+    <p class="guide-prix" data-prix>80 CHF</p>
+    <p>Une heure pour mesurer le suivi visuel en 3D, avec un coach certifié. Elle ouvre l&#39;Abo NeuroTracker, 50 CHF par mois.</p>
+    <a href="/reserver?offre=bilan-neurotracker#reservation" class="bouton" data-libelle="Réserver" data-guide-lien>Réserver cette étape</a>
+  </article>
+    <article class="guide-reco" data-reco="camp">
+    <p class="guide-pour">Notre recommandation</p>
+    <h3>SFC Winter Session 2027</h3>
+    <p>Lundi 8 février 2027 à Saint-Prex. Tarif communiqué à l&#39;inscription.</p>
+    <a href="/reserver?offre=camp-winter#reservation" class="bouton" data-libelle="Réserver" data-guide-lien>Réserver cette étape</a>
+  </article>
+    <article class="guide-reco" data-reco="club">
+    <p class="guide-pour">Notre recommandation</p>
+    <h3>Le bilan physique en équipe</h3>
+    <p class="guide-prix" data-prix>dès 40 CHF par joueur</p>
+    <p>Six tests pour 10 joueurs et plus, résultats comparés par catégorie d&#39;âge. Écrivez-nous pour fixer la date avec votre staff.</p>
+    <a href="/contact?sujet=club#message" class="bouton" data-libelle="Contact" data-guide-lien>Demander une date</a>
+  </article>
+  </div>
+</div>
   </div>
 </section>
 </main>
 <footer class="pied" id="pied">
-  <div class="conteneur pied-haut">
-    <p class="pied-devise" aria-hidden="true">Believe in <em>success.</em></p>
-    <a href="/reserver" class="bouton" data-libelle="Réserver">Réserver</a>
-  </div>
   <div class="conteneur pied-grille">
     <div>
       <p class="pied-marque"><img src="/assets/images/logo-clair.svg" alt="" width="22" height="28"><strong>Success Secret</strong></p>

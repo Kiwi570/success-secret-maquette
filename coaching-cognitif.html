@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="fr" data-v="1">
+<html lang="fr" data-v="2">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -34,14 +34,14 @@ if (alt) location.replace(new URL(alt.href).pathname + location.search + locatio
 setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('secours'); }, 2000);
 })();</script>
 <link rel="preload" href="/assets/fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/css/socle.css?v=1">
-<link rel="stylesheet" href="/assets/css/site.css?v=1">
-<link rel="modulepreload" href="/assets/js/site.js?v=1">
-<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<link rel="stylesheet" href="/assets/css/socle.css?v=2">
+<link rel="stylesheet" href="/assets/css/site.css?v=2">
+<link rel="modulepreload" href="/assets/js/site.js?v=2">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=2">
 <script src="/assets/vendor/gsap.min.js" defer></script>
 <script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
 <script src="/assets/vendor/SplitText.min.js" defer></script>
-<script type="module" src="/assets/js/site.js?v=1"></script>
+<script type="module" src="/assets/js/site.js?v=2"></script>
 <meta name="theme-color" content="#0B0E2A">
 <link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
@@ -125,7 +125,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
   <div class="conteneur grille-2">
     <div>
       <p class="sur">NeuroTracker</p>
-      <h2 class="h2" data-anime="lignes">Suivre des sphères en 3D. Pour mieux lire le terrain.</h2>
+      <h2 class="h2 phrase" data-anime="lignes">Suivre des sphères en 3D. Pour mieux lire le terrain.</h2>
       <p class="intro" data-anime>Le NeuroTracker est un programme d&#39;entraînement cognitif, un logiciel canadien basé sur le suivi visuel en 3D, avec des lunettes 3D. Le joueur suit plusieurs sphères qui se déplacent en même temps. Aujourd&#39;hui, de nombreux clubs et athlètes d&#39;élite suivent ce programme.</p>
       <h3 style="margin-top:28px;font-size:1rem;text-transform:uppercase;letter-spacing:.12em;color:var(--texte-doux)">Ce que le programme veut développer</h3>
       <ol class="benefices" data-anime="cascade">
@@ -140,18 +140,30 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
   </div>
 </section>
 <section class="section clair" id="jeu">
-  <div class="conteneur demo" data-demo data-consigne="Retenez les sphères allumées" data-suivre="Suivez-les des yeux…" data-trouver="Touchez les 3 sphères" data-resultat="{n} sur 3 retrouvées" data-relancer="Rejouer">
-    <div>
-      <p class="sur">À vous de jouer</p>
-      <h2 class="h2" data-anime="lignes">Suivez les trois sphères.</h2>
-      <p class="intro" data-anime>Retenez les sphères qui s&#39;allument, regardez-les se mélanger, puis retrouvez-les. Un petit jeu inspiré de l&#39;exercice, pas le vrai test : le NeuroTracker se fait en 3D, au centre.</p>
-    </div>
-    <div class="demo-terrain" data-visuel role="group" aria-label="Mini-jeu : suivez les trois sphères" data-effet="demo-neurotracker">
-      <button type="button" class="demo-sphere" aria-label="Sphère 1" style="left:15%;top:30%"></button><button type="button" class="demo-sphere" aria-label="Sphère 2" style="left:38%;top:30%"></button><button type="button" class="demo-sphere" aria-label="Sphère 3" style="left:61%;top:30%"></button><button type="button" class="demo-sphere" aria-label="Sphère 4" style="left:84%;top:30%"></button><button type="button" class="demo-sphere" aria-label="Sphère 5" style="left:15%;top:68%"></button><button type="button" class="demo-sphere" aria-label="Sphère 6" style="left:38%;top:68%"></button><button type="button" class="demo-sphere" aria-label="Sphère 7" style="left:61%;top:68%"></button><button type="button" class="demo-sphere" aria-label="Sphère 8" style="left:84%;top:68%"></button>
-      <p class="demo-etat" data-demo-etat aria-live="polite">Démonstration</p>
-      <button type="button" class="bouton demo-lancer" data-demo-lancer>Lancer</button>
+  <div class="conteneur"><div class="demo" data-demo data-consigne="Retenez les sphères allumées" data-suivre="Suivez-les des yeux…" data-trouver="Touchez les 3 sphères" data-resultat="{n} sur 3 retrouvées" data-relancer="Rejouer">
+  <div>
+    <p class="sur">Testez votre regard</p>
+    <h2 class="h2" data-anime="lignes">Suivez les trois sphères.</h2>
+    <p class="intro" data-anime>L&#39;exercice du NeuroTracker, en 15 secondes et en 2D. Choisissez un niveau, retenez les sphères qui s&#39;allument, retrouvez-les. Le vrai test se fait en 3D, au Success Center.</p>
+    <fieldset class="demo-niveaux"><legend>Niveau</legend>
+      <label><input type="radio" name="jeu-cognitif-niveau" value="1" checked><span>Junior</span></label><label><input type="radio" name="jeu-cognitif-niveau" value="2"><span>Pro</span></label><label><input type="radio" name="jeu-cognitif-niveau" value="3"><span>Ligue 1</span></label>
+    </fieldset>
+    <div class="demo-suite" data-demo-suite>
+      <p class="demo-apres">Envie du vrai test ?</p>
+      <ul class="puces-prix">
+        <li><span>Évaluation NeuroTracker · 1 h</span><strong data-prix>80 CHF</strong></li>
+        <li><span>Évaluation Senaptec · 1 h</span><strong data-prix>100 CHF</strong></li>
+      </ul>
+      <a href="/reserver?offre=bilan-neurotracker#reservation" class="bouton" data-libelle="Réserver">Réserver l&#39;évaluation</a>
     </div>
   </div>
+  <div class="demo-terrain" data-visuel role="group" aria-label="Mini-jeu : suivez les trois sphères" data-effet="demo-neurotracker" data-grille="manipuler">
+    <button type="button" class="demo-sphere" aria-label="Sphère 1" style="left:15%;top:30%"></button><button type="button" class="demo-sphere" aria-label="Sphère 2" style="left:38%;top:30%"></button><button type="button" class="demo-sphere" aria-label="Sphère 3" style="left:61%;top:30%"></button><button type="button" class="demo-sphere" aria-label="Sphère 4" style="left:84%;top:30%"></button><button type="button" class="demo-sphere" aria-label="Sphère 5" style="left:15%;top:68%"></button><button type="button" class="demo-sphere" aria-label="Sphère 6" style="left:38%;top:68%"></button><button type="button" class="demo-sphere" aria-label="Sphère 7" style="left:61%;top:68%"></button><button type="button" class="demo-sphere" aria-label="Sphère 8" style="left:84%;top:68%"></button>
+    <p class="demo-etat" data-demo-etat aria-live="polite">Démonstration</p>
+    <p class="demo-chrono" data-demo-chrono aria-hidden="true"></p>
+    <button type="button" class="bouton demo-lancer" data-demo-lancer>Lancer</button>
+  </div>
+</div></div>
 </section>
 <section class="section" id="senaptec">
   <div class="conteneur grille-2 chapitre--inverse">
@@ -162,7 +174,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 </figure>
     <div>
       <p class="sur">Senaptec</p>
-      <h2 class="h2" data-anime="lignes">Mesurer la réactivité, sens par sens.</h2>
+      <h2 class="h2 phrase" data-anime="lignes">Mesurer la réactivité, sens par sens.</h2>
       <p class="intro" data-anime>L&#39;évaluation Senaptec est sensori-cognitive : elle teste la réactivité du joueur, comme lors de la séance complète de Paul Bernardoni au Success Center. Elle ouvre l&#39;abonnement Senaptec, quatre séances par mois.</p>
       <ul class="puces-prix" data-anime="cascade">
         <li><span>Évaluation Senaptec · 1 h</span><strong data-prix>100 CHF</strong></li>
@@ -195,7 +207,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
   <canvas class="appel-spheres" data-spheres data-effet="spheres" aria-hidden="true"></canvas>
   <div class="conteneur">
     <p class="sur">Réserver</p>
-    <h2 class="h2" data-anime="lignes">Prêt à entraîner votre regard ?</h2>
+    <h2 class="h2 phrase-auto" data-anime="lignes">Prêt à entraîner votre regard ?</h2>
     <p class="intro" data-anime>Commencez par une évaluation d&#39;une heure : elle situe votre niveau et ouvre les abonnements.</p>
     <p class="actions" data-anime>
       <a href="/reserver?offre=bilan-neurotracker#reservation" class="bouton" data-libelle="Réserver" data-survol="magnetique">Réserver une évaluation</a>
@@ -205,10 +217,6 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 </section>
 </main>
 <footer class="pied" id="pied">
-  <div class="conteneur pied-haut">
-    <p class="pied-devise" aria-hidden="true">Believe in <em>success.</em></p>
-    <a href="/reserver" class="bouton" data-libelle="Réserver">Réserver</a>
-  </div>
   <div class="conteneur pied-grille">
     <div>
       <p class="pied-marque"><img src="/assets/images/logo-clair.svg" alt="" width="22" height="28"><strong>Success Secret</strong></p>

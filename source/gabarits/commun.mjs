@@ -92,10 +92,6 @@ function entete(c) {
 
 function pied(c) {
   return html`<footer class="pied" id="pied">
-  <div class="conteneur pied-haut">
-    <p class="pied-devise" aria-hidden="true">Believe in <em>success.</em></p>
-    ${c.lien('reserver', { classe: 'bouton', texte: c.t('commun.actionEntete') })}
-  </div>
   <div class="conteneur pied-grille">
     <div>
       <p class="pied-marque"><img src="/assets/images/logo-clair.svg" alt="" width="22" height="28"><strong>${c.site.nom}</strong></p>

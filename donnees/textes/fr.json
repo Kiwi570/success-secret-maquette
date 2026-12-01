@@ -98,9 +98,10 @@
     "roue": {
       "sur": "La roue du succès",
       "titre": "Six bilans, un seul profil.",
-      "texte": "Chaque bilan a un rôle dans le développement du joueur. Faites défiler : la roue tourne.",
+      "texte": "Faites tourner la roue ou touchez un rayon : chaque bilan a un rôle dans le développement du joueur.",
       "lien": "Voir les six bilans",
-      "region": "La roue du succès"
+      "region": "La roue du succès",
+      "voir": "Voir ce bilan"
     },
     "centre": {
       "g": "Le Success",
@@ -116,7 +117,12 @@
       "resultat": "ballons sur une saison de 10 mois",
       "calcul": "50 ballons × {n} séance(s) × 4 semaines × 10 mois",
       "action": "Réserver une séance de groupe",
-      "prix": "dès 60 CHF la séance"
+      "prix": "dès 60 CHF la séance",
+      "suite1": "Pour 1 séance par semaine : l'Abo Starter, 4 séances par mois, 199 CHF.",
+      "suite2": "Pour 2 séances par semaine : l'Abo Élite, 8 séances par mois, 299 CHF.",
+      "suite3": "Pour 3 séances par semaine : l'Abo Élite et une séance individuelle, dès 100 CHF.",
+      "choisir": "Choisir cette formule",
+      "essai": "Ou une séance de groupe, dès 60 CHF"
     },
     "cognitif": {
       "sur": "Coaching cognitif",
@@ -133,10 +139,18 @@
     "formules": {
       "sur": "Les formules",
       "titre": "S'entraîner toute la saison.",
-      "texte": "Quatre abonnements, de l'entraînement technique en groupe au suivi cognitif.",
+      "texte": "Quatre abonnements, de l'entraînement technique en groupe au suivi cognitif. Le total est calculé sur l'engagement minimum.",
       "populaire": "Populaire",
       "choisir": "Choisir",
-      "toutes": "Voir aussi les séances à l'unité"
+      "toutes": "Voir aussi les séances à l'unité",
+      "colFormule": "Formule",
+      "colPrix": "Par mois",
+      "colGroupe": "Séances techniques en groupe",
+      "colCentre": "Séances au Success Center",
+      "colCognitif": "Cognitif",
+      "colEngagement": "Engagement",
+      "colTotal": "Total sur l'engagement",
+      "caption": "Comparatif des quatre abonnements"
     },
     "camps": {
       "sur": "Camps 2027 · Saint-Prex",
@@ -146,13 +160,60 @@
       "jours": "jours",
       "passe": "Terminé",
       "inscrire": "S'inscrire",
-      "tarif": "Tarif communiqué à l'inscription"
+      "tarif": "Tarif communiqué à l'inscription",
+      "prochain": "Prochain camp",
+      "ensuite": "Ensuite"
     },
     "fin": {
       "citation": "Le succès arrive toujours lorsqu'une opportunité rencontre la préparation.",
       "auteur": "Sénèque",
       "action": "Réserver un bilan",
       "contact": "Poser une question"
+    },
+    "guide": {
+      "sur": "Par où commencer ?",
+      "titre": "Trois questions, une recommandation.",
+      "texte": "Répondez en trois touches : on vous propose la première étape et la réservation est déjà préparée.",
+      "q1": "Vous êtes",
+      "r1a": "Un joueur",
+      "r1b": "Un parent",
+      "r1c": "Un club ou un entraîneur",
+      "q2": "Âge du joueur",
+      "r2a": "10 à 15 ans",
+      "r2b": "16 à 21 ans",
+      "r2c": "Plus de 21 ans",
+      "q3": "L'objectif",
+      "r3a": "Faire le point",
+      "r3b": "Progresser techniquement",
+      "r3c": "Mieux lire le jeu",
+      "r3d": "Un camp",
+      "pour": "Notre recommandation",
+      "pointTitre": "Le bilan physique",
+      "pointTexte": "Six tests sur le terrain, comparés à la moyenne de la catégorie d'âge. Le bilan postural (1 h, 150 CHF) complète le profil.",
+      "techTitre": "Une séance spécifique en groupe",
+      "techTexte": "Une heure de situations de jeu propres au poste, environ 50 ballons. Pour continuer toute la saison : l'Abo Starter, 199 CHF par mois.",
+      "lectureTitre": "L'évaluation NeuroTracker",
+      "lectureTexte": "Une heure pour mesurer le suivi visuel en 3D, avec un coach certifié. Elle ouvre l'Abo NeuroTracker, 50 CHF par mois.",
+      "campTitre": "SFC Winter Session 2027",
+      "campTexte": "Lundi 8 février 2027 à Saint-Prex. Tarif communiqué à l'inscription.",
+      "clubTitre": "Le bilan physique en équipe",
+      "clubTexte": "Six tests pour 10 joueurs et plus, résultats comparés par catégorie d'âge. Écrivez-nous pour fixer la date avec votre staff.",
+      "par": "par joueur",
+      "reserver": "Réserver cette étape",
+      "demander": "Demander une date"
+    },
+    "jeu": {
+      "sur": "Testez votre regard",
+      "titre": "Suivez les trois sphères.",
+      "texte": "L'exercice du NeuroTracker, en 15 secondes et en 2D. Choisissez un niveau, retenez les sphères qui s'allument, retrouvez-les. Le vrai test se fait en 3D, au Success Center.",
+      "niveau": "Niveau",
+      "n1": "Junior",
+      "n2": "Pro",
+      "n3": "Ligue 1",
+      "apres": "Envie du vrai test ?",
+      "e1": "Évaluation NeuroTracker",
+      "e2": "Évaluation Senaptec",
+      "action": "Réserver l'évaluation"
     }
   },
   "bilans": {
@@ -186,7 +247,8 @@
       "texte": "Écrivez-nous ou réservez : nous vous orientons vers le bilan le plus utile pour le joueur.",
       "action": "Réserver un bilan",
       "contact": "Poser une question"
-    }
+    },
+    "sommaire": "Les six bilans"
   },
   "cognitif": {
     "tete": {
@@ -278,7 +340,7 @@
       "sur": "Réserver",
       "titre1": "Votre prochaine",
       "titre2": "séance.",
-      "texte": "Séances à l'unité, bilans, abonnements ou camps : choisissez, puis réservez en trois étapes.",
+      "texte": "Séances, bilans, abonnements ou camps : touchez une offre, choisissez un créneau, laissez vos coordonnées.",
       "action": "Commencer la réservation",
       "info": "Séance de groupe dès 60 CHF"
     },
@@ -324,8 +386,12 @@
       "envoyer": "Confirmer la demande",
       "recap": "Votre demande",
       "recapVide": "Choisissez une offre.",
-      "donnees": "Vos données servent seulement à répondre à votre demande. Politique de confidentialité (nLPD) : à compléter.",
-      "ok": "Demande simulée : rien n'a été envoyé. Sur le site final, l'équipe vous confirmera le créneau par e-mail."
+      "donnees": "Vos données servent seulement à répondre à votre demande.",
+      "ok": "Demande simulée : rien n'a été envoyé. Sur le site final, l'équipe vous confirmera le créneau par e-mail.",
+      "modifier": "Modifier",
+      "choixTexte": "Touchez une offre : elle s'ajoute à votre demande.",
+      "recu": "Demande reçue",
+      "recuTexte": "Démonstration : rien n'a été envoyé. Sur le site final, l'équipe confirme le créneau par e-mail."
     }
   },
   "contact": {
@@ -361,13 +427,14 @@
       "sAutre": "Autre chose",
       "message": "Message",
       "envoyer": "Envoyer",
-      "donnees": "Vos données servent seulement à répondre à votre message. Politique de confidentialité (nLPD) : à compléter."
+      "donnees": "Vos données servent seulement à répondre à votre message."
     }
   },
   "introuvable": {
     "sur": "Erreur 404",
     "titre": "Ballon sorti du terrain.",
     "texte": "Cette page n'existe pas ou plus. Retour au rond central ?",
-    "retour": "Revenir à l'accueil"
+    "retour": "Revenir à l'accueil",
+    "liens": "Ou directement :"
   }
 }

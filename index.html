@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="fr" data-v="1">
+<html lang="fr" data-v="2">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -34,14 +34,14 @@ if (alt) location.replace(new URL(alt.href).pathname + location.search + locatio
 setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('secours'); }, 2000);
 })();</script>
 <link rel="preload" href="/assets/fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/css/socle.css?v=1">
-<link rel="stylesheet" href="/assets/css/site.css?v=1">
-<link rel="modulepreload" href="/assets/js/site.js?v=1">
-<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<link rel="stylesheet" href="/assets/css/socle.css?v=2">
+<link rel="stylesheet" href="/assets/css/site.css?v=2">
+<link rel="modulepreload" href="/assets/js/site.js?v=2">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=2">
 <script src="/assets/vendor/gsap.min.js" defer></script>
 <script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
 <script src="/assets/vendor/SplitText.min.js" defer></script>
-<script type="module" src="/assets/js/site.js?v=1"></script>
+<script type="module" src="/assets/js/site.js?v=2"></script>
 <meta name="theme-color" content="#0B0E2A">
 <link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
@@ -107,6 +107,11 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 <main id="contenu" tabindex="-1">
 <section class="hero" id="debut">
   <canvas class="hero-spheres" data-spheres data-effet="spheres" aria-hidden="true"></canvas>
+  <figure class="media hero-photo" data-iris-centre style="--cadrage:42% 30%;--cadrage-mobile:50% 28%">
+  <picture>
+    <img src="/assets/images/accueil-ouverture-1280.webp" srcset="/assets/images/accueil-ouverture-640.webp 640w, /assets/images/accueil-ouverture-960.webp 960w, /assets/images/accueil-ouverture-1280.webp 1280w" sizes="(max-width: 760px) 92vw, 36vw" alt="Success Secret : un joueur ajuste ses lunettes 3D avant une séance NeuroTracker" width="1280" height="1600" fetchpriority="high" loading="eager" decoding="async">
+  </picture>
+</figure>
   <div class="hero-texte">
     <p class="sur masque-petit masque-ecran-tres-bas" data-anime>Centre de performance football · Saint-Prex</p>
     <h1 class="hero-titre" data-anime="lignes">Believe in progress. Believe in <em>success.</em></h1>
@@ -114,38 +119,86 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
     <div data-anime>
       <p class="actions">
         <a href="/reserver?offre=bilan-postural#reservation" class="bouton" data-libelle="Réserver" data-action-principale data-survol="magnetique">Réserver un bilan</a>
-        <a href="/les-bilans" class="bouton bouton--contour masque-ecran-tres-bas" data-libelle="Les bilans">Les six bilans</a>
+        <a class="lien-fleche masque-ecran-tres-bas" href="#commencer" data-sans-transition>Par où commencer ?</a>
       </p>
       <p class="hero-info" data-info-cle><span class="hero-long">Prochain camp : lundi 8 février 2027, à Saint-Prex</span><span class="hero-court">Prochain camp : 8 février 2027</span></p>
     </div>
   </div>
-  <figure class="media hero-photo" data-iris-centre style="--cadrage:42% 30%">
-  <picture>
-    <img src="/assets/images/accueil-ouverture-1280.webp" srcset="/assets/images/accueil-ouverture-640.webp 640w, /assets/images/accueil-ouverture-960.webp 960w, /assets/images/accueil-ouverture-1280.webp 1280w" sizes="(max-width: 760px) 92vw, 36vw" alt="Success Secret : un joueur ajuste ses lunettes 3D avant une séance NeuroTracker" width="1280" height="1600" fetchpriority="high" loading="eager" decoding="async">
-  </picture>
-</figure>
 </section>
-<section class="clair" id="roue" data-section>
-  <div class="roue-section" data-scene data-roue-scene>
-    <div class="roue" data-effet="roue">
+<section class="section clair" id="commencer">
+  <div class="conteneur commencer">
+    <div>
+      <p class="sur">Par où commencer ?</p>
+      <h2 class="h2 phrase" data-anime="lignes">Trois questions, une recommandation.</h2>
+      <p class="intro" data-anime>Répondez en trois touches : on vous propose la première étape et la réservation est déjà préparée.</p>
+    </div>
+    <div class="guide" data-guide data-prix-solo='{"kids":80,"junior":100,"adultes":120}' data-prix-club='{"kids":40,"junior":60,"adultes":80}'>
+  <form class="guide-questions" action="#" data-anime="cascade">
+    <fieldset class="guide-q" data-q="qui"><legend>Vous êtes</legend><div class="guide-choix"><label><input type="radio" name="guide-accueil-qui" value="joueur" checked><span>Un joueur</span></label><label><input type="radio" name="guide-accueil-qui" value="parent"><span>Un parent</span></label><label><input type="radio" name="guide-accueil-qui" value="club"><span>Un club ou un entraîneur</span></label></div></fieldset>
+    <fieldset class="guide-q" data-q="age"><legend>Âge du joueur</legend><div class="guide-choix"><label><input type="radio" name="guide-accueil-age" value="kids" checked><span>10 à 15 ans</span></label><label><input type="radio" name="guide-accueil-age" value="junior"><span>16 à 21 ans</span></label><label><input type="radio" name="guide-accueil-age" value="adultes"><span>Plus de 21 ans</span></label></div></fieldset>
+    <fieldset class="guide-q" data-q="but"><legend>L&#39;objectif</legend><div class="guide-choix"><label><input type="radio" name="guide-accueil-but" value="point" checked><span>Faire le point</span></label><label><input type="radio" name="guide-accueil-but" value="technique"><span>Progresser techniquement</span></label><label><input type="radio" name="guide-accueil-but" value="lecture"><span>Mieux lire le jeu</span></label><label><input type="radio" name="guide-accueil-but" value="camp"><span>Un camp</span></label></div></fieldset>
+  </form>
+  <div class="guide-resultat" aria-live="polite">
+    <article class="guide-reco" data-reco="point">
+    <p class="guide-pour">Notre recommandation</p>
+    <h3>Le bilan physique</h3>
+    <p class="guide-prix" data-prix>dès 80 CHF</p>
+    <p>Six tests sur le terrain, comparés à la moyenne de la catégorie d&#39;âge. Le bilan postural (1 h, 150 CHF) complète le profil.</p>
+    <a href="/reserver?offre=bilan-physique#reservation" class="bouton" data-libelle="Réserver" data-guide-lien>Réserver cette étape</a>
+  </article>
+    <article class="guide-reco" data-reco="technique">
+    <p class="guide-pour">Notre recommandation</p>
+    <h3>Une séance spécifique en groupe</h3>
+    <p class="guide-prix" data-prix>dès 60 CHF</p>
+    <p>Une heure de situations de jeu propres au poste, environ 50 ballons. Pour continuer toute la saison : l&#39;Abo Starter, 199 CHF par mois.</p>
+    <a href="/reserver?offre=groupe#reservation" class="bouton" data-libelle="Réserver" data-guide-lien>Réserver cette étape</a>
+  </article>
+    <article class="guide-reco" data-reco="lecture">
+    <p class="guide-pour">Notre recommandation</p>
+    <h3>L&#39;évaluation NeuroTracker</h3>
+    <p class="guide-prix" data-prix>80 CHF</p>
+    <p>Une heure pour mesurer le suivi visuel en 3D, avec un coach certifié. Elle ouvre l&#39;Abo NeuroTracker, 50 CHF par mois.</p>
+    <a href="/reserver?offre=bilan-neurotracker#reservation" class="bouton" data-libelle="Réserver" data-guide-lien>Réserver cette étape</a>
+  </article>
+    <article class="guide-reco" data-reco="camp">
+    <p class="guide-pour">Notre recommandation</p>
+    <h3>SFC Winter Session 2027</h3>
+    <p>Lundi 8 février 2027 à Saint-Prex. Tarif communiqué à l&#39;inscription.</p>
+    <a href="/reserver?offre=camp-winter#reservation" class="bouton" data-libelle="Réserver" data-guide-lien>Réserver cette étape</a>
+  </article>
+    <article class="guide-reco" data-reco="club">
+    <p class="guide-pour">Notre recommandation</p>
+    <h3>Le bilan physique en équipe</h3>
+    <p class="guide-prix" data-prix>dès 40 CHF par joueur</p>
+    <p>Six tests pour 10 joueurs et plus, résultats comparés par catégorie d&#39;âge. Écrivez-nous pour fixer la date avec votre staff.</p>
+    <a href="/contact?sujet=club#message" class="bouton" data-libelle="Contact" data-guide-lien>Demander une date</a>
+  </article>
+  </div>
+</div>
+  </div>
+</section>
+<section class="roue-section-v2" id="roue">
+  <div class="conteneur roue-grille" data-roue-scene>
+    <div class="roue" data-effet="roue" data-roue-manip data-grille="manipuler">
   <svg viewBox="-215 -215 430 430" aria-hidden="true" focusable="false">
     <defs><path id="arc-accueil-0" d="M0.57 -158.00 A158 158 0 0 1 136.55 -79.49"/><path id="arc-accueil-1" d="M137.12 -78.51 A158 158 0 0 1 137.12 78.51"/><path id="arc-accueil-2" d="M0.57 158.00 A158 158 0 0 0 136.55 79.49"/><path id="arc-accueil-3" d="M-136.55 79.49 A158 158 0 0 0 -0.57 158.00"/><path id="arc-accueil-4" d="M-137.12 78.51 A158 158 0 0 1 -137.12 -78.51"/><path id="arc-accueil-5" d="M-136.55 -79.49 A158 158 0 0 1 -0.57 -158.00"/></defs>
     <g class="roue-rotation"><g class="roue-segment" data-i="0"><path d="M2.40 -199.99 A200 200 0 0 1 171.99 -102.07 L110.08 -65.33 A128 128 0 0 0 1.54 -127.99 Z" fill="#FF6B00"/><text class="roue-texte" text-anchor="middle" dy="0"><textPath href="#arc-accueil-0" startOffset="50%">POSTURAL</textPath></text></g><g class="roue-segment" data-i="1"><path d="M174.39 -97.91 A200 200 0 0 1 174.39 97.91 L111.61 62.67 A128 128 0 0 0 111.61 -62.67 Z" fill="#E8365D"/><text class="roue-texte" text-anchor="middle" dy="0"><textPath href="#arc-accueil-1" startOffset="50%">PHYSIQUE</textPath></text></g><g class="roue-segment" data-i="2"><path d="M171.99 102.07 A200 200 0 0 1 2.40 199.99 L1.54 127.99 A128 128 0 0 0 110.08 65.33 Z" fill="#9B3DF5"/><text class="roue-texte" text-anchor="middle" dy="13"><textPath href="#arc-accueil-2" startOffset="50%">TECHNIQUE</textPath></text></g><g class="roue-segment" data-i="3"><path d="M-2.40 199.99 A200 200 0 0 1 -171.99 102.07 L-110.08 65.33 A128 128 0 0 0 -1.54 127.99 Z" fill="#6EE7F9"/><text class="roue-texte" text-anchor="middle" dy="13"><textPath href="#arc-accueil-3" startOffset="50%">TACTIQUE</textPath></text></g><g class="roue-segment" data-i="4"><path d="M-174.39 97.91 A200 200 0 0 1 -174.39 -97.91 L-111.61 -62.67 A128 128 0 0 0 -111.61 62.67 Z" fill="#7CF08E"/><text class="roue-texte" text-anchor="middle" dy="0"><textPath href="#arc-accueil-4" startOffset="50%">MENTAL</textPath></text></g><g class="roue-segment" data-i="5"><path d="M-171.99 -102.07 A200 200 0 0 1 -2.40 -199.99 L-1.54 -127.99 A128 128 0 0 0 -110.08 -65.33 Z" fill="#EAF54E"/><text class="roue-texte" text-anchor="middle" dy="0"><textPath href="#arc-accueil-5" startOffset="50%">PERSONNALITÉ</textPath></text></g></g>
   </svg>
   <div class="roue-coeur" ><img src="/assets/images/logo.svg" alt="" width="40" height="52"></div>
+  <span class="roue-repere" aria-hidden="true"></span>
 </div>
     <div>
       <p class="sur">La roue du succès</p>
       <h2 class="h2" data-anime="lignes">Six bilans, un seul profil.</h2>
-      <p class="masque-ecran-bas">Chaque bilan a un rôle dans le développement du joueur. Faites défiler : la roue tourne.</p>
+      <p class="intro">Faites tourner la roue ou touchez un rayon : chaque bilan a un rôle dans le développement du joueur.</p>
       <ol class="roue-liste" aria-label="La roue du succès">
-        <li style="--c:#FF6B00" data-i="0"><span class="roue-num">01</span><strong>Postural</strong><p>La posture au repos et en mouvement : déséquilibres, tensions, anomalies.</p></li><li style="--c:#E8365D" data-i="1"><span class="roue-num">02</span><strong>Physique</strong><p>Six tests, comparés à des milliers de résultats de la même catégorie d&#39;âge.</p></li><li style="--c:#9B3DF5" data-i="2"><span class="roue-num">03</span><strong>Technique</strong><p>Une batterie de tests propre au poste du joueur.</p></li><li style="--c:#6EE7F9" data-i="3"><span class="roue-num">04</span><strong>Tactique</strong><p>Les matchs du joueur, analysés en vidéo par un analyste professionnel.</p></li><li style="--c:#7CF08E" data-i="4"><span class="roue-num">05</span><strong>Mental</strong><p>Stress, concentration, prise de décision : l&#39;aspect longtemps négligé.</p></li><li style="--c:#EAF54E" data-i="5"><span class="roue-num">06</span><strong>Personnalité</strong><p>Le sixième rayon de la roue, détaillé sur demande.</p></li>
+        <li style="--c:#FF6B00" data-i="0"><button type="button" class="roue-choix" data-roue-i="0" aria-pressed="true"><span class="roue-num">01</span><strong>Postural</strong></button><p>La posture au repos et en mouvement : déséquilibres, tensions, anomalies.</p></li><li style="--c:#E8365D" data-i="1"><button type="button" class="roue-choix" data-roue-i="1" aria-pressed="false"><span class="roue-num">02</span><strong>Physique</strong></button><p>Six tests, comparés à des milliers de résultats de la même catégorie d&#39;âge.</p></li><li style="--c:#9B3DF5" data-i="2"><button type="button" class="roue-choix" data-roue-i="2" aria-pressed="false"><span class="roue-num">03</span><strong>Technique</strong></button><p>Une batterie de tests propre au poste du joueur.</p></li><li style="--c:#6EE7F9" data-i="3"><button type="button" class="roue-choix" data-roue-i="3" aria-pressed="false"><span class="roue-num">04</span><strong>Tactique</strong></button><p>Les matchs du joueur, analysés en vidéo par un analyste professionnel.</p></li><li style="--c:#7CF08E" data-i="4"><button type="button" class="roue-choix" data-roue-i="4" aria-pressed="false"><span class="roue-num">05</span><strong>Mental</strong></button><p>Stress, concentration, prise de décision : l&#39;aspect longtemps négligé.</p></li><li style="--c:#EAF54E" data-i="5"><button type="button" class="roue-choix" data-roue-i="5" aria-pressed="false"><span class="roue-num">06</span><strong>Personnalité</strong></button><p>Le sixième rayon de la roue, détaillé sur demande.</p></li>
       </ol>
-      <a href="/les-bilans" class="lien-fleche" data-libelle="Les bilans">Voir les six bilans</a>
+      <a href="/les-bilans" class="lien-fleche" data-libelle="Les bilans" data-roue-lien>Voir les six bilans</a>
     </div>
   </div>
 </section>
-<section class="centre" id="centre" data-fx="plein-ecran" data-fx-depart="inset(22% 28% 22% 28% round 28px)">
+<section class="centre" id="centre" data-fx="plein-ecran" data-fx-depart="inset(20% 26% 20% 26% round 28px)">
   <div data-collant>
     <figure class="media " data-fx-cible style="--cadrage:50% 55%">
   <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/accueil-centre-mobile-640.webp 640w, /assets/images/accueil-centre-mobile-1080.webp 1080w" sizes="100vw">
@@ -156,11 +209,37 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
     <p class="centre-legende" data-fx-apres>NeuroTracker, Senaptec, machine Kineo, vélo et masque VO2 Max : les outils des pros, réunis au même endroit.</p>
   </div>
 </section>
+<section class="section" id="jeu">
+  <div class="conteneur"><div class="demo" data-demo data-consigne="Retenez les sphères allumées" data-suivre="Suivez-les des yeux…" data-trouver="Touchez les 3 sphères" data-resultat="{n} sur 3 retrouvées" data-relancer="Rejouer">
+  <div>
+    <p class="sur">Testez votre regard</p>
+    <h2 class="h2" data-anime="lignes">Suivez les trois sphères.</h2>
+    <p class="intro" data-anime>L&#39;exercice du NeuroTracker, en 15 secondes et en 2D. Choisissez un niveau, retenez les sphères qui s&#39;allument, retrouvez-les. Le vrai test se fait en 3D, au Success Center.</p>
+    <fieldset class="demo-niveaux"><legend>Niveau</legend>
+      <label><input type="radio" name="jeu-accueil-niveau" value="1" checked><span>Junior</span></label><label><input type="radio" name="jeu-accueil-niveau" value="2"><span>Pro</span></label><label><input type="radio" name="jeu-accueil-niveau" value="3"><span>Ligue 1</span></label>
+    </fieldset>
+    <div class="demo-suite" data-demo-suite>
+      <p class="demo-apres">Envie du vrai test ?</p>
+      <ul class="puces-prix">
+        <li><span>Évaluation NeuroTracker · 1 h</span><strong data-prix>80 CHF</strong></li>
+        <li><span>Évaluation Senaptec · 1 h</span><strong data-prix>100 CHF</strong></li>
+      </ul>
+      <a href="/reserver?offre=bilan-neurotracker#reservation" class="bouton" data-libelle="Réserver">Réserver l&#39;évaluation</a>
+    </div>
+  </div>
+  <div class="demo-terrain" data-visuel role="group" aria-label="Mini-jeu : suivez les trois sphères" data-effet="demo-neurotracker" data-grille="manipuler">
+    <button type="button" class="demo-sphere" aria-label="Sphère 1" style="left:15%;top:30%"></button><button type="button" class="demo-sphere" aria-label="Sphère 2" style="left:38%;top:30%"></button><button type="button" class="demo-sphere" aria-label="Sphère 3" style="left:61%;top:30%"></button><button type="button" class="demo-sphere" aria-label="Sphère 4" style="left:84%;top:30%"></button><button type="button" class="demo-sphere" aria-label="Sphère 5" style="left:15%;top:68%"></button><button type="button" class="demo-sphere" aria-label="Sphère 6" style="left:38%;top:68%"></button><button type="button" class="demo-sphere" aria-label="Sphère 7" style="left:61%;top:68%"></button><button type="button" class="demo-sphere" aria-label="Sphère 8" style="left:84%;top:68%"></button>
+    <p class="demo-etat" data-demo-etat aria-live="polite">Démonstration</p>
+    <p class="demo-chrono" data-demo-chrono aria-hidden="true"></p>
+    <button type="button" class="bouton demo-lancer" data-demo-lancer>Lancer</button>
+  </div>
+</div></div>
+</section>
 <section class="section clair" id="entrainement">
   <div class="conteneur grille-2">
     <div>
       <p class="sur">Entraînement spécifique</p>
-      <h2 class="h2" data-anime="lignes">50 ballons par séance. Et ça s&#39;additionne.</h2>
+      <h2 class="h2 phrase" data-anime="lignes">50 ballons par séance. Et ça s&#39;additionne.</h2>
       <p class="intro" data-anime>Des situations de jeu propres au poste, répétées avec les exigences de la catégorie d&#39;âge : contrôle, passes courtes et longues, orientation du corps, frappe. Des exercices cognitifs aident à décider plus vite.</p>
       <div class="ballons-calcul" data-effet="ballons" data-ballons>
         <fieldset class="ballons-choix">
@@ -173,9 +252,10 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
         <p class="ballons-calc" data-ballons-calc data-modele="50 ballons × {n} séance(s) × 4 semaines × 10 mois">50 ballons × 1 séance(s) × 4 semaines × 10 mois</p>
         <div class="ballons-points" aria-hidden="true"><i style="--i:0" class=&quot;plein&quot;></i><i style="--i:1" class=&quot;plein&quot;></i><i style="--i:2" class=&quot;plein&quot;></i><i style="--i:3" class=&quot;plein&quot;></i><i style="--i:4" class=&quot;plein&quot;></i><i style="--i:5" class=&quot;plein&quot;></i><i style="--i:6" class=&quot;plein&quot;></i><i style="--i:7" class=&quot;plein&quot;></i><i style="--i:8" class=&quot;plein&quot;></i><i style="--i:9" class=&quot;plein&quot;></i><i style="--i:10" class=&quot;plein&quot;></i><i style="--i:11" class=&quot;plein&quot;></i><i style="--i:12" class=&quot;plein&quot;></i><i style="--i:13" class=&quot;plein&quot;></i><i style="--i:14" class=&quot;plein&quot;></i><i style="--i:15" class=&quot;plein&quot;></i><i style="--i:16" class=&quot;plein&quot;></i><i style="--i:17" class=&quot;plein&quot;></i><i style="--i:18" class=&quot;plein&quot;></i><i style="--i:19" class=&quot;plein&quot;></i><i style="--i:20" class=&quot;plein&quot;></i><i style="--i:21" class=&quot;plein&quot;></i><i style="--i:22" class=&quot;plein&quot;></i><i style="--i:23" class=&quot;plein&quot;></i><i style="--i:24" class=&quot;plein&quot;></i><i style="--i:25" class=&quot;plein&quot;></i><i style="--i:26" class=&quot;plein&quot;></i><i style="--i:27" class=&quot;plein&quot;></i><i style="--i:28" class=&quot;plein&quot;></i><i style="--i:29" class=&quot;plein&quot;></i><i style="--i:30" class=&quot;plein&quot;></i><i style="--i:31" class=&quot;plein&quot;></i><i style="--i:32" class=&quot;plein&quot;></i><i style="--i:33" class=&quot;plein&quot;></i><i style="--i:34" class=&quot;plein&quot;></i><i style="--i:35" class=&quot;plein&quot;></i><i style="--i:36" class=&quot;plein&quot;></i><i style="--i:37" class=&quot;plein&quot;></i><i style="--i:38" class=&quot;plein&quot;></i><i style="--i:39" class=&quot;plein&quot;></i><i style="--i:0"></i><i style="--i:1"></i><i style="--i:2"></i><i style="--i:3"></i><i style="--i:4"></i><i style="--i:5"></i><i style="--i:6"></i><i style="--i:7"></i><i style="--i:8"></i><i style="--i:9"></i><i style="--i:10"></i><i style="--i:11"></i><i style="--i:12"></i><i style="--i:13"></i><i style="--i:14"></i><i style="--i:15"></i><i style="--i:16"></i><i style="--i:17"></i><i style="--i:18"></i><i style="--i:19"></i><i style="--i:20"></i><i style="--i:21"></i><i style="--i:22"></i><i style="--i:23"></i><i style="--i:24"></i><i style="--i:25"></i><i style="--i:26"></i><i style="--i:27"></i><i style="--i:28"></i><i style="--i:29"></i><i style="--i:30"></i><i style="--i:31"></i><i style="--i:32"></i><i style="--i:33"></i><i style="--i:34"></i><i style="--i:35"></i><i style="--i:36"></i><i style="--i:37"></i><i style="--i:38"></i><i style="--i:39"></i><i style="--i:0"></i><i style="--i:1"></i><i style="--i:2"></i><i style="--i:3"></i><i style="--i:4"></i><i style="--i:5"></i><i style="--i:6"></i><i style="--i:7"></i><i style="--i:8"></i><i style="--i:9"></i><i style="--i:10"></i><i style="--i:11"></i><i style="--i:12"></i><i style="--i:13"></i><i style="--i:14"></i><i style="--i:15"></i><i style="--i:16"></i><i style="--i:17"></i><i style="--i:18"></i><i style="--i:19"></i><i style="--i:20"></i><i style="--i:21"></i><i style="--i:22"></i><i style="--i:23"></i><i style="--i:24"></i><i style="--i:25"></i><i style="--i:26"></i><i style="--i:27"></i><i style="--i:28"></i><i style="--i:29"></i><i style="--i:30"></i><i style="--i:31"></i><i style="--i:32"></i><i style="--i:33"></i><i style="--i:34"></i><i style="--i:35"></i><i style="--i:36"></i><i style="--i:37"></i><i style="--i:38"></i><i style="--i:39"></i></div>
         <p class="ballons-legende">1 point = 1 séance de 50 ballons</p>
+        <p class="ballons-suite" data-ballons-suite data-s1="Pour 1 séance par semaine : l&#39;Abo Starter, 4 séances par mois, 199 CHF." data-s2="Pour 2 séances par semaine : l&#39;Abo Élite, 8 séances par mois, 299 CHF." data-s3="Pour 3 séances par semaine : l&#39;Abo Élite et une séance individuelle, dès 100 CHF.">Pour 1 séance par semaine : l&#39;Abo Starter, 4 séances par mois, 199 CHF.</p>
         <p class="actions">
-          <a href="/reserver?offre=groupe#reservation" class="bouton" data-libelle="Réserver">Réserver une séance de groupe</a>
-          <span class="prix-note">dès 60 CHF la séance</span>
+          <a href="/reserver?offre=abo-starter#reservation" class="bouton" data-libelle="Réserver" data-ballons-lien>Choisir cette formule</a>
+          <a href="/reserver?offre=groupe#reservation" class="lien-fleche" data-libelle="Réserver">Ou une séance de groupe, dès 60 CHF</a>
         </p>
       </div>
     </div>
@@ -186,130 +266,107 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 </figure>
   </div>
 </section>
-<section class="section cognitif-teaser" id="cognitif">
-  <div class="conteneur grille-2">
-    <figure class="media teaser-photo" data-anime="rideau" style="--cadrage:50% 30%">
-  <picture>
-    <img src="/assets/images/cognitif-lunettes-1600.webp" srcset="/assets/images/cognitif-lunettes-1024.webp 1024w, /assets/images/cognitif-lunettes-1168.webp 1168w, /assets/images/cognitif-lunettes-1600.webp 1600w" sizes="(max-width: 760px) 92vw, 40vw" alt="Lunettes 3D sur les yeux, un joueur suit les sphères à l’écran" width="1600" height="2000" loading="lazy" decoding="async">
-  </picture>
-</figure>
-    <div>
-      <p class="sur">Coaching cognitif</p>
-      <h2 class="h2" data-anime="lignes">Voir le jeu avant les autres.</h2>
-      <p class="intro" data-anime>Le NeuroTracker entraîne le cerveau par le suivi visuel en 3D : vision périphérique, concentration, prise de décision sous stress. Un outil que suivent de nombreux joueurs professionnels, au Success Center avec un coach certifié.</p>
-      <ul class="puces-prix" data-anime="cascade">
-        <li><span>Évaluation NeuroTracker · 1 h</span><strong data-prix>80 CHF</strong></li>
-        <li><span>Évaluation Senaptec · 1 h</span><strong data-prix>100 CHF</strong></li>
-      </ul>
-      <a href="/coaching-cognitif" class="lien-fleche" data-libelle="Coaching cognitif">Découvrir le coaching cognitif</a>
-    </div>
-  </div>
-</section>
-<section class="section" id="temoignages">
-  <div class="conteneur">
-    <p class="sur">Ils sont passés par le centre</p>
-    <h2 class="h2" data-anime="lignes">Des pros qui continuent d&#39;apprendre.</h2>
-    <div class="temoins-grille" data-anime="cascade">
-      <article class="temoin temoin--citation" data-fx="vitesse">
-        <blockquote>«&nbsp;On apprend à tout âge.&nbsp;»</blockquote>
-        <div>
-          <p class="temoin-texte">Plus de 200 matchs de Ligue 1, et une séance complète au Success Center : NeuroTracker, tests de réactivité Senaptec, force et agilité sur Kineo, vélo avec masque VO2 Max.</p>
-          <div class="temoin-qui">
-            <figure class="media " style="--cadrage:50% 30%">
-  <picture>
-    <img src="/assets/images/temoin-bernardoni-320.webp" srcset="/assets/images/temoin-bernardoni-320.webp 320w" sizes="64px" alt="Paul Bernardoni" width="320" height="320" loading="lazy" decoding="async">
-  </picture>
-</figure>
-            <p><strong>Paul Bernardoni</strong><br>Yverdon-Sport · gardien</p>
-          </div>
-        </div>
-      </article>
-      <article class="temoin" data-fx="vitesse">
-        <figure class="media " style="--cadrage:50% 35%">
-  <picture>
-    <img src="/assets/images/temoin-kabacalman-1600.webp" srcset="/assets/images/temoin-kabacalman-1024.webp 1024w, /assets/images/temoin-kabacalman-1168.webp 1168w, /assets/images/temoin-kabacalman-1600.webp 1600w" sizes="(max-width: 600px) 92vw, 30vw" alt="Ali Kabacalman" width="1600" height="2000" loading="lazy" decoding="async">
-  </picture>
-</figure>
-        <div class="temoin-corps"><h3>Ali Kabacalman</h3><p class="temoin-club">FC Sion</p><p>Après un bilan postural et des séances Kineo, il dit en tirer de meilleures performances et une récupération plus rapide.</p></div>
-      </article><article class="temoin" data-fx="vitesse">
-        <figure class="media " style="--cadrage:50% 35%">
-  <picture>
-    <img src="/assets/images/temoin-martin-1168.webp" srcset="/assets/images/temoin-martin-1024.webp 1024w, /assets/images/temoin-martin-1168.webp 1168w" sizes="(max-width: 600px) 92vw, 30vw" alt="Kevin Martin" width="1168" height="1461" loading="lazy" decoding="async">
-  </picture>
-</figure>
-        <div class="temoin-corps"><h3>Kevin Martin</h3><p class="temoin-club">Yverdon-Sport · gardien</p><p>Il s&#39;entraîne au NeuroTracker : Success Secret relie ses performances à l&#39;entraînement à celles du match, et construit un programme sur mesure.</p></div>
-      </article>
-    </div>
-  </div>
-</section>
-<section class="section clair" id="formules">
+<section class="section clair formules-v2" id="formules">
   <div class="conteneur">
     <p class="sur">Les formules</p>
     <h2 class="h2" data-anime="lignes">S&#39;entraîner toute la saison.</h2>
-    <p class="intro" data-anime>Quatre abonnements, de l&#39;entraînement technique en groupe au suivi cognitif.</p>
-    <ul class="formules-grille" data-anime="cascade" role="list">
-      <li class="formule">
-  <h3>Abo Starter</h3>
-  <p class="formule-prix"><strong data-prix>199</strong><span>CHF / mois</span></p>
-  <p>4 séances techniques spécifiques en groupe par mois</p>
-  <p class="formule-duree">Engagement de 6 mois minimum</p>
-  <a href="/reserver?offre=abo-starter#reservation" class="bouton" data-libelle="Réserver" aria-label="Choisir : Abo Starter">Choisir</a>
-</li><li class="formule formule--populaire">
-  <span class="badge">Populaire</span>
-  <h3>Abo Élite</h3>
-  <p class="formule-prix"><strong data-prix>299</strong><span>CHF / mois</span></p>
-  <p>8 sessions techniques spécifiques en groupe par mois, et une première évaluation Senaptec sensori-cognitive offerte</p>
-  <p class="formule-duree">Engagement de 6 mois minimum</p>
-  <a href="/reserver?offre=abo-elite#reservation" class="bouton" data-libelle="Réserver" aria-label="Choisir : Abo Élite">Choisir</a>
-</li><li class="formule">
-  <h3>Abo Senaptec</h3>
-  <p class="formule-prix"><strong data-prix>98</strong><span>CHF / mois</span></p>
-  <p>4 séances par mois au Success Center, après une première évaluation</p>
-  <p class="formule-duree">Engagement de 6 mois</p>
-  <a href="/reserver?offre=abo-senaptec#reservation" class="bouton" data-libelle="Réserver" aria-label="Choisir : Abo Senaptec">Choisir</a>
-</li><li class="formule">
-  <h3>Abo NeuroTracker</h3>
-  <p class="formule-prix"><strong data-prix>50</strong><span>CHF / mois</span></p>
-  <p>Entraînement cognitif suivi par un coach certifié, plus 15 CHF pour les lunettes 3D</p>
-  <p class="formule-duree">Engagement de 12 mois</p>
-  <a href="/reserver?offre=abo-neurotracker#reservation" class="bouton" data-libelle="Réserver" aria-label="Choisir : Abo NeuroTracker">Choisir</a>
-</li>
-    </ul>
-    <p style="margin-top:28px"><a href="/reserver#offres" class="lien-fleche" data-libelle="Réserver">Voir aussi les séances à l&#39;unité</a></p>
+    <p class="intro" data-anime>Quatre abonnements, de l&#39;entraînement technique en groupe au suivi cognitif. Le total est calculé sur l&#39;engagement minimum.</p>
+    <div class="comparateur" data-anime="cascade">
+  <table>
+    <caption class="visuellement-cache">Comparatif des quatre abonnements</caption>
+    <thead><tr><th scope="col">Formule</th><th scope="col">Par mois</th><th scope="col">Séances techniques en groupe</th><th scope="col">Séances au Success Center</th><th scope="col">Cognitif</th><th scope="col">Engagement</th><th scope="col">Total sur l&#39;engagement</th><th scope="col"><span class="visuellement-cache">Choisir</span></th></tr></thead>
+    <tbody><tr class="">
+      <th scope="row">Abo Starter</th>
+      <td data-label="Par mois"><strong data-prix>199 CHF</strong></td>
+      <td data-label="Séances techniques en groupe">4 par mois</td>
+      <td data-label="Séances au Success Center">non inclus</td>
+      <td data-label="Cognitif">non inclus</td>
+      <td data-label="Engagement">6 mois</td>
+      <td data-label="Total sur l&#39;engagement" data-prix>1 194 CHF</td>
+      <td><a href="/reserver?offre=abo-starter#reservation" class="bouton" data-libelle="Réserver" aria-label="Choisir : Abo Starter">Choisir</a></td>
+    </tr><tr class="populaire">
+      <th scope="row"><span class="badge">Populaire</span>Abo Élite</th>
+      <td data-label="Par mois"><strong data-prix>299 CHF</strong></td>
+      <td data-label="Séances techniques en groupe">8 par mois</td>
+      <td data-label="Séances au Success Center">non inclus</td>
+      <td data-label="Cognitif">Évaluation Senaptec offerte</td>
+      <td data-label="Engagement">6 mois</td>
+      <td data-label="Total sur l&#39;engagement" data-prix>1 794 CHF</td>
+      <td><a href="/reserver?offre=abo-elite#reservation" class="bouton" data-libelle="Réserver" aria-label="Choisir : Abo Élite">Choisir</a></td>
+    </tr><tr class="">
+      <th scope="row">Abo Senaptec</th>
+      <td data-label="Par mois"><strong data-prix>98 CHF</strong></td>
+      <td data-label="Séances techniques en groupe">non inclus</td>
+      <td data-label="Séances au Success Center">4 par mois</td>
+      <td data-label="Cognitif">Senaptec, après une première évaluation</td>
+      <td data-label="Engagement">6 mois</td>
+      <td data-label="Total sur l&#39;engagement" data-prix>588 CHF</td>
+      <td><a href="/reserver?offre=abo-senaptec#reservation" class="bouton" data-libelle="Réserver" aria-label="Choisir : Abo Senaptec">Choisir</a></td>
+    </tr><tr class="">
+      <th scope="row">Abo NeuroTracker</th>
+      <td data-label="Par mois"><strong data-prix>50 CHF</strong></td>
+      <td data-label="Séances techniques en groupe">non inclus</td>
+      <td data-label="Séances au Success Center">non inclus</td>
+      <td data-label="Cognitif">NeuroTracker suivi par un coach certifié</td>
+      <td data-label="Engagement">12 mois + 15 CHF de lunettes 3D</td>
+      <td data-label="Total sur l&#39;engagement" data-prix>615 CHF</td>
+      <td><a href="/reserver?offre=abo-neurotracker#reservation" class="bouton" data-libelle="Réserver" aria-label="Choisir : Abo NeuroTracker">Choisir</a></td>
+    </tr></tbody>
+  </table>
+</div>
+    <p style="margin-top:24px"><a href="/reserver#offres" class="lien-fleche" data-libelle="Réserver">Voir aussi les séances à l&#39;unité</a></p>
   </div>
 </section>
-<section class="section" id="camps">
-  <div class="conteneur">
-    <p class="sur">Camps 2027 · Saint-Prex</p>
-    <h2 class="h2" data-anime="lignes">Plus qu&#39;un camp, un futur.</h2>
-    <p class="intro" data-anime>Deux sessions à Saint-Prex, en février et en avril, pour affûter son jeu.</p>
-    <div class="camps-grille" data-anime="cascade">
-      <article class="camp" data-camp="2027-02-08">
-        <figure class="media " style="--cadrage:50% 50%">
+<section class="section pros" id="temoignages">
+  <div class="conteneur pros-grille">
+    <div class="pros-texte">
+      <p class="sur">Ils sont passés par le centre</p>
+      <h2 class="h2 phrase" data-anime="lignes">Des pros qui continuent d&#39;apprendre.</h2>
+      <blockquote class="pros-citation" data-anime>«&nbsp;On apprend à tout âge.&nbsp;»</blockquote>
+      <div class="pros-qui" data-anime>
+        <figure class="media " style="--cadrage:50% 30%">
   <picture>
-    <img src="/assets/images/camp-hiver-1600.webp" srcset="/assets/images/camp-hiver-640.webp 640w, /assets/images/camp-hiver-1024.webp 1024w, /assets/images/camp-hiver-1600.webp 1600w" sizes="(max-width: 760px) 92vw, 45vw" alt="Jeunes joueurs et coachs d’un camp Success Secret" width="1600" height="1066" loading="lazy" decoding="async">
+    <img src="/assets/images/temoin-bernardoni-320.webp" srcset="/assets/images/temoin-bernardoni-320.webp 320w" sizes="72px" alt="Paul Bernardoni" width="320" height="320" loading="lazy" decoding="async">
   </picture>
 </figure>
-        <div class="camp-corps">
-          <p class="camp-date"><span>Lundi 8 février 2027 · Saint-Prex</span><span class="camp-compte" data-compte hidden></span></p>
-          <h3>SFC Winter Session 2027</h3>
-          <p>Affûte ton jeu et prépare-toi pour la suite. Tarif communiqué à l&#39;inscription.</p>
-          <p class="actions"><a href="/reserver?offre=camp-winter#reservation" class="bouton" data-libelle="Réserver" aria-label="S'inscrire : SFC Winter Session 2027">S&#39;inscrire</a></p>
-        </div>
-      </article><article class="camp" data-camp="2027-04-05">
-        <figure class="media " style="--cadrage:50% 50%">
-  <picture>
-    <img src="/assets/images/camp-printemps-1600.webp" srcset="/assets/images/camp-printemps-640.webp 640w, /assets/images/camp-printemps-1024.webp 1024w, /assets/images/camp-printemps-1600.webp 1600w" sizes="(max-width: 760px) 92vw, 45vw" alt="Jeunes joueurs et coachs d’un camp Success Secret" width="1600" height="1067" loading="lazy" decoding="async">
-  </picture>
-</figure>
-        <div class="camp-corps">
-          <p class="camp-date"><span>Lundi 5 avril 2027 · Saint-Prex</span><span class="camp-compte" data-compte hidden></span></p>
-          <h3>SFC Spring Session 2027</h3>
-          <p>Un coup de boost pour finir la saison en force. Tarif communiqué à l&#39;inscription.</p>
-          <p class="actions"><a href="/reserver?offre=camp-spring#reservation" class="bouton" data-libelle="Réserver" aria-label="S'inscrire : SFC Spring Session 2027">S&#39;inscrire</a></p>
-        </div>
-      </article>
+        <p><strong>Paul Bernardoni</strong> · Yverdon-Sport · gardien<br>Plus de 200 matchs de Ligue 1, et une séance complète au Success Center : NeuroTracker, tests de réactivité Senaptec, force et agilité sur Kineo, vélo avec masque VO2 Max.</p>
+      </div>
     </div>
+    <div class="pros-photos">
+      <figure class="pros-photo pros-photo--1">
+        <figure class="media " data-fx="parallaxe" data-fx-force="8" style="--cadrage:50% 35%">
+  <picture>
+    <img src="/assets/images/temoin-kabacalman-1600.webp" srcset="/assets/images/temoin-kabacalman-1024.webp 1024w, /assets/images/temoin-kabacalman-1168.webp 1168w, /assets/images/temoin-kabacalman-1600.webp 1600w" sizes="(max-width: 760px) 46vw, 24vw" alt="Ali Kabacalman" width="1600" height="2000" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <figcaption><strong>Ali Kabacalman</strong> · FC Sion<span>Après un bilan postural et des séances Kineo, il dit en tirer de meilleures performances et une récupération plus rapide.</span></figcaption>
+      </figure><figure class="pros-photo pros-photo--2">
+        <figure class="media " data-fx="parallaxe" data-fx-force="8" style="--cadrage:50% 35%">
+  <picture>
+    <img src="/assets/images/temoin-martin-1168.webp" srcset="/assets/images/temoin-martin-1024.webp 1024w, /assets/images/temoin-martin-1168.webp 1168w" sizes="(max-width: 760px) 46vw, 24vw" alt="Kevin Martin" width="1168" height="1461" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <figcaption><strong>Kevin Martin</strong> · Yverdon-Sport · gardien<span>Il s&#39;entraîne au NeuroTracker : Success Secret relie ses performances à l&#39;entraînement à celles du match, et construit un programme sur mesure.</span></figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+<section class="camps-bandeau" id="camps" data-camp="2027-02-08">
+  <figure class="media " data-fx="parallaxe" data-fx-force="8" style="--cadrage:50% 55%">
+  <picture>
+    <img src="/assets/images/camp-hiver-1600.webp" srcset="/assets/images/camp-hiver-640.webp 640w, /assets/images/camp-hiver-1024.webp 1024w, /assets/images/camp-hiver-1600.webp 1600w" sizes="100vw" alt="Photo de groupe des jeunes joueurs et des coachs d’un camp Success Secret" width="1600" height="1066" loading="lazy" decoding="async">
+  </picture>
+</figure>
+  <div class="conteneur camps-encart">
+    <div>
+      <p class="sur">Camps 2027 · Saint-Prex</p>
+      <h2 class="h2" data-anime="lignes">Plus qu&#39;un camp, un futur.</h2>
+      <p class="camps-prochain"><span>Prochain camp</span> <strong>SFC Winter Session 2027</strong></p>
+      <p class="camps-date">Lundi 8 février 2027 · Saint-Prex <span class="camp-compte" data-compte hidden></span></p>
+      <p class="camps-texte">Affûte ton jeu et prépare-toi pour la suite. Tarif communiqué à l&#39;inscription.</p>
+      <p class="actions"><a href="/reserver?offre=camp-winter#reservation" class="bouton" data-libelle="Réserver" aria-label="S'inscrire : SFC Winter Session 2027">S&#39;inscrire</a></p>
+    </div>
+    <p class="camps-ensuite" data-camp="2027-04-05"><span>Ensuite</span> <strong>SFC Spring Session 2027</strong> · Lundi 5 avril 2027 <span class="camp-compte" data-compte hidden></span> <a href="/reserver?offre=camp-spring#reservation" class="lien-fleche" data-libelle="Réserver" aria-label="S'inscrire : SFC Spring Session 2027">S&#39;inscrire</a></p>
   </div>
 </section>
 <section class="appel" id="fin">
@@ -329,10 +386,6 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 </section>
 </main>
 <footer class="pied" id="pied">
-  <div class="conteneur pied-haut">
-    <p class="pied-devise" aria-hidden="true">Believe in <em>success.</em></p>
-    <a href="/reserver" class="bouton" data-libelle="Réserver">Réserver</a>
-  </div>
   <div class="conteneur pied-grille">
     <div>
       <p class="pied-marque"><img src="/assets/images/logo-clair.svg" alt="" width="22" height="28"><strong>Success Secret</strong></p>

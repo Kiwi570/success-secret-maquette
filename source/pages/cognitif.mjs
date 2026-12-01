@@ -1,6 +1,6 @@
 /* Coaching cognitif : écran partagé et prix en très grand, NeuroTracker, mini-jeu, Senaptec, tarifs. */
 import { html } from '../../outils/gabarit.mjs';
-import { appel } from '../gabarits/composants.mjs';
+import { appel, jeu } from '../gabarits/composants.mjs';
 
 export const page = { cle: 'cognitif', fichier: 'coaching-cognitif', imagePartage: 'cognitif-ouverture-1280.webp' };
 
@@ -24,7 +24,7 @@ export default (c) => {
   <div class="conteneur grille-2">
     <div>
       <p class="sur">${c.t('cognitif.neuro.sur')}</p>
-      <h2 class="h2" data-anime="lignes">${c.t('cognitif.neuro.titre')}</h2>
+      <h2 class="h2 phrase" data-anime="lignes">${c.t('cognitif.neuro.titre')}</h2>
       <p class="intro" data-anime>${c.t('cognitif.neuro.texte')}</p>
       <h3 style="margin-top:28px;font-size:1rem;text-transform:uppercase;letter-spacing:.12em;color:var(--texte-doux)">${c.t('cognitif.neuro.benefices')}</h3>
       <ol class="benefices" data-anime="cascade">
@@ -36,18 +36,7 @@ export default (c) => {
 </section>
 
 <section class="section clair" id="jeu">
-  <div class="conteneur demo" data-demo data-consigne="${c.s('cognitif.demo.consigne')}" data-suivre="${c.s('cognitif.demo.suivre')}" data-trouver="${c.s('cognitif.demo.trouver')}" data-resultat="${c.s('cognitif.demo.resultat')}" data-relancer="${c.s('cognitif.demo.relancer')}">
-    <div>
-      <p class="sur">${c.t('cognitif.demo.sur')}</p>
-      <h2 class="h2" data-anime="lignes">${c.t('cognitif.demo.titre')}</h2>
-      <p class="intro" data-anime>${c.t('cognitif.demo.texte')}</p>
-    </div>
-    <div class="demo-terrain" data-visuel role="group" aria-label="${c.s('cognitif.demo.region')}" data-effet="demo-neurotracker">
-      ${Array.from({ length: 8 }, (_, i) => html`<button type="button" class="demo-sphere" aria-label="${c.s('cognitif.demo.sphere', { n: i + 1 })}" style="left:${15 + (i % 4) * 23}%;top:${30 + Math.floor(i / 4) * 38}%"></button>`)}
-      <p class="demo-etat" data-demo-etat aria-live="polite">${c.t('commun.demo')}</p>
-      <button type="button" class="bouton demo-lancer" data-demo-lancer>${c.t('cognitif.demo.lancer')}</button>
-    </div>
-  </div>
+  <div class="conteneur">${jeu(c, { id: 'jeu-cognitif' })}</div>
 </section>
 
 <section class="section" id="senaptec">
@@ -55,7 +44,7 @@ export default (c) => {
     ${c.media({ nom: 'cognitif-senaptec', alt: 'Test visuel au Success Center, un œil caché par une palette', cadrage: '60% 35%', sizes: '(max-width: 760px) 92vw, 46vw', attrs: 'data-fx="parallaxe"' })}
     <div>
       <p class="sur">${c.t('cognitif.senaptec.sur')}</p>
-      <h2 class="h2" data-anime="lignes">${c.t('cognitif.senaptec.titre')}</h2>
+      <h2 class="h2 phrase" data-anime="lignes">${c.t('cognitif.senaptec.titre')}</h2>
       <p class="intro" data-anime>${c.t('cognitif.senaptec.texte')}</p>
       <ul class="puces-prix" data-anime="cascade">
         <li><span>Évaluation Senaptec · 1 h</span><strong data-prix>100 CHF</strong></li>

@@ -1,6 +1,6 @@
 /* Les bilans : la roue en très grand, puis les six rayons, chacun dans sa composition. */
 import { html, brut } from '../../outils/gabarit.mjs';
-import { roue, appel } from '../gabarits/composants.mjs';
+import { roue, guide } from '../gabarits/composants.mjs';
 
 export const page = { cle: 'bilans', fichier: 'les-bilans', imagePartage: 'bilan-postural-1024.webp' };
 
@@ -28,8 +28,12 @@ export default (c) => {
       <p class="tete-info" data-info-cle>${c.t('bilans.tete.info')}</p>
     </div>
   </div>
-  ${roue(c, { attrs: 'data-effet="roue"', coeur: 'data-iris-centre="disque"' })}
+  ${roue(c, { attrs: 'data-effet="roue" data-roue-manip data-roue-ancres data-grille="manipuler"', coeur: 'data-iris-centre="disque"' })}
 </section>
+
+<nav class="sommaire-bilans" data-sommaire aria-label="${c.s('bilans.sommaire')}">
+  <ul>${b.map((x) => html`<li><a href="#${x.cle}" data-sans-transition style="--c:${x.couleur}">${x.nom}</a></li>`)}</ul>
+</nav>
 
 <section class="section chapitre" id="postural" style="--c:${P.couleur}">
   <div class="conteneur grille-2">
@@ -105,6 +109,15 @@ export default (c) => {
   </div>
 </section>
 
-${appel(c, { cle: 'bilans', visuel: html`<div class="appel-roue" aria-hidden="true" data-audit-ignorer>${roue(c, { attrs: 'data-effet="roue"', prefixe: '-fin' })}</div>`, action: { page: 'reserver', ancre: 'reservation', params: 'offre=bilan-postural' } })}
+<section class="section clair" id="fin">
+  <div class="conteneur commencer">
+    <div>
+      <p class="sur">${c.t('accueil.guide.sur')}</p>
+      <h2 class="h2" data-anime="lignes">${c.t('bilans.fin.titre')}</h2>
+      <p class="intro" data-anime>${c.t('bilans.fin.texte')}</p>
+    </div>
+    ${guide(c, { id: 'guide-bilans' })}
+  </div>
+</section>
 `;
 };

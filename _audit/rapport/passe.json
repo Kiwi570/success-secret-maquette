@@ -1,15 +1,16 @@
 {
- "id": "20261201-174530-complet-cible-partiel",
- "date": "2026-12-01T17:48:29.923Z",
- "niveau": "complet",
- "pages": "/,/contact,/reserver",
+ "id": "20261201-185828-standard-cible-partiel",
+ "date": "2026-12-01T19:02:55.411Z",
+ "niveau": "standard",
+ "pages": "/,/reserver",
  "etapes": [
   "fichiers",
-  "mesures"
+  "mesures",
+  "parcours"
  ],
- "version": "1",
+ "version": "2",
  "echecs": 0,
- "aRegarder": 8,
+ "aRegarder": 5,
  "nonLances": 0,
  "manquants": 0,
  "statut": "complet"
