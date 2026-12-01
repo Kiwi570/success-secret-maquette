@@ -1,0 +1,291 @@
+<!doctype html>
+<html lang="fr" data-v="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>L&#39;équipe : anciens pros, coachs et spécialistes, Success Secret</title>
+<meta name="description" content="Trois co-fondateurs, un préparateur mental, un physiothérapeute du sport et quatre coachs.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://success-secret-maquette.vercel.app/equipe">
+<style>:root{--fond:#0B0E2A;--texte:#F4F3EF;--voile-fond:#0B0E2A;--ouverture-fond:#0B0E2A;--menu-fond:#0B0E2A}:root { --entete-h: 72px; --barres-h: 0px; } html { background: var(--fond); color: var(--texte); scrollbar-gutter: stable; } body { margin: 0; background: var(--fond); } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime] { opacity: 0; } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime].vu { opacity: 1; } [data-voile] { position: fixed; inset: 0; z-index: 900; background: var(--voile-fond); transform: translateY(100%); visibility: hidden; pointer-events: none; } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) [data-voile] { transform: none; visibility: visible; } html.secours [data-voile] { visibility: hidden !important; } .ouverture-panneau { position: fixed; inset: 0; z-index: 850; display: none; place-content: center; justify-items: center; background: var(--ouverture-fond, var(--voile-fond)); color: var(--fond); text-align: center; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) .ouverture-panneau { display: grid; } html.defilement-bloque, html.defilement-bloque body, html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie), html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) body, html[data-arrivee="voile"]:not(.voile-leve):not(.secours), html[data-arrivee="voile"]:not(.voile-leve):not(.secours) body { overflow: hidden; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) { background-color: var(--ouverture-fond, var(--voile-fond)); } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) { background-color: var(--voile-fond); }</style>
+<script>(function () {
+var d = document.documentElement, ss = null, ls = null;
+try { ss = window.sessionStorage; ls = window.localStorage; } catch (e) {}
+d.classList.add('js');
+var nav = performance.getEntriesByType ? performance.getEntriesByType('navigation')[0] : null;
+var type = nav ? nav.type : 'navigate';
+var depart = null;
+try { depart = JSON.parse(ss.getItem('socle:depart') || 'null'); ss.removeItem('socle:depart'); } catch (e) {}
+if (depart && !(Date.now() - depart.t < 15000)) depart = null;
+var mode = type === 'back_forward' ? 'retour' : type === 'reload' ? 'intro' : depart ? 'voile' : 'intro';
+d.setAttribute('data-arrivee', mode);
+if (mode === 'voile' && depart.couleur) d.style.setProperty('--voile-fond', depart.couleur);
+if (type === 'reload' && 'scrollRestoration' in history) {
+history.scrollRestoration = 'manual';
+}
+try {
+var choisie = ls && ls.getItem('socle:langue');
+var langue = (d.lang || '').slice(0, 2);
+if (choisie && choisie !== langue && type === 'navigate' && !depart) {
+var alt = document.querySelector('link[rel="alternate"][hreflang="' + choisie + '"]');
+if (alt) location.replace(new URL(alt.href).pathname + location.search + location.hash);
+}
+} catch (e) {}
+setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('secours'); }, 2000);
+})();</script>
+<link rel="preload" href="/assets/fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/socle.css?v=1">
+<link rel="stylesheet" href="/assets/css/site.css?v=1">
+<link rel="modulepreload" href="/assets/js/site.js?v=1">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<script src="/assets/vendor/gsap.min.js" defer></script>
+<script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
+<script src="/assets/vendor/SplitText.min.js" defer></script>
+<script type="module" src="/assets/js/site.js?v=1"></script>
+<meta name="theme-color" content="#0B0E2A">
+<link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Success Secret">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="L&#39;équipe : anciens pros, coachs et spécialistes, Success Secret">
+<meta property="og:description" content="Trois co-fondateurs, un préparateur mental, un physiothérapeute du sport et quatre coachs.">
+<meta property="og:url" content="https://success-secret-maquette.vercel.app/equipe">
+<meta property="og:image" content="https://success-secret-maquette.vercel.app/assets/partage/equipe-fr.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Un coach Success Secret sur le terrain">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SportsActivityLocation","name":"Success Secret","url":"https://success-secret-maquette.vercel.app/","email":"info@success-secret.ch","address":{"@type":"PostalAddress","postOfficeBoxNumber":"1355","postalCode":"1001","addressLocality":"Lausanne","addressCountry":"CH"},"description":"Centre de performance football : six bilans (postural, physique, technique, tactique, mental, personnalité), entraînement spécifique technique, coaching cognitif NeuroTracker et Senaptec, camps et abonnements.","sameAs":["https://www.instagram.com/success_secret.ch/","https://www.tiktok.com/@success.secret.6","https://www.facebook.com/successsecret22","https://www.youtube.com/channel/UCrVKPoJacYtIT1vxWglNp6A"]}</script>
+</head>
+<body id="haut">
+<div data-voile data-forme="vague" aria-hidden="true"><svg class="voile-vague voile-vague--haut" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0 120 C 240 20 480 20 720 70 S 1200 130 1440 40 V 120 H 0 Z"/></svg><svg class="voile-vague voile-vague--bas" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0 C 240 100 480 100 720 50 S 1200 -10 1440 80 V 0 H 0 Z"/></svg><div class="voile-contenu"><img src="/assets/images/logo-clair.svg" alt="" width="56" height="56"><span data-voile-libelle>L&#39;équipe</span></div></div>
+<div class="ouverture-panneau" data-ouverture aria-hidden="true">
+  <canvas class="ouverture-spheres" data-audit-ignorer></canvas>
+  <svg class="ouverture-logo" viewBox="25 15 510 660" width="72" height="93" data-ouverture-objet><path class="logo-piece logo-piece--1" d="M 217.387 21.285 C 214.020 23.220, 37.246 199.164, 36.065 201.756 C 35.479 203.042, 35 205.749, 35 207.771 C 35 211.281, 36.805 213.247, 74.750 251.059 C 96.613 272.844, 165.840 341.818, 228.588 404.334 L 342.676 518 347.560 518 L 352.444 518 372.222 498.222 L 392 478.444 392.004 473.972 L 392.008 469.500 263.268 340.803 C 192.460 270.020, 134.128 211.212, 133.640 210.119 C 131.152 204.543, 132.184 203.307, 175.504 159.996 L 217.009 118.500 222.001 118.500 L 226.994 118.500 286.747 178.013 C 396.054 286.881, 390.930 282, 395.901 282 C 399.457 282, 400.788 281.412, 403.600 278.600 L 407 275.200 406.995 238.350 C 406.990 205.024, 406.823 201.236, 405.245 198.740 C 402.995 195.181, 229.208 22.710, 226.316 21.166 C 223.541 19.685, 220.091 19.731, 217.387 21.285"/><path class="logo-piece logo-piece--2" d="M 358.500 21.844 C 352.765 25.570, 321.031 58.402, 320.158 61.512 C 318.434 67.657, 319.674 69.162, 358.721 108.285 C 447.593 197.331, 523.705 271.888, 526.434 272.573 C 529.848 273.430, 535.270 271.044, 537.441 267.730 C 539.520 264.557, 541.008 197.585, 539.127 191.884 C 538.213 189.115, 518.465 168.981, 453.467 104.547 C 360.524 12.411, 365.862 17.061, 358.500 21.844"/><path class="logo-piece logo-piece--3" d="M 217.500 162.417 C 213.090 164.421, 178.296 199.909, 177.466 203.250 C 177.091 204.762, 177.090 207.221, 177.464 208.713 C 177.920 210.531, 220.658 253.794, 307.120 339.963 L 436.095 468.500 436.012 472.500 C 435.966 474.700, 435.383 477.443, 434.715 478.595 C 432.591 482.256, 352.599 560.689, 350.228 561.435 C 344.285 563.303, 344.580 563.572, 260.025 479.398 L 178.260 398 173.852 398 C 168.570 398, 165.286 400.072, 163.394 404.599 C 161.391 409.393, 161.359 474.546, 163.358 479.282 C 164.175 481.220, 199.969 517.589, 253.328 570.699 C 348.124 665.053, 344.948 662.196, 351.323 658.840 C 355.852 656.457, 532.186 480.799, 533.709 477.155 C 534.510 475.238, 534.844 472.568, 534.487 470.943 C 533.951 468.500, 301.820 235.492, 240 175.342 C 225.623 161.354, 223.070 159.887, 217.500 162.417"/><path class="logo-piece logo-piece--4" d="M 36.321 408.613 C 30.058 411.702, 29.897 412.887, 30.214 453.475 L 30.500 489.997 99.500 559.076 C 189.722 649.400, 200.824 660, 205.214 660 C 209.889 660, 211.385 658.815, 230.318 640.113 C 250.534 620.143, 252.455 617.031, 248.715 610.322 C 246.592 606.515, 47.331 409.076, 44.541 408.016 C 41.032 406.681, 40.101 406.749, 36.321 408.613"/></svg>
+  <p class="ouverture-nom">Success Secret</p>
+  <p class="ouverture-ligne">Believe in progress</p>
+</div>
+<a class="evitement" href="#contenu">Aller au contenu</a>
+<header data-entete>
+  <div class="entete-rangee">
+    <a class="entete-logo" href="/" aria-label="Success Secret, accueil" data-libelle="Accueil">
+      <img src="/assets/images/logo-clair.svg" alt="" width="28" height="36"><span>Success Secret</span>
+    </a>
+    <nav data-nav aria-label="Navigation principale">
+      <ul><li><a href="/les-bilans" data-libelle="Les bilans">Les bilans</a></li><li><a href="/coaching-cognitif" data-libelle="Coaching cognitif">Coaching cognitif</a></li><li><a href="/equipe" data-libelle="L&#39;équipe" aria-current="page">L&#39;équipe</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li></ul>
+    </nav>
+    <div class="entete-actions">
+      <a class="bouton" href="/reserver" data-libelle="Réserver">Réserver</a>
+      <button type="button" data-menu-bouton aria-controls="menu" aria-expanded="false" data-libelle-ouvrir="Menu" data-libelle-fermer="Fermer"><span data-libelle-bouton>Menu</span></button>
+      <a class="menu-sansjs" href="#menu" data-menu-lien>Menu</a>
+    </div>
+  </div>
+</header>
+<script>/* Avant le premier affichage : rangées de la navigation (même règle que ajusterNav dans assets/js/socle/entete.js)
+   et hauteur réelle de l'en-tête, pour que rien ne saute quand le JavaScript du site prend la main. */
+(function () {
+  var h = document.documentElement, u = document.querySelector('[data-nav] ul'), e = document.querySelector('[data-entete]');
+  if (u) {
+    var deborde = function () { return u.scrollWidth > u.clientWidth + 1; }, c = deborde();
+    if (c && window.matchMedia('(min-width: 900px)').matches) {
+      h.classList.add('nav-deux-rangees'); c = deborde();
+      if (c) { h.classList.add('nav-deux-lignes'); var a = u.querySelector('a'); c = !a || u.getBoundingClientRect().height > a.getBoundingClientRect().height * 2.5; }
+      if (c) h.classList.remove('nav-deux-rangees', 'nav-deux-lignes');
+    }
+    if (c) h.classList.add('nav-compacte');
+  }
+  if (e) h.style.setProperty('--entete-h', Math.round(e.getBoundingClientRect().height) + 'px');
+})();</script>
+<span id="menu-ferme" aria-hidden="true"></span>
+<div id="menu" data-menu role="dialog" aria-modal="true" aria-label="Menu">
+  <p class="menu-sansjs-fermer"><a href="#menu-ferme">Fermer</a></p>
+  <ul><li style="--i:0"><a href="/" class="menu-lien" data-libelle="Accueil">Accueil</a></li><li style="--i:1"><a href="/les-bilans" class="menu-lien" data-libelle="Les bilans">Les bilans</a></li><li style="--i:2"><a href="/coaching-cognitif" class="menu-lien" data-libelle="Coaching cognitif">Coaching cognitif</a></li><li style="--i:3"><a href="/equipe" class="menu-lien" data-libelle="L&#39;équipe" aria-current="page">L&#39;équipe</a></li><li style="--i:4"><a href="/reserver" class="menu-lien" data-libelle="Réserver">Réserver</a></li><li style="--i:5"><a href="/contact" class="menu-lien" data-libelle="Contact">Contact</a></li></ul>
+  <p class="menu-action"><a href="/reserver" class="bouton" data-libelle="Réserver">Réserver</a></p>
+  <p class="menu-contact">Écrire à <span class="email-texte">info@success-secret.ch</span></p>
+</div>
+<main id="contenu" tabindex="-1">
+<section class="tete-equipe" id="debut">
+  <div class="conteneur">
+    <div>
+      <p class="sur" data-anime>L&#39;équipe</p>
+      <h1 data-anime="lignes">Anciens pros, coachs, <em>spécialistes.</em></h1>
+    </div>
+    <div data-anime>
+      <p class="intro masque-ecran-bas masque-petit">Neuf personnes autour du joueur : des fondateurs passés par le football professionnel, des coachs de terrain, un préparateur mental et un physiothérapeute du sport.</p>
+      <p class="actions"><a href="/contact?sujet=autre#message" class="bouton" data-libelle="Contact" data-action-principale data-survol="magnetique">Rencontrer l&#39;équipe au centre</a></p>
+      <p class="tete-info" data-info-cle>3 co-fondateurs · 2 spécialistes · 4 coachs</p>
+    </div>
+  </div>
+  <div class="bande" data-iris-centre data-fx="vitesse" data-fx-force="2">
+    <figure class="media " style="--cadrage:50% 28%">
+  <picture>
+    <img src="/assets/images/equipe-sebastien-800.webp" srcset="/assets/images/equipe-sebastien-480.webp 480w, /assets/images/equipe-sebastien-800.webp 800w" sizes="210px" alt="Sébastien Le Neün" width="800" height="1000" fetchpriority="high" loading="eager" decoding="async">
+  </picture>
+</figure><figure class="media " style="--cadrage:50% 28%">
+  <picture>
+    <img src="/assets/images/equipe-alexandre-800.webp" srcset="/assets/images/equipe-alexandre-480.webp 480w, /assets/images/equipe-alexandre-800.webp 800w" sizes="210px" alt="Alexandre Badibanga" width="800" height="1000" fetchpriority="high" loading="eager" decoding="async">
+  </picture>
+</figure><figure class="media " style="--cadrage:50% 28%">
+  <picture>
+    <img src="/assets/images/equipe-vincent-800.webp" srcset="/assets/images/equipe-vincent-480.webp 480w, /assets/images/equipe-vincent-800.webp 800w" sizes="210px" alt="Vincent Leclercq" width="800" height="1000" fetchpriority="high" loading="eager" decoding="async">
+  </picture>
+</figure><figure class="media " style="--cadrage:50% 28%">
+  <picture>
+    <img src="/assets/images/equipe-yann-480.webp" srcset="/assets/images/equipe-yann-480.webp 480w" sizes="210px" alt="Yann Ducret" width="480" height="600" fetchpriority="high" loading="eager" decoding="async">
+  </picture>
+</figure><figure class="media " style="--cadrage:50% 28%">
+  <picture>
+    <img src="/assets/images/equipe-paul-480.webp" srcset="/assets/images/equipe-paul-480.webp 480w" sizes="210px" alt="Paul Craciun" width="480" height="600" fetchpriority="high" loading="eager" decoding="async">
+  </picture>
+</figure><figure class="media " style="--cadrage:50% 28%">
+  <picture>
+    <img src="/assets/images/equipe-vadim-480.webp" srcset="/assets/images/equipe-vadim-480.webp 480w" sizes="210px" alt="Vadim" width="480" height="600" loading="lazy" decoding="async">
+  </picture>
+</figure><figure class="media " style="--cadrage:50% 28%">
+  <picture>
+    <img src="/assets/images/equipe-lancelot-480.webp" srcset="/assets/images/equipe-lancelot-480.webp 480w" sizes="210px" alt="Lancelot" width="480" height="600" loading="lazy" decoding="async">
+  </picture>
+</figure><figure class="media " style="--cadrage:50% 28%">
+  <picture>
+    <img src="/assets/images/equipe-matteo-480.webp" srcset="/assets/images/equipe-matteo-480.webp 480w" sizes="210px" alt="Matteo" width="480" height="600" loading="lazy" decoding="async">
+  </picture>
+</figure><figure class="media " style="--cadrage:50% 28%">
+  <picture>
+    <img src="/assets/images/equipe-laurent-480.webp" srcset="/assets/images/equipe-laurent-480.webp 480w" sizes="210px" alt="Laurent" width="480" height="600" loading="lazy" decoding="async">
+  </picture>
+</figure>
+  </div>
+</section>
+<section class="section clair" id="fondateurs">
+  <div class="conteneur">
+    <p class="sur">Les co-fondateurs</p>
+    <h2 class="h2" data-anime="lignes">Ceux qui ont lancé la roue.</h2>
+    <ul class="fondateurs" data-anime="cascade">
+      <li class="fondateur">
+        <figure class="media " style="--cadrage:50% 30%">
+  <picture>
+    <img src="/assets/images/equipe-sebastien-800.webp" srcset="/assets/images/equipe-sebastien-480.webp 480w, /assets/images/equipe-sebastien-800.webp 800w" sizes="(max-width: 860px) 150px, 30vw" alt="Sébastien Le Neün" width="800" height="1000" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <h3>Sébastien Le Neün</h3><p class="role">Co-fondateur · spécialiste NeuroTracker et Senaptec</p><p>Ancien footballeur professionnel, référent officiel NeuroTrackerX et formateur en optimisation de la performance, dans le sensori-moteur et le cognitif.</p>
+      </li><li class="fondateur">
+        <figure class="media " style="--cadrage:50% 30%">
+  <picture>
+    <img src="/assets/images/equipe-alexandre-800.webp" srcset="/assets/images/equipe-alexandre-480.webp 480w, /assets/images/equipe-alexandre-800.webp 800w" sizes="(max-width: 860px) 150px, 30vw" alt="Alexandre Badibanga" width="800" height="1000" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <h3>Alexandre Badibanga</h3><p class="role">Co-fondateur · coach M15-M16 Élite</p><p>Coach spécifique technique, plus de dix ans d&#39;expérience, passé par la Challenge League.</p>
+      </li><li class="fondateur">
+        <figure class="media " style="--cadrage:50% 30%">
+  <picture>
+    <img src="/assets/images/equipe-vincent-800.webp" srcset="/assets/images/equipe-vincent-480.webp 480w, /assets/images/equipe-vincent-800.webp 800w" sizes="(max-width: 860px) 150px, 30vw" alt="Vincent Leclercq" width="800" height="1000" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <h3>Vincent Leclercq</h3><p class="role">Co-fondateur · expert biomédical</p><p>Expert en orthopédie depuis 1997, spécialiste de l&#39;articulation du genou. Il mène les bilans posturaux.</p>
+      </li>
+    </ul>
+  </div>
+</section>
+<section class="section" id="specialistes">
+  <div class="conteneur">
+    <p class="sur">Les spécialistes</p>
+    <h2 class="h2" data-anime="lignes">La tête et le corps.</h2>
+    <ul class="specialistes" data-anime="cascade">
+      <li class="specialiste"><figure class="media " style="--cadrage:50% 30%">
+  <picture>
+    <img src="/assets/images/equipe-yann-480.webp" srcset="/assets/images/equipe-yann-480.webp 480w" sizes="120px" alt="Yann Ducret" width="480" height="600" loading="lazy" decoding="async">
+  </picture>
+</figure><div><h3>Yann Ducret</h3><p>Préparateur mental</p></div></li><li class="specialiste"><figure class="media " style="--cadrage:50% 30%">
+  <picture>
+    <img src="/assets/images/equipe-paul-480.webp" srcset="/assets/images/equipe-paul-480.webp 480w" sizes="120px" alt="Paul Craciun" width="480" height="600" loading="lazy" decoding="async">
+  </picture>
+</figure><div><h3>Paul Craciun</h3><p>Physiothérapeute du sport MSc</p></div></li>
+    </ul>
+  </div>
+</section>
+<section class="section" id="coachs" style="padding-top:0">
+  <div class="conteneur grille-2" style="align-items:start">
+    <div>
+      <p class="sur">Les coachs</p>
+      <h2 class="h2" data-anime="lignes">Sur le terrain, chaque semaine.</h2>
+      <ul class="coachs" style="grid-template-columns:repeat(2,minmax(0,1fr))" data-anime="cascade">
+        <li class="coach"><figure class="media " style="--cadrage:50% 30%">
+  <picture>
+    <img src="/assets/images/equipe-vadim-480.webp" srcset="/assets/images/equipe-vadim-480.webp 480w" sizes="(max-width: 760px) 44vw, 22vw" alt="Coach Vadim" width="480" height="600" loading="lazy" decoding="async">
+  </picture>
+</figure><h3>Vadim</h3><p>Coach</p></li><li class="coach"><figure class="media " style="--cadrage:50% 30%">
+  <picture>
+    <img src="/assets/images/equipe-lancelot-480.webp" srcset="/assets/images/equipe-lancelot-480.webp 480w" sizes="(max-width: 760px) 44vw, 22vw" alt="Coach Lancelot" width="480" height="600" loading="lazy" decoding="async">
+  </picture>
+</figure><h3>Lancelot</h3><p>Coach</p></li><li class="coach"><figure class="media " style="--cadrage:50% 30%">
+  <picture>
+    <img src="/assets/images/equipe-matteo-480.webp" srcset="/assets/images/equipe-matteo-480.webp 480w" sizes="(max-width: 760px) 44vw, 22vw" alt="Coach Matteo" width="480" height="600" loading="lazy" decoding="async">
+  </picture>
+</figure><h3>Matteo</h3><p>Coach</p></li><li class="coach"><figure class="media " style="--cadrage:50% 30%">
+  <picture>
+    <img src="/assets/images/equipe-laurent-480.webp" srcset="/assets/images/equipe-laurent-480.webp 480w" sizes="(max-width: 760px) 44vw, 22vw" alt="Coach Laurent" width="480" height="600" loading="lazy" decoding="async">
+  </picture>
+</figure><h3>Laurent</h3><p>Coach</p></li>
+      </ul>
+    </div>
+    <figure class="media " data-fx="parallaxe" style="aspect-ratio:4/5.4;position:sticky;top:calc(var(--entete-h) + 24px)" style="--cadrage:50% 40%">
+  <picture>
+    <img src="/assets/images/equipe-ouverture-1280.webp" srcset="/assets/images/equipe-ouverture-640.webp 640w, /assets/images/equipe-ouverture-960.webp 960w, /assets/images/equipe-ouverture-1280.webp 1280w" sizes="(max-width: 760px) 92vw, 46vw" alt="Un coach Success Secret marche sur le terrain sous un ciel bleu" width="1280" height="1600" loading="lazy" decoding="async">
+  </picture>
+</figure>
+  </div>
+</section>
+<section class="section appel-court nuit" id="fin">
+  <figure class="media appel-fond" data-fx="zoom" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/camp-printemps-1600.webp" srcset="/assets/images/camp-printemps-640.webp 640w, /assets/images/camp-printemps-1024.webp 1024w, /assets/images/camp-printemps-1600.webp 1600w" sizes="100vw" alt="Jeunes joueurs et coachs réunis sur le terrain synthétique" width="1600" height="1067" loading="lazy" decoding="async">
+  </picture>
+</figure>
+  <div class="conteneur">
+    <p class="sur">Réserver</p>
+    <h2 class="h2" data-anime="lignes">Une question pour l&#39;un d&#39;eux ?</h2>
+    <p class="intro" data-anime>Écrivez-nous : la bonne personne vous répond.</p>
+    <p class="actions" data-anime>
+      <a href="/reserver?offre=groupe#reservation" class="bouton" data-libelle="Réserver" data-survol="magnetique">Réserver une séance</a>
+      <a href="/contact#message" class="bouton bouton--contour" data-libelle="Contact">Écrire à l&#39;équipe</a>
+    </p>
+  </div>
+</section>
+</main>
+<footer class="pied" id="pied">
+  <div class="conteneur pied-haut">
+    <p class="pied-devise" aria-hidden="true">Believe in <em>success.</em></p>
+    <a href="/reserver" class="bouton" data-libelle="Réserver">Réserver</a>
+  </div>
+  <div class="conteneur pied-grille">
+    <div>
+      <p class="pied-marque"><img src="/assets/images/logo-clair.svg" alt="" width="22" height="28"><strong>Success Secret</strong></p>
+      <p>Centre de performance football à Saint-Prex. Bilans, entraînement spécifique et coaching cognitif, pensés par d&#39;anciens footballeurs professionnels.</p>
+    </div>
+    <nav aria-label="Sommaire">
+      <p><strong>Sommaire</strong></p>
+      <ul><li><a href="/" data-libelle="Accueil">Accueil</a></li><li><a href="/les-bilans" data-libelle="Les bilans">Les bilans</a></li><li><a href="/coaching-cognitif" data-libelle="Coaching cognitif">Coaching cognitif</a></li><li><a href="/equipe" data-libelle="L&#39;équipe" aria-current="page">L&#39;équipe</a></li><li><a href="/reserver" data-libelle="Réserver">Réserver</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li></ul>
+    </nav>
+    <div>
+      <p><strong>Contact</strong></p>
+      <p>Écrire à<br><span class="email-texte">info@success-secret.ch</span></p>
+      <p>Saint-Prex (VD)<br>Case postale 1355, 1001 Lausanne</p>
+    </div>
+    <div>
+      <p><strong>Suivre nos activités</strong></p>
+      <ul><li><a href="https://www.instagram.com/success_secret.ch/" target="_blank" rel="noopener">Instagram<span class="visuellement-cache"> (nouvel onglet)</span></a></li><li><a href="https://www.tiktok.com/@success.secret.6" target="_blank" rel="noopener">TikTok<span class="visuellement-cache"> (nouvel onglet)</span></a></li><li><a href="https://www.facebook.com/successsecret22" target="_blank" rel="noopener">Facebook<span class="visuellement-cache"> (nouvel onglet)</span></a></li><li><a href="https://www.youtube.com/channel/UCrVKPoJacYtIT1vxWglNp6A" target="_blank" rel="noopener">YouTube<span class="visuellement-cache"> (nouvel onglet)</span></a></li></ul>
+    </div>
+  </div>
+  <div class="conteneur pied-bas">
+    <p>Mentions légales · Politique de confidentialité : à compléter</p>
+    <p>Maquette de démonstration. Réservations et formulaires simulés : rien n&#39;est envoyé.</p>
+    <p><a href="#haut" data-sans-transition>Retour en haut</a></p>
+  </div>
+</footer>
+<div data-barre-fixe>
+  <a href="/contact" class="bouton bouton--contour" data-libelle="Contact">Contact</a>
+  <a class="bouton" href="/reserver" data-libelle="Réserver">Réserver</a>
+</div>
+</body>
+</html>

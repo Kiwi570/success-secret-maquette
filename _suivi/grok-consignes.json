@@ -1,0 +1,64 @@
+{
+  "client": "Success Secret",
+  "activite": "sport",
+  "direction": "Nuit bleue",
+  "date": "2026-12-01T16:02:23.608Z",
+  "images": [
+    {
+      "nom": "bilan-tactique",
+      "fichier": "grok-analyse-video.jpg",
+      "page": "bilans",
+      "emplacement": "Bilan tactique (photo du chapitre)",
+      "role": "galerie",
+      "format": "4:5",
+      "grok": "784×1168",
+      "priorite": "Conseillée",
+      "gabarit": "scene-metier",
+      "pieges": [],
+      "consigne": "Over-the-shoulder view of a video analyst seen from behind in a dark analysis room, a large wall display glowing with a top-down view of a football pitch and abstract tactical arrows and dots, no interface, no readable text, no numbers, the analyst's face fully out of frame, only the back of the head and shoulders in silhouette, cool blue glow on the shoulders. Vertical composition, aspect ratio 4:5, main subject well inside the central area with generous margins on every side, so the image can be cropped. Cinematic editorial sports photography, focused, premium, calm before the effort mood, palette of deep midnight navy, cool white floodlight, a touch of icy cyan, no warm orange, cold white stadium floodlights at night with soft blue mist, tactile artificial turf pitch with crisp white lines, set in a modern football training ground beside a lake in western Switzerland, without any landmark on a clear winter night, high contrast, a single rim light, soft film grain, shallow depth of field, clean modern composition with generous negative space, 35mm look, photorealistic. No visible face, no brand on equipment or clothing, no race bib number, no podium, no medal, no mechanically wrong equipment, no posture that contradicts the sport. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "appel-terrain-nuit",
+      "fichier": "grok-terrain-nuit.jpg",
+      "page": "accueil",
+      "emplacement": "Accueil, appel final (grande image plein cadre sous la citation de Sénèque) (ordinateur)",
+      "role": "section-fond",
+      "format": "16:9",
+      "grok": "1168×784",
+      "priorite": "Indispensable",
+      "gabarit": "ouverture",
+      "pieges": [
+        "paysage qui dérive"
+      ],
+      "consigne": "Wide landscape of an empty artificial-turf football training pitch at night under four floodlights, seen from a low angle at the corner, white lines receding into soft blue mist, one football resting on the penalty spot far away in cold white stadium floodlights at night with soft blue mist, crisp shadows, a single faint trace of the sport crossing the frame at most, nothing else, no people. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, generous empty space on the left third of the frame for a title. Cinematic editorial sports photography, focused, premium, calm before the effort mood, palette of deep midnight navy, cool white floodlight, a touch of icy cyan, no warm orange, cold white stadium floodlights at night with soft blue mist, tactile artificial turf pitch with crisp white lines, set in a modern football training ground beside a lake in western Switzerland, without any landmark on a clear winter night, high contrast, a single rim light, soft film grain, shallow depth of field, clean modern composition with generous negative space, 35mm look, photorealistic. No visible face, no brand on equipment or clothing, no race bib number, no podium, no medal, no mechanically wrong equipment, no posture that contradicts the sport. A modern football training ground beside a lake in western Switzerland, without any landmark landscape only, described by its real features: no tea plantation, no rice terraces, no high mountains, no tropical vegetation, no power lines, no pylons, no modern buildings. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "appel-terrain-nuit",
+      "fichier": "grok-terrain-nuit-mobile.jpg",
+      "page": "accueil",
+      "emplacement": "Accueil, appel final (grande image plein cadre sous la citation de Sénèque) (téléphone)",
+      "role": "section-fond",
+      "format": "9:16",
+      "grok": "784×1168",
+      "priorite": "Indispensable",
+      "gabarit": "ouverture",
+      "pieges": [
+        "paysage qui dérive"
+      ],
+      "consigne": "Wide landscape of an empty artificial-turf football training pitch at night under four floodlights, seen from a low angle at the corner, white lines receding into soft blue mist, one football resting on the penalty spot far away in cold white stadium floodlights at night with soft blue mist, crisp shadows, a single faint trace of the sport crossing the frame at most, nothing else, no people. Vertical composition, aspect ratio 9:16, highest resolution available, at least 1080 pixels wide, main subject well inside the central area with generous margins on every side, so the image can be cropped, main subject in the lower half, quiet uncluttered area in the upper half for a title. Cinematic editorial sports photography, focused, premium, calm before the effort mood, palette of deep midnight navy, cool white floodlight, a touch of icy cyan, no warm orange, cold white stadium floodlights at night with soft blue mist, tactile artificial turf pitch with crisp white lines, set in a modern football training ground beside a lake in western Switzerland, without any landmark on a clear winter night, high contrast, a single rim light, soft film grain, shallow depth of field, clean modern composition with generous negative space, 35mm look, photorealistic. No visible face, no brand on equipment or clothing, no race bib number, no podium, no medal, no mechanically wrong equipment, no posture that contradicts the sport. A modern football training ground beside a lake in western Switzerland, without any landmark landscape only, described by its real features: no tea plantation, no rice terraces, no high mountains, no tropical vegetation, no power lines, no pylons, no modern buildings. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "page-404",
+      "fichier": "grok-ballon-404.jpg",
+      "page": "404",
+      "emplacement": "Page 404, en tête de page",
+      "role": "section-fond",
+      "format": "16:9",
+      "grok": "1168×784",
+      "priorite": "Indispensable",
+      "gabarit": "404",
+      "pieges": [],
+      "consigne": "A single white football left alone near the corner flag of an empty pitch at night. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, generous empty space on the left third of the frame for a title. Cinematic editorial sports photography, focused, premium, calm before the effort mood, palette of deep midnight navy, cool white floodlight, a touch of icy cyan, no warm orange, cold white stadium floodlights at night with soft blue mist, tactile artificial turf pitch with crisp white lines, set in a modern football training ground beside a lake in western Switzerland, without any landmark on a clear winter night, high contrast, a single rim light, soft film grain, shallow depth of field, clean modern composition with generous negative space, 35mm look, photorealistic. No visible face, no brand on equipment or clothing, no race bib number, no podium, no medal, no mechanically wrong equipment, no posture that contradicts the sport. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    }
+  ]
+}

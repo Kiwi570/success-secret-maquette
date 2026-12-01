@@ -1,0 +1,21 @@
+{
+  "nom": "Success Secret",
+  "adresse": "https://success-secret-maquette.vercel.app",
+  "siteActuel": "www.success-secret.ch",
+  "version": 1,
+  "langues": ["fr"],
+  "navigation": ["accueil", "bilans", "cognitif", "equipe", "reserver", "contact"],
+  "actionEntete": { "page": "reserver", "ancre": "" },
+  "couleurs": { "fond": "#0B0E2A", "texte": "#F4F3EF", "voile": "#0B0E2A", "theme": "#0B0E2A", "ouverture": "#0B0E2A", "menu": "#0B0E2A" },
+  "formeVoile": "vague",
+  "contact": { "email": "info@success-secret.ch", "adresse": "Case postale 1355, 1001 Lausanne", "lieu": "Saint-Prex (VD)" },
+  "reseaux": [
+    { "nom": "Instagram", "url": "https://www.instagram.com/success_secret.ch/" },
+    { "nom": "TikTok", "url": "https://www.tiktok.com/@success.secret.6" },
+    { "nom": "Facebook", "url": "https://www.facebook.com/successsecret22" },
+    { "nom": "YouTube", "url": "https://www.youtube.com/channel/UCrVKPoJacYtIT1vxWglNp6A" }
+  ],
+  "polices": ["/assets/fonts/archivo.woff2"],
+  "imagePartage": "accueil-ouverture-1280.webp",
+  "curseur": false
+}

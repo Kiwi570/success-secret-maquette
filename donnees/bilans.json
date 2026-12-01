@@ -1,0 +1,97 @@
+[
+ {
+  "cle": "postural",
+  "nom": "Postural",
+  "couleur": "#FF6B00",
+  "image": "bilan-postural",
+  "cadrage": "50% 45%",
+  "court": "La posture au repos et en mouvement : déséquilibres, tensions, anomalies.",
+  "texte": "Proportions du corps, mouvements, équilibre et analyse de la marche : le bilan repère les déséquilibres, les tensions musculaires et les anomalies posturales, y compris pendant la croissance. Il débouche sur un plan de rééquilibrage personnalisé, avec exercices correctifs, conseils et suivi.",
+  "points": [
+   "Posture au repos et en mouvement",
+   "Tests d'équilibre et analyse de la marche",
+   "Plan de rééquilibrage et exercices correctifs"
+  ],
+  "prix": "1 h · 150 CHF",
+  "service": "postural"
+ },
+ {
+  "cle": "physique",
+  "nom": "Physique",
+  "couleur": "#E8365D",
+  "image": "bilan-physique",
+  "cadrage": "50% 50%",
+  "court": "Six tests, comparés à des milliers de résultats de la même catégorie d'âge.",
+  "texte": "Détente, sprint, agilité, capacité musculaire et endurance : six tests mesurés sur le terrain. Les résultats sont comparés à une base de plusieurs milliers de résultats, par rapport à la moyenne de la catégorie d'âge du joueur. Le joueur reçoit un accès pour consulter et comparer ses résultats.",
+  "points": [
+   "Six tests sur le terrain",
+   "Comparaison par catégorie d'âge",
+   "Accès en ligne aux résultats"
+  ],
+  "prix": "dès 40 CHF par joueur",
+  "service": "physique"
+ },
+ {
+  "cle": "technique",
+  "nom": "Technique",
+  "couleur": "#9B3DF5",
+  "image": "bilan-technique",
+  "cadrage": "50% 45%",
+  "court": "Une batterie de tests propre au poste du joueur.",
+  "texte": "Une batterie de tests complets évalue la technique propre du joueur en fonction de son poste. Ensuite, le travail renforce ses points forts tout en diminuant ses points faibles.",
+  "points": [
+   "Tests selon le poste",
+   "Points forts et points faibles",
+   "Travail spécifique ensuite"
+  ],
+  "prix": "",
+  "service": "technique"
+ },
+ {
+  "cle": "tactique",
+  "nom": "Tactique",
+  "couleur": "#6EE7F9",
+  "image": "grok/bilan-tactique",
+  "cadrage": "50% 40%",
+  "court": "Les matchs du joueur, analysés en vidéo par un analyste professionnel.",
+  "texte": "Le joueur est analysé tactiquement à partir du visionnage de ses matchs. Un analyste vidéo professionnel en tire des conclusions propres à son profil et à son poste.",
+  "points": [
+   "Visionnage des matchs",
+   "Analyste vidéo professionnel",
+   "Conclusions selon le poste"
+  ],
+  "prix": "",
+  "service": "tactique"
+ },
+ {
+  "cle": "mental",
+  "nom": "Mental",
+  "couleur": "#7CF08E",
+  "image": "bilan-mental",
+  "cadrage": "50% 35%",
+  "court": "Stress, concentration, prise de décision : l'aspect longtemps négligé.",
+  "texte": "Ce bilan travaille un aspect longtemps négligé dans le football : la gestion du stress, la concentration, la prise de décision et la résilience. L'entraînement cognitif passe par le NeuroTracker, sur trois axes : prise d'information, prise de décision et concentration.",
+  "points": [
+   "Gestion du stress et concentration",
+   "Prise d'information et de décision",
+   "Entraînement cognitif NeuroTracker"
+  ],
+  "prix": "Évaluation NeuroTracker · 1 h · 80 CHF",
+  "service": "neurotracker"
+ },
+ {
+  "cle": "personnalite",
+  "nom": "Personnalité",
+  "couleur": "#EAF54E",
+  "image": "bilan-personnalite",
+  "cadrage": "50% 30%",
+  "court": "Le sixième rayon de la roue, détaillé sur demande.",
+  "texte": "Le bilan Personnalité complète la roue du succès. Son déroulé vous est détaillé sur demande, au moment de construire le profil complet du joueur.",
+  "points": [
+   "Sixième rayon de la roue",
+   "Déroulé détaillé sur demande"
+  ],
+  "prix": "",
+  "service": "personnalite"
+ }
+]

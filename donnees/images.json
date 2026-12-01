@@ -1,0 +1,2736 @@
+{
+  "accueil-ouverture": {
+    "nom": "accueil-ouverture",
+    "source": "recu/success-secret-recu/sports-performance-5.jpg",
+    "role": "galerie",
+    "alt": "Un joueur ajuste ses lunettes 3D avant une séance NeuroTracker au Success Center",
+    "grok": false,
+    "mention": null,
+    "beaute": 5,
+    "empreinte": "3f2d3db3b0f7f03d",
+    "ratio": "4:5",
+    "largeurs": [
+      640,
+      960,
+      1280
+    ],
+    "mobile": null,
+    "cadrage": "42% 36%",
+    "sujet": {
+      "x": 27.3,
+      "y": 34.8,
+      "l": 34.3,
+      "h": 36.3
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.43,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.27,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.22,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.18,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1333,
+      "height": 1666,
+      "source": [
+        1333,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "accueil-ouverture-640.webp",
+      "accueil-ouverture-960.webp",
+      "accueil-ouverture-1280.webp"
+    ],
+    "poids": {
+      "accueil-ouverture-640.webp": 25392,
+      "accueil-ouverture-960.webp": 43326,
+      "accueil-ouverture-1280.webp": 64916
+    },
+    "media": "c.media({ nom: 'accueil-ouverture', alt: \"Un joueur ajuste ses lunettes 3D avant une séance NeuroTracker au Success Center\", cadrage: '42% 36%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 5' })"
+  },
+  "accueil-crampons": {
+    "nom": "accueil-crampons",
+    "source": "recu/success-secret-recu/specifique-technique-individuel.jpg",
+    "role": "galerie",
+    "alt": "Crampons, coupelle et pelouse synthétique pendant une séance individuelle",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "9f95f24b666d60fe",
+    "ratio": "4:5",
+    "largeurs": [
+      1024,
+      1168
+    ],
+    "mobile": null,
+    "cadrage": "50% 23%",
+    "sujet": {
+      "x": 19.8,
+      "y": 0.6,
+      "l": 58.9,
+      "h": 74.2
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.29,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.24,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.23,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.23,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 347,
+      "top": 0,
+      "width": 1066,
+      "height": 1333,
+      "source": [
+        2000,
+        1333
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "largeurs retirées (source trop petite) : 1600"
+    ],
+    "avertissements": [
+      "agrandie 1,1 fois (source de 1066 px après recadrage)"
+    ],
+    "fichiers": [
+      "accueil-crampons-1024.webp",
+      "accueil-crampons-1168.webp"
+    ],
+    "poids": {
+      "accueil-crampons-1024.webp": 248372,
+      "accueil-crampons-1168.webp": 283546
+    },
+    "media": "c.media({ nom: 'accueil-crampons', alt: \"Crampons, coupelle et pelouse synthétique pendant une séance individuelle\", cadrage: '50% 23%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 5' })"
+  },
+  "accueil-centre": {
+    "nom": "accueil-centre",
+    "source": "recu/success-secret-recu/bilan-postural.jpg",
+    "role": "section-fond",
+    "alt": "La salle du Success Center : tapis de course, sol bleu nuit tracé de lignes blanches",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "083de064f0b007a0",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      1280,
+      1920,
+      2560
+    ],
+    "mobile": {
+      "ratio": "9:16",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "50% 50%"
+    },
+    "cadrage": "36% 50%",
+    "sujet": {
+      "x": 3.5,
+      "y": 16.5,
+      "l": 42.9,
+      "h": 73.5
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.35,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.2,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.12,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.07,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 53,
+      "width": 2000,
+      "height": 1125,
+      "source": [
+        2000,
+        1500
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,28 fois (source de 2000 px après recadrage)"
+    ],
+    "fichiers": [
+      "accueil-centre-640.webp",
+      "accueil-centre-1280.webp",
+      "accueil-centre-1920.webp",
+      "accueil-centre-2560.webp",
+      "accueil-centre-mobile-640.webp",
+      "accueil-centre-mobile-1080.webp"
+    ],
+    "poids": {
+      "accueil-centre-640.webp": 24036,
+      "accueil-centre-1280.webp": 68698,
+      "accueil-centre-1920.webp": 136102,
+      "accueil-centre-2560.webp": 191996,
+      "accueil-centre-mobile-640.webp": 86322,
+      "accueil-centre-mobile-1080.webp": 218030
+    },
+    "media": "c.media({ nom: 'accueil-centre', alt: \"La salle du Success Center : tapis de course, sol bleu nuit tracé de lignes blanches\", cadrage: '36% 50%', cadrageMobile: '50% 50%', sizes: '100vw' })"
+  },
+  "accueil-sprint": {
+    "nom": "accueil-sprint",
+    "source": "recu/success-secret-recu/specifique-technique-groupe-2.jpg",
+    "role": "galerie",
+    "alt": "Jeunes joueurs lancés en sprint entre les plots pendant un entraînement spécifique",
+    "grok": false,
+    "mention": null,
+    "beaute": 5,
+    "empreinte": "6b531a0ab906fbf4",
+    "ratio": "3:2",
+    "largeurs": [
+      800,
+      1280,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "18% 12%",
+    "sujet": {
+      "x": 14,
+      "y": 5.3,
+      "l": 7.7,
+      "h": 15.4
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.76,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.2,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.19,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.19,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 2000,
+      "height": 1333,
+      "source": [
+        2000,
+        1333
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "accueil-sprint-800.webp",
+      "accueil-sprint-1280.webp",
+      "accueil-sprint-1600.webp"
+    ],
+    "poids": {
+      "accueil-sprint-800.webp": 31022,
+      "accueil-sprint-1280.webp": 68694,
+      "accueil-sprint-1600.webp": 111766
+    },
+    "media": "c.media({ nom: 'accueil-sprint', alt: \"Jeunes joueurs lancés en sprint entre les plots pendant un entraînement spécifique\", cadrage: '18% 12%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '3 / 2' })"
+  },
+  "accueil-neurotracker": {
+    "nom": "accueil-neurotracker",
+    "source": "recu/success-secret-recu/joueur-utilisant-neurotracker-2.jpg",
+    "role": "galerie",
+    "alt": "Un jeune joueur, lunettes 3D sur la tête, suit les sphères du NeuroTracker sur l'écran",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "e8edb7bcc25ad29c",
+    "ratio": "1:1",
+    "largeurs": [
+      800
+    ],
+    "mobile": null,
+    "cadrage": "50% 50%",
+    "sujet": {
+      "x": 15.3,
+      "y": 25.7,
+      "l": 66.1,
+      "h": 45.2
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.57,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.49,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.39,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.28,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 65,
+      "top": 0,
+      "width": 780,
+      "height": 780,
+      "source": [
+        909,
+        780
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "largeurs retirées (source trop petite) : 1200",
+      "909 px de large"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "accueil-neurotracker-800.webp"
+    ],
+    "poids": {
+      "accueil-neurotracker-800.webp": 22172
+    },
+    "media": "c.media({ nom: 'accueil-neurotracker', alt: \"Un jeune joueur, lunettes 3D sur la tête, suit les sphères du NeuroTracker sur l'écran\", sizes: '(max-width: 760px) 100vw, 50vw', ratio: '1 / 1' })"
+  },
+  "accueil-vo2": {
+    "nom": "accueil-vo2",
+    "source": "recu/success-secret-recu/suivi-performance.jpg",
+    "role": "galerie",
+    "alt": "Test d'effort sur vélo avec masque VO2 Max, suivi par un coach",
+    "grok": false,
+    "mention": null,
+    "beaute": 5,
+    "empreinte": "0535e22638ee5c0d",
+    "ratio": "4:5",
+    "largeurs": [
+      1024,
+      1168,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "70% 46%",
+    "sujet": {
+      "x": 28,
+      "y": 24.8,
+      "l": 72,
+      "h": 46
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.67,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.49,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.26,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.26,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1333,
+      "height": 1666,
+      "source": [
+        1333,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,2 fois (source de 1333 px après recadrage)"
+    ],
+    "fichiers": [
+      "accueil-vo2-1024.webp",
+      "accueil-vo2-1168.webp",
+      "accueil-vo2-1600.webp"
+    ],
+    "poids": {
+      "accueil-vo2-1024.webp": 35822,
+      "accueil-vo2-1168.webp": 43184,
+      "accueil-vo2-1600.webp": 63034
+    },
+    "media": "c.media({ nom: 'accueil-vo2', alt: \"Test d'effort sur vélo avec masque VO2 Max, suivi par un coach\", cadrage: '70% 46%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 5' })"
+  },
+  "temoin-kabacalman": {
+    "nom": "temoin-kabacalman",
+    "source": "recu/success-secret-recu/ali-kabalcalman.jpg",
+    "role": "galerie",
+    "alt": "Ali Kabacalman, joueur du FC Sion, avec un coach de Success Secret",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "59152779b8ac562e",
+    "ratio": "4:5",
+    "largeurs": [
+      1024,
+      1168,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "42% 33%",
+    "sujet": {
+      "x": 2.5,
+      "y": 4.7,
+      "l": 97.5,
+      "h": 94.7
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.32,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.14,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.01,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 232,
+      "top": 0,
+      "width": 1200,
+      "height": 1500,
+      "source": [
+        2000,
+        1500
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,33 fois (source de 1200 px après recadrage)"
+    ],
+    "fichiers": [
+      "temoin-kabacalman-1024.webp",
+      "temoin-kabacalman-1168.webp",
+      "temoin-kabacalman-1600.webp"
+    ],
+    "poids": {
+      "temoin-kabacalman-1024.webp": 268366,
+      "temoin-kabacalman-1168.webp": 270816,
+      "temoin-kabacalman-1600.webp": 312924
+    },
+    "media": "c.media({ nom: 'temoin-kabacalman', alt: \"Ali Kabacalman, joueur du FC Sion, avec un coach de Success Secret\", cadrage: '42% 33%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 5' })"
+  },
+  "temoin-martin": {
+    "nom": "temoin-martin",
+    "source": "recu/success-secret-recu/kevin-martin.jpg",
+    "role": "galerie",
+    "alt": "Kevin Martin, gardien d'Yverdon-Sport, au Success Center",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "c78c077bd1f8e01f",
+    "ratio": "4:5",
+    "largeurs": [
+      1024,
+      1168
+    ],
+    "mobile": null,
+    "cadrage": "53% 45%",
+    "sujet": {
+      "x": 0,
+      "y": 25.3,
+      "l": 99.4,
+      "h": 74.7
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.54,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.2,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.06,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.01,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 934,
+      "top": 0,
+      "width": 1066,
+      "height": 1333,
+      "source": [
+        2000,
+        1333
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "largeurs retirées (source trop petite) : 1600"
+    ],
+    "avertissements": [
+      "agrandie 1,1 fois (source de 1066 px après recadrage)"
+    ],
+    "fichiers": [
+      "temoin-martin-1024.webp",
+      "temoin-martin-1168.webp"
+    ],
+    "poids": {
+      "temoin-martin-1024.webp": 31742,
+      "temoin-martin-1168.webp": 35374
+    },
+    "media": "c.media({ nom: 'temoin-martin', alt: \"Kevin Martin, gardien d'Yverdon-Sport, au Success Center\", cadrage: '53% 45%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 5' })"
+  },
+  "temoin-bernardoni": {
+    "nom": "temoin-bernardoni",
+    "source": "recu/success-secret-recu/paul-bernardoni.png",
+    "role": "vignette",
+    "alt": "Paul Bernardoni, gardien d'Yverdon-Sport",
+    "grok": false,
+    "mention": null,
+    "beaute": 2,
+    "empreinte": "b5851687e1207225",
+    "ratio": "1:1",
+    "largeurs": [
+      320
+    ],
+    "mobile": null,
+    "cadrage": "50% 22%",
+    "sujet": {
+      "x": 21.8,
+      "y": 0,
+      "l": 57.1,
+      "h": 60.9
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.55,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.53,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0.52,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.47,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 39,
+      "top": 0,
+      "width": 335,
+      "height": 335,
+      "source": [
+        412,
+        335
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "412 px de large"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "temoin-bernardoni-320.webp"
+    ],
+    "poids": {
+      "temoin-bernardoni-320.webp": 9652
+    },
+    "media": "c.media({ nom: 'temoin-bernardoni', alt: \"Paul Bernardoni, gardien d'Yverdon-Sport\", cadrage: '50% 22%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '1 / 1' })"
+  },
+  "camp-hiver": {
+    "nom": "camp-hiver",
+    "source": "recu/success-secret-recu/sfc-winter-session-2027.jpg",
+    "role": "galerie",
+    "alt": "Photo de groupe des jeunes joueurs et des coachs d'un camp Success Secret",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "1af30f3e123a52c0",
+    "ratio": "3:2",
+    "largeurs": [
+      640,
+      1024,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "49% 58%",
+    "sujet": {
+      "x": 30.3,
+      "y": 52.4,
+      "l": 49.7,
+      "h": 22.3
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.82,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.24,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.18,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.16,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1598,
+      "height": 1065,
+      "source": [
+        1600,
+        1065
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "camp-hiver-640.webp",
+      "camp-hiver-1024.webp",
+      "camp-hiver-1600.webp"
+    ],
+    "poids": {
+      "camp-hiver-640.webp": 67892,
+      "camp-hiver-1024.webp": 171442,
+      "camp-hiver-1600.webp": 303662
+    },
+    "media": "c.media({ nom: 'camp-hiver', alt: \"Photo de groupe des jeunes joueurs et des coachs d'un camp Success Secret\", cadrage: '49% 58%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '3 / 2' })"
+  },
+  "camp-printemps": {
+    "nom": "camp-printemps",
+    "source": "recu/success-secret-recu/sfc-spring-session-2027.jpg",
+    "role": "galerie",
+    "alt": "Jeunes joueurs et coachs réunis sur le terrain synthétique",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "75a20c7bca6bb607",
+    "ratio": "3:2",
+    "largeurs": [
+      640,
+      1024,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "50% 42%",
+    "sujet": {
+      "x": 22.3,
+      "y": 19.8,
+      "l": 55.1,
+      "h": 47.9
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.55,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.3,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.18,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.16,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 2,
+      "top": 0,
+      "width": 1596,
+      "height": 1064,
+      "source": [
+        1600,
+        1064
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "camp-printemps-640.webp",
+      "camp-printemps-1024.webp",
+      "camp-printemps-1600.webp"
+    ],
+    "poids": {
+      "camp-printemps-640.webp": 41542,
+      "camp-printemps-1024.webp": 91610,
+      "camp-printemps-1600.webp": 186006
+    },
+    "media": "c.media({ nom: 'camp-printemps', alt: \"Jeunes joueurs et coachs réunis sur le terrain synthétique\", cadrage: '50% 42%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '3 / 2' })"
+  },
+  "bilan-postural": {
+    "nom": "bilan-postural",
+    "source": "recu/success-secret-recu/postural.jpg",
+    "role": "galerie",
+    "alt": "Jambes équipées de marqueurs devant une mire graduée, pendant un bilan postural",
+    "grok": false,
+    "mention": null,
+    "beaute": 5,
+    "empreinte": "85bdbaecee503f17",
+    "ratio": "16:10",
+    "largeurs": [
+      1024,
+      1600,
+      2000
+    ],
+    "mobile": null,
+    "cadrage": "43% 40%",
+    "sujet": {
+      "x": 10.6,
+      "y": 0.2,
+      "l": 59.3,
+      "h": 99.1
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.25,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.07,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.05,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1800,
+      "height": 1125,
+      "source": [
+        2000,
+        1125
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,11 fois (source de 1800 px après recadrage)"
+    ],
+    "fichiers": [
+      "bilan-postural-1024.webp",
+      "bilan-postural-1600.webp",
+      "bilan-postural-2000.webp"
+    ],
+    "poids": {
+      "bilan-postural-1024.webp": 27386,
+      "bilan-postural-1600.webp": 48250,
+      "bilan-postural-2000.webp": 64854
+    },
+    "media": "c.media({ nom: 'bilan-postural', alt: \"Jambes équipées de marqueurs devant une mire graduée, pendant un bilan postural\", cadrage: '43% 40%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '16 / 10' })"
+  },
+  "bilan-physique": {
+    "nom": "bilan-physique",
+    "source": "recu/success-secret-recu/tarifs-2.jpg",
+    "role": "galerie",
+    "alt": "Un joueur s'élance entre les cellules de chronométrage d'un test de sprint",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "671d10a86a518067",
+    "ratio": "3:2",
+    "largeurs": [
+      1024,
+      1600,
+      2000
+    ],
+    "mobile": null,
+    "cadrage": "52% 47%",
+    "sujet": {
+      "x": 47.8,
+      "y": 39.6,
+      "l": 9,
+      "h": 17.7
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.56,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.55,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.45,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.35,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 2000,
+      "height": 1333,
+      "source": [
+        2000,
+        1333
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "bilan-physique-1024.webp",
+      "bilan-physique-1600.webp",
+      "bilan-physique-2000.webp"
+    ],
+    "poids": {
+      "bilan-physique-1024.webp": 63104,
+      "bilan-physique-1600.webp": 122866,
+      "bilan-physique-2000.webp": 179336
+    },
+    "media": "c.media({ nom: 'bilan-physique', alt: \"Un joueur s'élance entre les cellules de chronométrage d'un test de sprint\", cadrage: '52% 47%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '3 / 2' })"
+  },
+  "bilan-technique": {
+    "nom": "bilan-technique",
+    "source": "recu/success-secret-recu/specifique-technique-individuel-4.jpg",
+    "role": "galerie",
+    "alt": "Un joueur en maillot Success Secret conduit le ballon pendant une séance technique",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "12c317c4b5b1b9c7",
+    "ratio": "4:5",
+    "largeurs": [
+      1024,
+      1168,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "50% 34%",
+    "sujet": {
+      "x": 3,
+      "y": 0,
+      "l": 70,
+      "h": 98.2
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.54,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.39,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.14,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.09,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 20,
+      "top": 0,
+      "width": 1421,
+      "height": 1776,
+      "source": [
+        1973,
+        1776
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,13 fois (source de 1421 px après recadrage)"
+    ],
+    "fichiers": [
+      "bilan-technique-1024.webp",
+      "bilan-technique-1168.webp",
+      "bilan-technique-1600.webp"
+    ],
+    "poids": {
+      "bilan-technique-1024.webp": 63704,
+      "bilan-technique-1168.webp": 74652,
+      "bilan-technique-1600.webp": 108846
+    },
+    "media": "c.media({ nom: 'bilan-technique', alt: \"Un joueur en maillot Success Secret conduit le ballon pendant une séance technique\", cadrage: '50% 34%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 5' })"
+  },
+  "grok/bilan-tactique": {
+    "nom": "grok/bilan-tactique",
+    "source": "recu/grok/grok-analyse-video.jpg",
+    "role": "galerie",
+    "alt": "Analyse vidéo d'un match sur grand écran, dans une salle sombre",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "5325adc8d9671154",
+    "ratio": "4:5",
+    "largeurs": [
+      1024,
+      1168,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "52% 46%",
+    "sujet": {
+      "x": 18.2,
+      "y": 11.3,
+      "l": 77.3,
+      "h": 52.6
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.94,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.63,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.49,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.44,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1320,
+      "height": 1650,
+      "source": [
+        1320,
+        1980
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,21 fois (source de 1320 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/bilan-tactique-1024.webp",
+      "grok/bilan-tactique-1168.webp",
+      "grok/bilan-tactique-1600.webp"
+    ],
+    "poids": {
+      "grok/bilan-tactique-1024.webp": 70678,
+      "grok/bilan-tactique-1168.webp": 88146,
+      "grok/bilan-tactique-1600.webp": 131296
+    },
+    "media": "c.media({ nom: 'grok/bilan-tactique', alt: \"Analyse vidéo d'un match sur grand écran, dans une salle sombre\", cadrage: '52% 46%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 5' })"
+  },
+  "bilan-mental": {
+    "nom": "bilan-mental",
+    "source": "recu/success-secret-recu/sports-performance-4.jpg",
+    "role": "galerie",
+    "alt": "Séance d'entraînement cognitif avec lunettes 3D au Success Center",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "73266860ced0c197",
+    "ratio": "4:5",
+    "largeurs": [
+      1024,
+      1168,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "46% 38%",
+    "sujet": {
+      "x": 28.6,
+      "y": 15.6,
+      "l": 48,
+      "h": 84.4
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.24,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.23,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.17,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.17,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 334,
+      "width": 1333,
+      "height": 1666,
+      "source": [
+        1333,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,2 fois (source de 1333 px après recadrage)"
+    ],
+    "fichiers": [
+      "bilan-mental-1024.webp",
+      "bilan-mental-1168.webp",
+      "bilan-mental-1600.webp"
+    ],
+    "poids": {
+      "bilan-mental-1024.webp": 47614,
+      "bilan-mental-1168.webp": 58364,
+      "bilan-mental-1600.webp": 89388
+    },
+    "media": "c.media({ nom: 'bilan-mental', alt: \"Séance d'entraînement cognitif avec lunettes 3D au Success Center\", cadrage: '46% 38%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 5' })"
+  },
+  "bilan-personnalite": {
+    "nom": "bilan-personnalite",
+    "source": "recu/success-secret-recu/coach-joueur.jpg",
+    "role": "galerie",
+    "alt": "Un coach et un jeune joueur côte à côte, sourires, au bord du terrain",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "d1c15f5829881090",
+    "ratio": "4:5",
+    "largeurs": [
+      1024,
+      1168,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "55% 50%",
+    "sujet": {
+      "x": 24.9,
+      "y": 27.4,
+      "l": 59.7,
+      "h": 51.4
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.39,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.37,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.34,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.22,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 61,
+      "width": 1213,
+      "height": 1516,
+      "source": [
+        1213,
+        1821
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "1213 px de large"
+    ],
+    "avertissements": [
+      "agrandie 1,32 fois (source de 1213 px après recadrage)"
+    ],
+    "fichiers": [
+      "bilan-personnalite-1024.webp",
+      "bilan-personnalite-1168.webp",
+      "bilan-personnalite-1600.webp"
+    ],
+    "poids": {
+      "bilan-personnalite-1024.webp": 46964,
+      "bilan-personnalite-1168.webp": 55444,
+      "bilan-personnalite-1600.webp": 79890
+    },
+    "media": "c.media({ nom: 'bilan-personnalite', alt: \"Un coach et un jeune joueur côte à côte, sourires, au bord du terrain\", cadrage: '55% 50%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 5' })"
+  },
+  "test-agilite": {
+    "nom": "test-agilite",
+    "source": "recu/success-secret-recu/tarifs-3.jpg",
+    "role": "vignette",
+    "alt": "Test d'agilité entre les piquets, sous le regard des autres joueurs",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "383b0eb4c639345d",
+    "ratio": "4:3",
+    "largeurs": [
+      640,
+      800
+    ],
+    "mobile": null,
+    "cadrage": "50% 59%",
+    "sujet": {
+      "x": 23.5,
+      "y": 48.9,
+      "l": 42.9,
+      "h": 36.1
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.64,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.36,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.34,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.23,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 12,
+      "top": 0,
+      "width": 1777,
+      "height": 1333,
+      "source": [
+        2000,
+        1333
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "test-agilite-640.webp",
+      "test-agilite-800.webp"
+    ],
+    "poids": {
+      "test-agilite-640.webp": 51476,
+      "test-agilite-800.webp": 81304
+    },
+    "media": "c.media({ nom: 'test-agilite', alt: \"Test d'agilité entre les piquets, sous le regard des autres joueurs\", cadrage: '50% 59%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '4 / 3' })"
+  },
+  "test-detente": {
+    "nom": "test-detente",
+    "source": "recu/success-secret-recu/tarifs-4.jpg",
+    "role": "vignette",
+    "alt": "Un joueur saute pour toucher la toise pendant le test de détente verticale",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "02f3b207ceef6d0a",
+    "ratio": "4:3",
+    "largeurs": [
+      640,
+      800
+    ],
+    "mobile": null,
+    "cadrage": "50% 60%",
+    "sujet": {
+      "x": 37.6,
+      "y": 32.2,
+      "l": 27.2,
+      "h": 67.8
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.57,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.44,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.23,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.21,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 72,
+      "top": 0,
+      "width": 1777,
+      "height": 1333,
+      "source": [
+        2000,
+        1333
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "test-detente-640.webp",
+      "test-detente-800.webp"
+    ],
+    "poids": {
+      "test-detente-640.webp": 33502,
+      "test-detente-800.webp": 46126
+    },
+    "media": "c.media({ nom: 'test-detente', alt: \"Un joueur saute pour toucher la toise pendant le test de détente verticale\", cadrage: '50% 60%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '4 / 3' })"
+  },
+  "test-cellule": {
+    "nom": "test-cellule",
+    "source": "recu/success-secret-recu/tarifs.jpg",
+    "role": "vignette",
+    "alt": "Cellule de chronométrage posée au bord du terrain",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "269587bd68ca309f",
+    "ratio": "4:3",
+    "largeurs": [
+      640,
+      800
+    ],
+    "mobile": null,
+    "cadrage": "50% 48%",
+    "sujet": {
+      "x": 37.9,
+      "y": 27.3,
+      "l": 25.1,
+      "h": 56.8
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.71,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.7,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.66,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.56,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 132,
+      "top": 0,
+      "width": 1777,
+      "height": 1333,
+      "source": [
+        2000,
+        1333
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "compression visible"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "test-cellule-640.webp",
+      "test-cellule-800.webp"
+    ],
+    "poids": {
+      "test-cellule-640.webp": 9538,
+      "test-cellule-800.webp": 12956
+    },
+    "media": "c.media({ nom: 'test-cellule', alt: \"Cellule de chronométrage posée au bord du terrain\", cadrage: '50% 48%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '4 / 3' })"
+  },
+  "cognitif-ouverture": {
+    "nom": "cognitif-ouverture",
+    "source": "recu/success-secret-recu/sports-performance.jpg",
+    "role": "galerie",
+    "alt": "Un joueur, lunettes 3D sur les yeux, pendant une séance NeuroTracker",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "dab29a1d4f7c74b5",
+    "ratio": "4:5",
+    "largeurs": [
+      640,
+      960,
+      1280
+    ],
+    "mobile": null,
+    "cadrage": "44% 43%",
+    "sujet": {
+      "x": 27.4,
+      "y": 28.3,
+      "l": 33.4,
+      "h": 35.2
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.48,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.43,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.4,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.37,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1333,
+      "height": 1666,
+      "source": [
+        1333,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "cognitif-ouverture-640.webp",
+      "cognitif-ouverture-960.webp",
+      "cognitif-ouverture-1280.webp"
+    ],
+    "poids": {
+      "cognitif-ouverture-640.webp": 20224,
+      "cognitif-ouverture-960.webp": 32866,
+      "cognitif-ouverture-1280.webp": 48056
+    },
+    "media": "c.media({ nom: 'cognitif-ouverture', alt: \"Un joueur, lunettes 3D sur les yeux, pendant une séance NeuroTracker\", cadrage: '44% 43%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 5' })"
+  },
+  "cognitif-ecran": {
+    "nom": "cognitif-ecran",
+    "source": "recu/success-secret-recu/mesurer-ameliorer-fonctions-cognitives.jpg",
+    "role": "galerie",
+    "alt": "Le coach montre les sphères du NeuroTracker à deux jeunes joueurs",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "09e700e88d83097c",
+    "ratio": "3:2",
+    "largeurs": [
+      800,
+      1280
+    ],
+    "mobile": null,
+    "cadrage": "40% 40%",
+    "sujet": {
+      "x": 43.3,
+      "y": 9.6,
+      "l": 42,
+      "h": 90.4
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.27,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.15,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.08,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.03,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 5,
+      "width": 1440,
+      "height": 960,
+      "source": [
+        1440,
+        965
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "cognitif-ecran-800.webp",
+      "cognitif-ecran-1280.webp"
+    ],
+    "poids": {
+      "cognitif-ecran-800.webp": 56622,
+      "cognitif-ecran-1280.webp": 111944
+    },
+    "media": "c.media({ nom: 'cognitif-ecran', alt: \"Le coach montre les sphères du NeuroTracker à deux jeunes joueurs\", cadrage: '40% 40%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '3 / 2' })"
+  },
+  "cognitif-senaptec": {
+    "nom": "cognitif-senaptec",
+    "source": "recu/success-secret-recu/analyse-postural-success-center-3.jpg",
+    "role": "galerie",
+    "alt": "Test visuel au Success Center, un œil caché par une palette",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "982f7c990368df04",
+    "ratio": "4:5",
+    "largeurs": [
+      1024,
+      1168,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "53% 39%",
+    "sujet": {
+      "x": 17.6,
+      "y": 17.3,
+      "l": 58.9,
+      "h": 82.7
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.57,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.3,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.26,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.04,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 334,
+      "width": 1333,
+      "height": 1666,
+      "source": [
+        1333,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,2 fois (source de 1333 px après recadrage)"
+    ],
+    "fichiers": [
+      "cognitif-senaptec-1024.webp",
+      "cognitif-senaptec-1168.webp",
+      "cognitif-senaptec-1600.webp"
+    ],
+    "poids": {
+      "cognitif-senaptec-1024.webp": 59284,
+      "cognitif-senaptec-1168.webp": 80012,
+      "cognitif-senaptec-1600.webp": 136840
+    },
+    "media": "c.media({ nom: 'cognitif-senaptec', alt: \"Test visuel au Success Center, un œil caché par une palette\", cadrage: '53% 39%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 5' })"
+  },
+  "cognitif-lunettes": {
+    "nom": "cognitif-lunettes",
+    "source": "recu/success-secret-recu/sports-performance-2.jpg",
+    "role": "galerie",
+    "alt": "Lunettes 3D sur les yeux, un joueur suit les sphères à l'écran",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "7b8e3e3de6ec43f8",
+    "ratio": "4:5",
+    "largeurs": [
+      1024,
+      1168,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "49% 44%",
+    "sujet": {
+      "x": 29.2,
+      "y": 27,
+      "l": 38.9,
+      "h": 41.1
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.45,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.31,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.25,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.18,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1333,
+      "height": 1666,
+      "source": [
+        1333,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,2 fois (source de 1333 px après recadrage)"
+    ],
+    "fichiers": [
+      "cognitif-lunettes-1024.webp",
+      "cognitif-lunettes-1168.webp",
+      "cognitif-lunettes-1600.webp"
+    ],
+    "poids": {
+      "cognitif-lunettes-1024.webp": 37320,
+      "cognitif-lunettes-1168.webp": 45106,
+      "cognitif-lunettes-1600.webp": 66230
+    },
+    "media": "c.media({ nom: 'cognitif-lunettes', alt: \"Lunettes 3D sur les yeux, un joueur suit les sphères à l'écran\", cadrage: '49% 44%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 5' })"
+  },
+  "equipe-ouverture": {
+    "nom": "equipe-ouverture",
+    "source": "recu/success-secret-recu/specifique-technique-individuel-5.jpg",
+    "role": "galerie",
+    "alt": "Un coach Success Secret marche sur le terrain sous un ciel bleu",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "41ecce5b1e81c850",
+    "ratio": "4:5",
+    "largeurs": [
+      640,
+      960,
+      1280
+    ],
+    "mobile": null,
+    "cadrage": "41% 39%",
+    "sujet": {
+      "x": 25.7,
+      "y": 18.6,
+      "l": 29.4,
+      "h": 70.2
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.5,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.47,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.29,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.23,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1500,
+      "height": 1875,
+      "source": [
+        1500,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "equipe-ouverture-640.webp",
+      "equipe-ouverture-960.webp",
+      "equipe-ouverture-1280.webp"
+    ],
+    "poids": {
+      "equipe-ouverture-640.webp": 93446,
+      "equipe-ouverture-960.webp": 197210,
+      "equipe-ouverture-1280.webp": 256208
+    },
+    "media": "c.media({ nom: 'equipe-ouverture', alt: \"Un coach Success Secret marche sur le terrain sous un ciel bleu\", cadrage: '41% 39%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 5' })"
+  },
+  "equipe-sebastien": {
+    "nom": "equipe-sebastien",
+    "source": "recu/success-secret-recu/coach-cognitive.jpg",
+    "role": "portrait",
+    "alt": "Sébastien Le Neün",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "f5ff9a40d3e0cbb0",
+    "ratio": "4:5",
+    "largeurs": [
+      480,
+      800
+    ],
+    "mobile": null,
+    "cadrage": "54% 38%",
+    "sujet": {
+      "x": 33.4,
+      "y": 19,
+      "l": 41.8,
+      "h": 43.8
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.72,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.58,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.47,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.43,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 27,
+      "width": 1333,
+      "height": 1666,
+      "source": [
+        1333,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "equipe-sebastien-480.webp",
+      "equipe-sebastien-800.webp"
+    ],
+    "poids": {
+      "equipe-sebastien-480.webp": 10758,
+      "equipe-sebastien-800.webp": 20128
+    },
+    "media": "c.media({ nom: 'equipe-sebastien', alt: \"Sébastien Le Neün\", cadrage: '54% 38%', sizes: '(max-width: 760px) 100vw, 40vw', ratio: '4 / 5' })"
+  },
+  "equipe-alexandre": {
+    "nom": "equipe-alexandre",
+    "source": "recu/success-secret-recu/coach-specifique-technique.jpg",
+    "role": "portrait",
+    "alt": "Alexandre Badibanga",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "48d2e9841821a140",
+    "ratio": "4:5",
+    "largeurs": [
+      480,
+      800
+    ],
+    "mobile": null,
+    "cadrage": "55% 38%",
+    "sujet": {
+      "x": 31.9,
+      "y": 17.6,
+      "l": 45.3,
+      "h": 48
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.71,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.59,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.52,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.45,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 87,
+      "width": 1333,
+      "height": 1666,
+      "source": [
+        1333,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "equipe-alexandre-480.webp",
+      "equipe-alexandre-800.webp"
+    ],
+    "poids": {
+      "equipe-alexandre-480.webp": 9706,
+      "equipe-alexandre-800.webp": 19340
+    },
+    "media": "c.media({ nom: 'equipe-alexandre', alt: \"Alexandre Badibanga\", cadrage: '55% 38%', sizes: '(max-width: 760px) 100vw, 40vw', ratio: '4 / 5' })"
+  },
+  "equipe-vincent": {
+    "nom": "equipe-vincent",
+    "source": "recu/success-secret-recu/posturolgue.jpg",
+    "role": "portrait",
+    "alt": "Vincent Leclercq",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "e357823cca3eafad",
+    "ratio": "4:5",
+    "largeurs": [
+      480,
+      800
+    ],
+    "mobile": null,
+    "cadrage": "52% 38%",
+    "sujet": {
+      "x": 33,
+      "y": 19.6,
+      "l": 38.9,
+      "h": 41.3
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.74,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.57,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.51,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.48,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 41,
+      "width": 769,
+      "height": 961,
+      "source": [
+        769,
+        1160
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "769 px de large"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "equipe-vincent-480.webp",
+      "equipe-vincent-800.webp"
+    ],
+    "poids": {
+      "equipe-vincent-480.webp": 9326,
+      "equipe-vincent-800.webp": 16398
+    },
+    "media": "c.media({ nom: 'equipe-vincent', alt: \"Vincent Leclercq\", cadrage: '52% 38%', sizes: '(max-width: 760px) 100vw, 40vw', ratio: '4 / 5' })"
+  },
+  "equipe-yann": {
+    "nom": "equipe-yann",
+    "source": "recu/success-secret-recu/coach-mental.jpg",
+    "role": "portrait",
+    "alt": "Yann Ducret",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "19cb64e9438dd97a",
+    "ratio": "4:5",
+    "largeurs": [
+      480
+    ],
+    "mobile": null,
+    "cadrage": "50% 40%",
+    "sujet": {
+      "x": 4,
+      "y": 0,
+      "l": 91.5,
+      "h": 78.3
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.89,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.62,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0.59,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.57,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 571,
+      "top": 0,
+      "width": 778,
+      "height": 972,
+      "source": [
+        2000,
+        972
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "recadrage fort : 39 % de l'image gardée"
+    ],
+    "fichiers": [
+      "equipe-yann-480.webp"
+    ],
+    "poids": {
+      "equipe-yann-480.webp": 15638
+    },
+    "media": "c.media({ nom: 'equipe-yann', alt: \"Yann Ducret\", cadrage: '50% 40%', sizes: '(max-width: 760px) 100vw, 40vw', ratio: '4 / 5' })"
+  },
+  "equipe-paul": {
+    "nom": "equipe-paul",
+    "source": "recu/success-secret-recu/yann-ducret.jpg",
+    "role": "portrait",
+    "alt": "Paul Craciun",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "10292428aee37159",
+    "ratio": "4:5",
+    "largeurs": [
+      480
+    ],
+    "mobile": null,
+    "cadrage": "48% 38%",
+    "sujet": {
+      "x": 23.9,
+      "y": 16,
+      "l": 48.6,
+      "h": 51.3
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.72,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.59,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.58,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.43,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 54,
+      "width": 1200,
+      "height": 1500,
+      "source": [
+        1200,
+        1600
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "1200 px de large",
+      "compression visible"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "equipe-paul-480.webp"
+    ],
+    "poids": {
+      "equipe-paul-480.webp": 12322
+    },
+    "media": "c.media({ nom: 'equipe-paul', alt: \"Paul Craciun\", cadrage: '48% 38%', sizes: '(max-width: 760px) 100vw, 40vw', ratio: '4 / 5' })"
+  },
+  "equipe-vadim": {
+    "nom": "equipe-vadim",
+    "source": "recu/success-secret-recu/vincent-leclercq.jpg",
+    "role": "portrait",
+    "alt": "Coach Vadim",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "81d7d521ea34a48c",
+    "ratio": "4:5",
+    "largeurs": [
+      480
+    ],
+    "mobile": null,
+    "cadrage": "43% 42%",
+    "sujet": {
+      "x": 36.3,
+      "y": 24,
+      "l": 26.8,
+      "h": 70.6
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.27,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.25,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.24,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.18,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 512,
+      "height": 640,
+      "source": [
+        512,
+        640
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "512 px de large"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "equipe-vadim-480.webp"
+    ],
+    "poids": {
+      "equipe-vadim-480.webp": 28786
+    },
+    "media": "c.media({ nom: 'equipe-vadim', alt: \"Coach Vadim\", cadrage: '43% 42%', sizes: '(max-width: 760px) 100vw, 40vw', ratio: '4 / 5' })"
+  },
+  "equipe-lancelot": {
+    "nom": "equipe-lancelot",
+    "source": "recu/success-secret-recu/coach-vadim.jpg",
+    "role": "portrait",
+    "alt": "Coach Lancelot",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "bb94a331450dcd91",
+    "ratio": "4:5",
+    "largeurs": [
+      480
+    ],
+    "mobile": null,
+    "cadrage": "49% 37%",
+    "sujet": {
+      "x": 29.8,
+      "y": 20.2,
+      "l": 37.6,
+      "h": 39.4
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.48,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.32,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.24,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.2,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1600,
+      "height": 2000,
+      "source": [
+        1600,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "equipe-lancelot-480.webp"
+    ],
+    "poids": {
+      "equipe-lancelot-480.webp": 19138
+    },
+    "media": "c.media({ nom: 'equipe-lancelot', alt: \"Coach Lancelot\", cadrage: '49% 37%', sizes: '(max-width: 760px) 100vw, 40vw', ratio: '4 / 5' })"
+  },
+  "equipe-matteo": {
+    "nom": "equipe-matteo",
+    "source": "recu/success-secret-recu/coach-lancelot.jpg",
+    "role": "portrait",
+    "alt": "Coach Matteo",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "5cd08d673c9c021f",
+    "ratio": "4:5",
+    "largeurs": [
+      480
+    ],
+    "mobile": null,
+    "cadrage": "52% 32%",
+    "sujet": {
+      "x": 43.2,
+      "y": 24.3,
+      "l": 17.8,
+      "h": 18.9
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.22,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.21,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.2,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.2,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 512,
+      "height": 640,
+      "source": [
+        512,
+        640
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "512 px de large"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "equipe-matteo-480.webp"
+    ],
+    "poids": {
+      "equipe-matteo-480.webp": 31260
+    },
+    "media": "c.media({ nom: 'equipe-matteo', alt: \"Coach Matteo\", cadrage: '52% 32%', sizes: '(max-width: 760px) 100vw, 40vw', ratio: '4 / 5' })"
+  },
+  "equipe-laurent": {
+    "nom": "equipe-laurent",
+    "source": "recu/success-secret-recu/coach-matteo.jpg",
+    "role": "portrait",
+    "alt": "Coach Laurent",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "7200856ad0e4930f",
+    "ratio": "4:5",
+    "largeurs": [
+      480
+    ],
+    "mobile": null,
+    "cadrage": "51% 47%",
+    "sujet": {
+      "x": 29.1,
+      "y": 31,
+      "l": 34.2,
+      "h": 63.2
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.68,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.31,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.14,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.13,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 512,
+      "height": 640,
+      "source": [
+        512,
+        640
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "512 px de large"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "equipe-laurent-480.webp"
+    ],
+    "poids": {
+      "equipe-laurent-480.webp": 27706
+    },
+    "media": "c.media({ nom: 'equipe-laurent', alt: \"Coach Laurent\", cadrage: '51% 47%', sizes: '(max-width: 760px) 100vw, 40vw', ratio: '4 / 5' })"
+  },
+  "reserver-ouverture": {
+    "nom": "reserver-ouverture",
+    "source": "recu/success-secret-recu/services.jpg",
+    "role": "section-fond",
+    "alt": "Un joueur en maillot Success Secret conduit le ballon sur le terrain",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "199552f5f04882ec",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      1280,
+      1920,
+      2560
+    ],
+    "mobile": {
+      "ratio": "9:16",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "50% 45%"
+    },
+    "cadrage": "55% 62%",
+    "sujet": {
+      "x": 70.6,
+      "y": 0,
+      "l": 10.6,
+      "h": 24.7
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.48,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.4,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.36,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.36,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 276,
+      "width": 1800,
+      "height": 1013,
+      "source": [
+        1800,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,42 fois (source de 1800 px après recadrage)",
+      "recadrage fort (51 % de l'image gardée) sur une image qui contient du texte (marque) : texte coupé probable, choisir un autre rôle ou une autre image"
+    ],
+    "fichiers": [
+      "reserver-ouverture-640.webp",
+      "reserver-ouverture-1280.webp",
+      "reserver-ouverture-1920.webp",
+      "reserver-ouverture-2560.webp",
+      "reserver-ouverture-mobile-640.webp",
+      "reserver-ouverture-mobile-1080.webp"
+    ],
+    "poids": {
+      "reserver-ouverture-640.webp": 14746,
+      "reserver-ouverture-1280.webp": 33846,
+      "reserver-ouverture-1920.webp": 54534,
+      "reserver-ouverture-2560.webp": 78728,
+      "reserver-ouverture-mobile-640.webp": 58842,
+      "reserver-ouverture-mobile-1080.webp": 112552
+    },
+    "media": "c.media({ nom: 'reserver-ouverture', alt: \"Un joueur en maillot Success Secret conduit le ballon sur le terrain\", cadrage: '55% 62%', cadrageMobile: '50% 45%', sizes: '100vw' })"
+  },
+  "contact-ouverture": {
+    "nom": "contact-ouverture",
+    "source": "recu/success-secret-recu/analyse-postural-success-center-4.jpg",
+    "role": "galerie",
+    "alt": "Analyse de la posture d'un joueur dans la salle du Success Center",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "f176ffe5c60e11ef",
+    "ratio": "4:5",
+    "largeurs": [
+      640,
+      960,
+      1280
+    ],
+    "mobile": null,
+    "cadrage": "48% 50%",
+    "sujet": {
+      "x": 41.4,
+      "y": 44.5,
+      "l": 12.5,
+      "h": 13.2
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.25,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.21,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.2,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.2,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 26,
+      "width": 1334,
+      "height": 1668,
+      "source": [
+        1334,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "contact-ouverture-640.webp",
+      "contact-ouverture-960.webp",
+      "contact-ouverture-1280.webp"
+    ],
+    "poids": {
+      "contact-ouverture-640.webp": 52950,
+      "contact-ouverture-960.webp": 95772,
+      "contact-ouverture-1280.webp": 152966
+    },
+    "media": "c.media({ nom: 'contact-ouverture', alt: \"Analyse de la posture d'un joueur dans la salle du Success Center\", cadrage: '48% 50%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 5' })"
+  },
+  "grok/appel-terrain-nuit": {
+    "nom": "grok/appel-terrain-nuit",
+    "source": "recu/grok/grok-terrain-nuit.jpg",
+    "role": "section-fond",
+    "alt": "Terrain d'entraînement vide la nuit, sous les projecteurs",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 5,
+    "empreinte": "5e1f059ec5f1ed58",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      1280,
+      1920,
+      2560
+    ],
+    "mobile": {
+      "ratio": "9:16",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "42% 53%"
+    },
+    "cadrage": "61% 26%",
+    "sujet": {
+      "x": 40.6,
+      "y": 5.6,
+      "l": 43.8,
+      "h": 50
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.72,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.59,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.52,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.44,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": "gauche",
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1792,
+      "height": 1008,
+      "source": [
+        1792,
+        1008
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,43 fois (source de 1792 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/appel-terrain-nuit-640.webp",
+      "grok/appel-terrain-nuit-1280.webp",
+      "grok/appel-terrain-nuit-1920.webp",
+      "grok/appel-terrain-nuit-2560.webp",
+      "grok/appel-terrain-nuit-mobile-640.webp",
+      "grok/appel-terrain-nuit-mobile-1080.webp"
+    ],
+    "poids": {
+      "grok/appel-terrain-nuit-640.webp": 23580,
+      "grok/appel-terrain-nuit-1280.webp": 83312,
+      "grok/appel-terrain-nuit-1920.webp": 143060,
+      "grok/appel-terrain-nuit-2560.webp": 205892,
+      "grok/appel-terrain-nuit-mobile-640.webp": 58702,
+      "grok/appel-terrain-nuit-mobile-1080.webp": 128752
+    },
+    "media": "c.media({ nom: 'grok/appel-terrain-nuit', alt: \"Terrain d'entraînement vide la nuit, sous les projecteurs\", cadrage: '61% 26%', cadrageMobile: '42% 53%', sizes: '100vw' })"
+  },
+  "grok/page-404": {
+    "nom": "grok/page-404",
+    "source": "recu/grok/grok-ballon-404.jpg",
+    "role": "section-fond",
+    "alt": "Un ballon oublié au pied du poteau de corner, la nuit",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "393efca1f5f3fef3",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      1280,
+      1920,
+      2560
+    ],
+    "mobile": {
+      "ratio": "9:16",
+      "largeurs": [
+        640
+      ],
+      "cadrage": "50% 33%"
+    },
+    "cadrage": "77% 33%",
+    "sujet": {
+      "x": 62.5,
+      "y": 5.6,
+      "l": 28.1,
+      "h": 66.7
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.94,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.72,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.67,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.39,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": "gauche",
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1792,
+      "height": 1008,
+      "source": [
+        1792,
+        1008
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "version téléphone sans 1080 px (source trop petite)",
+      "agrandie 1,43 fois (source de 1792 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/page-404-640.webp",
+      "grok/page-404-1280.webp",
+      "grok/page-404-1920.webp",
+      "grok/page-404-2560.webp",
+      "grok/page-404-mobile-640.webp"
+    ],
+    "poids": {
+      "grok/page-404-640.webp": 13820,
+      "grok/page-404-1280.webp": 45198,
+      "grok/page-404-1920.webp": 76984,
+      "grok/page-404-2560.webp": 110612,
+      "grok/page-404-mobile-640.webp": 42438
+    },
+    "media": "c.media({ nom: 'grok/page-404', alt: \"Un ballon oublié au pied du poteau de corner, la nuit\", cadrage: '77% 33%', cadrageMobile: '50% 33%', sizes: '100vw' })"
+  }
+}

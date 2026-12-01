@@ -1,0 +1,4 @@
+[
+  { "cle": "winter", "nom": "SFC Winter Session 2027", "date": "2027-02-08", "jour": "Lundi 8 février 2027", "lieu": "Saint-Prex", "texte": "Affûte ton jeu et prépare-toi pour la suite.", "image": "camp-hiver" },
+  { "cle": "spring", "nom": "SFC Spring Session 2027", "date": "2027-04-05", "jour": "Lundi 5 avril 2027", "lieu": "Saint-Prex", "texte": "Un coup de boost pour finir la saison en force.", "image": "camp-printemps" }
+]

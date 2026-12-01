@@ -1,0 +1,373 @@
+{
+  "commun": {
+    "navigation": "Navigation principale",
+    "menu": "Menu",
+    "fermer": "Fermer",
+    "langueAutre": "Autre langue",
+    "actionEntete": "Réserver",
+    "appeler": "Appeler",
+    "contact": "Contact",
+    "ecrire": "Écrire à",
+    "suivre": "Suivre nos activités",
+    "nouvelOnglet": "(nouvel onglet)",
+    "piedTexte": "Centre de performance football à Saint-Prex. Bilans, entraînement spécifique et coaching cognitif, pensés par d'anciens footballeurs professionnels.",
+    "sommaire": "Sommaire",
+    "confort": "Confort de lecture",
+    "retourHaut": "Retour en haut",
+    "mentions": "Mentions légales · Politique de confidentialité : à compléter",
+    "maquette": "Maquette de démonstration. Réservations et formulaires simulés : rien n'est envoyé.",
+    "evitement": "Aller au contenu",
+    "mentionIa": "Illustration générée",
+    "pause": "Pause",
+    "lecture": "Lecture",
+    "introLigne": "Believe in progress",
+    "demo": "Démonstration",
+    "chf": "CHF"
+  },
+  "pages": {
+    "accueil": {
+      "titre": "Success Secret : centre de performance football à Saint-Prex",
+      "description": "Six bilans, entraînement spécifique technique, coaching cognitif NeuroTracker et Senaptec, camps et abonnements, pensés par d'anciens footballeurs professionnels.",
+      "nav": "Accueil",
+      "partageAlt": "Success Secret : un joueur ajuste ses lunettes 3D avant une séance NeuroTracker",
+      "accroche": "Believe in progress. Believe in success."
+    },
+    "bilans": {
+      "titre": "Les six bilans de la roue du succès : Success Secret",
+      "description": "Postural, physique, technique, tactique, mental, personnalité : six bilans pour établir le profil du joueur, comparé à sa catégorie d'âge et à son poste.",
+      "nav": "Les bilans",
+      "partageAlt": "La roue du succès de Success Secret et ses six bilans",
+      "accroche": "La roue du succès : six bilans, un profil."
+    },
+    "cognitif": {
+      "titre": "Coaching cognitif NeuroTracker et Senaptec : Success Secret",
+      "description": "Entraînement cognitif par suivi visuel en 3D, évaluations NeuroTracker et Senaptec, abonnements suivis par un coach certifié.",
+      "nav": "Coaching cognitif",
+      "partageAlt": "Un joueur suit les sphères du NeuroTracker avec des lunettes 3D",
+      "accroche": "Voir le jeu plus vite. Décider mieux."
+    },
+    "equipe": {
+      "titre": "L'équipe : anciens pros, coachs et spécialistes, Success Secret",
+      "description": "Trois co-fondateurs, un préparateur mental, un physiothérapeute du sport et quatre coachs.",
+      "nav": "L'équipe",
+      "partageAlt": "Un coach Success Secret sur le terrain",
+      "accroche": "Anciens pros, coachs, spécialistes."
+    },
+    "reserver": {
+      "titre": "Réserver une séance, un bilan, un abonnement ou un camp : Success Secret",
+      "description": "Séances techniques dès 60 CHF, bilans, évaluations cognitives, abonnements et camps 2027 à Saint-Prex.",
+      "nav": "Réserver",
+      "partageAlt": "Un joueur Success Secret conduit le ballon sur le terrain",
+      "accroche": "Réserver votre prochaine séance."
+    },
+    "contact": {
+      "titre": "Contact : Success Secret, Saint-Prex",
+      "description": "Écrire à Success Secret, poser une question sur un bilan, un abonnement ou un camp.",
+      "nav": "Contact",
+      "partageAlt": "Analyse de la posture d'un joueur au Success Center",
+      "accroche": "Parlons de votre progression."
+    },
+    "404": {
+      "titre": "Page introuvable : Success Secret",
+      "description": "Cette page n'existe pas ou plus.",
+      "nav": "Page introuvable",
+      "partageAlt": "Page introuvable",
+      "accroche": "Hors du terrain"
+    }
+  },
+  "accueil": {
+    "hero": {
+      "sur": "Centre de performance football · Saint-Prex",
+      "titre1": "Believe in progress.",
+      "titre2a": "Believe in",
+      "titre2b": "success.",
+      "texte": "Six bilans, l'entraînement spécifique et le coaching cognitif, pensés par d'anciens footballeurs professionnels pour les joueurs de tous niveaux.",
+      "action": "Réserver un bilan",
+      "secondaire": "Les six bilans",
+      "info": "Prochain camp : lundi 8 février 2027, à Saint-Prex",
+      "infoCourt": "Prochain camp : 8 février 2027"
+    },
+    "chiffres": {
+      "sur": "La méthode",
+      "titre": "Le progrès se mesure. Puis il se travaille.",
+      "texte": "Success Secret a été fondé par d'anciens footballeurs professionnels, entourés de professionnels de la santé et du sport. Chaque joueur passe d'abord par des bilans qui établissent son profil, comparé à sa catégorie d'âge et à son poste. Ensuite, on travaille.",
+      "c1": "bilans complets pour établir le profil du joueur",
+      "c2": "ballons touchés en moyenne par séance spécifique",
+      "c3": "ballons sur une saison, à une séance par semaine"
+    },
+    "roue": {
+      "sur": "La roue du succès",
+      "titre": "Six bilans, un seul profil.",
+      "texte": "Chaque bilan a un rôle dans le développement du joueur. Faites défiler : la roue tourne.",
+      "lien": "Voir les six bilans",
+      "region": "La roue du succès"
+    },
+    "centre": {
+      "g": "Le Success",
+      "d": "Center",
+      "legende": "NeuroTracker, Senaptec, machine Kineo, vélo et masque VO2 Max : les outils des pros, réunis au même endroit.",
+      "sur": "Le centre"
+    },
+    "ballons": {
+      "sur": "Entraînement spécifique",
+      "titre": "50 ballons par séance. Et ça s'additionne.",
+      "texte": "Des situations de jeu propres au poste, répétées avec les exigences de la catégorie d'âge : contrôle, passes courtes et longues, orientation du corps, frappe. Des exercices cognitifs aident à décider plus vite.",
+      "question": "Séances par semaine",
+      "resultat": "ballons sur une saison de 10 mois",
+      "calcul": "50 ballons × {n} séance(s) × 4 semaines × 10 mois",
+      "action": "Réserver une séance de groupe",
+      "prix": "dès 60 CHF la séance"
+    },
+    "cognitif": {
+      "sur": "Coaching cognitif",
+      "titre": "Voir le jeu avant les autres.",
+      "texte": "Le NeuroTracker entraîne le cerveau par le suivi visuel en 3D : vision périphérique, concentration, prise de décision sous stress. Un outil que suivent de nombreux joueurs professionnels, au Success Center avec un coach certifié.",
+      "e1": "Évaluation NeuroTracker",
+      "e2": "Évaluation Senaptec",
+      "lien": "Découvrir le coaching cognitif"
+    },
+    "temoins": {
+      "sur": "Ils sont passés par le centre",
+      "titre": "Des pros qui continuent d'apprendre."
+    },
+    "formules": {
+      "sur": "Les formules",
+      "titre": "S'entraîner toute la saison.",
+      "texte": "Quatre abonnements, de l'entraînement technique en groupe au suivi cognitif.",
+      "populaire": "Populaire",
+      "choisir": "Choisir",
+      "toutes": "Voir aussi les séances à l'unité"
+    },
+    "camps": {
+      "sur": "Camps 2027 · Saint-Prex",
+      "titre": "Plus qu'un camp, un futur.",
+      "texte": "Deux sessions à Saint-Prex, en février et en avril, pour affûter son jeu.",
+      "dans": "dans",
+      "jours": "jours",
+      "passe": "Terminé",
+      "inscrire": "S'inscrire",
+      "tarif": "Tarif communiqué à l'inscription"
+    },
+    "fin": {
+      "citation": "Le succès arrive toujours lorsqu'une opportunité rencontre la préparation.",
+      "auteur": "Sénèque",
+      "action": "Réserver un bilan",
+      "contact": "Poser une question"
+    }
+  },
+  "bilans": {
+    "tete": {
+      "sur": "La roue du succès",
+      "titre1": "Six bilans,",
+      "titre2": "un profil.",
+      "texte": "Les bilans évaluent les performances, repèrent les forces et les faiblesses du joueur, puis comparent ses résultats selon sa catégorie d'âge et son poste. La roue complète donne les progrès les plus nets.",
+      "action": "Réserver un bilan",
+      "info": "Bilan postural : 1 h, 150 CHF"
+    },
+    "chapitre": "Bilan",
+    "reserver": "Réserver ce bilan",
+    "demander": "Demander ce bilan",
+    "tests": {
+      "sur": "Bilan physique",
+      "titre": "Six tests sur le terrain.",
+      "texte": "Les résultats sont comparés à plusieurs milliers d'autres, à la moyenne de la catégorie d'âge du joueur."
+    },
+    "grille": {
+      "sur": "Tarifs du bilan physique",
+      "titre": "Votre prix, en deux choix.",
+      "categorie": "Catégorie",
+      "formule": "Formule",
+      "par": "CHF par joueur",
+      "action": "Réserver ce bilan physique",
+      "tableau": "Tous les tarifs du bilan physique, en CHF par joueur"
+    },
+    "fin": {
+      "titre": "Par quel rayon commencer ?",
+      "texte": "Écrivez-nous ou réservez : nous vous orientons vers le bilan le plus utile pour le joueur.",
+      "action": "Réserver un bilan",
+      "contact": "Poser une question"
+    }
+  },
+  "cognitif": {
+    "tete": {
+      "sur": "Coaching cognitif",
+      "titre1": "Voir le jeu",
+      "titre2": "plus vite.",
+      "texte": "Prise d'information, prise de décision, concentration : le football se joue aussi dans la tête. Au Success Center, ça s'entraîne avec le NeuroTracker et le Senaptec, suivi par un coach certifié.",
+      "action": "Réserver une évaluation",
+      "prix": "80",
+      "info": "Évaluation NeuroTracker · 1 h"
+    },
+    "neuro": {
+      "sur": "NeuroTracker",
+      "titre": "Suivre des sphères en 3D. Pour mieux lire le terrain.",
+      "texte": "Le NeuroTracker est un programme d'entraînement cognitif, un logiciel canadien basé sur le suivi visuel en 3D, avec des lunettes 3D. Le joueur suit plusieurs sphères qui se déplacent en même temps. Aujourd'hui, de nombreux clubs et athlètes d'élite suivent ce programme.",
+      "benefices": "Ce que le programme veut développer",
+      "b1": "Vision périphérique et détection du mouvement",
+      "b2": "Concentration et attention",
+      "b3": "Prise de décision sous stress",
+      "b4": "Mémoire visuelle et mémoire de travail",
+      "b5": "Vitesse d'analyse visuelle"
+    },
+    "demo": {
+      "sur": "À vous de jouer",
+      "titre": "Suivez les trois sphères.",
+      "texte": "Retenez les sphères qui s'allument, regardez-les se mélanger, puis retrouvez-les. Un petit jeu inspiré de l'exercice, pas le vrai test : le NeuroTracker se fait en 3D, au centre.",
+      "lancer": "Lancer",
+      "relancer": "Rejouer",
+      "consigne": "Retenez les sphères allumées",
+      "suivre": "Suivez-les des yeux…",
+      "trouver": "Touchez les 3 sphères",
+      "resultat": "{n} sur 3 retrouvées",
+      "region": "Mini-jeu : suivez les trois sphères",
+      "sphere": "Sphère {n}"
+    },
+    "senaptec": {
+      "sur": "Senaptec",
+      "titre": "Mesurer la réactivité, sens par sens.",
+      "texte": "L'évaluation Senaptec est sensori-cognitive : elle teste la réactivité du joueur, comme lors de la séance complète de Paul Bernardoni au Success Center. Elle ouvre l'abonnement Senaptec, quatre séances par mois.",
+      "action": "Réserver l'évaluation Senaptec"
+    },
+    "temoin": {
+      "texte": "Kevin Martin, gardien d'Yverdon-Sport, s'entraîne au NeuroTracker au Success Center."
+    },
+    "tarifs": {
+      "sur": "Tarifs",
+      "titre": "Évaluer, puis s'entraîner.",
+      "reserver": "Réserver",
+      "demander": "Demander"
+    },
+    "fin": {
+      "titre": "Prêt à entraîner votre regard ?",
+      "texte": "Commencez par une évaluation d'une heure : elle situe votre niveau et ouvre les abonnements.",
+      "action": "Réserver une évaluation",
+      "contact": "Poser une question"
+    }
+  },
+  "equipe": {
+    "tete": {
+      "sur": "L'équipe",
+      "titre1": "Anciens pros,",
+      "titre2": "coachs,",
+      "titre3": "spécialistes.",
+      "texte": "Neuf personnes autour du joueur : des fondateurs passés par le football professionnel, des coachs de terrain, un préparateur mental et un physiothérapeute du sport.",
+      "action": "Rencontrer l'équipe au centre",
+      "info": "3 co-fondateurs · 2 spécialistes · 4 coachs"
+    },
+    "fondateurs": {
+      "sur": "Les co-fondateurs",
+      "titre": "Ceux qui ont lancé la roue."
+    },
+    "specialistes": {
+      "sur": "Les spécialistes",
+      "titre": "La tête et le corps."
+    },
+    "coachs": {
+      "sur": "Les coachs",
+      "titre": "Sur le terrain, chaque semaine."
+    },
+    "fin": {
+      "titre": "Une question pour l'un d'eux ?",
+      "texte": "Écrivez-nous : la bonne personne vous répond.",
+      "action": "Réserver une séance",
+      "contact": "Écrire à l'équipe"
+    }
+  },
+  "reserver": {
+    "tete": {
+      "sur": "Réserver",
+      "titre1": "Votre prochaine",
+      "titre2": "séance.",
+      "texte": "Séances à l'unité, bilans, abonnements ou camps : choisissez, puis réservez en trois étapes.",
+      "action": "Commencer la réservation",
+      "info": "Séance de groupe dès 60 CHF"
+    },
+    "onglets": {
+      "seances": "Séances et bilans",
+      "abos": "Abonnements",
+      "camps": "Camps 2027",
+      "region": "Choisir le type d'offre"
+    },
+    "seances": {
+      "titre": "À l'unité",
+      "texte": "Une heure au Success Center ou sur le terrain."
+    },
+    "abos": {
+      "titre": "Toute la saison",
+      "texte": "Des formules mensuelles, avec un engagement de 6 ou 12 mois."
+    },
+    "camps": {
+      "titre": "Les camps 2027",
+      "texte": "À Saint-Prex. Âges, horaires et programme communiqués à l'inscription."
+    },
+    "choisir": "Choisir",
+    "form": {
+      "titre": "Réserver en trois étapes",
+      "texte": "Démonstration : les créneaux sont fictifs et rien n'est envoyé.",
+      "etape1": "Choix",
+      "etape2": "Créneau",
+      "etape3": "Coordonnées",
+      "offre": "Ce que vous réservez",
+      "joueur": "Catégorie du joueur",
+      "kids": "Kids, 10 à 15 ans",
+      "junior": "Junior, 16 à 21 ans",
+      "adulte": "Adulte, plus de 21 ans",
+      "jour": "Jour",
+      "creneau": "Créneau",
+      "creneaux": "Créneaux fictifs, pour la démonstration",
+      "nom": "Nom et prénom",
+      "email": "E-mail",
+      "tel": "Téléphone",
+      "message": "Club, poste, objectif (facultatif)",
+      "suivant": "Continuer",
+      "retour": "Retour",
+      "envoyer": "Confirmer la demande",
+      "recap": "Votre demande",
+      "recapVide": "Choisissez une offre.",
+      "donnees": "Vos données servent seulement à répondre à votre demande. Politique de confidentialité (nLPD) : à compléter.",
+      "ok": "Demande simulée : rien n'a été envoyé. Sur le site final, l'équipe vous confirmera le créneau par e-mail."
+    }
+  },
+  "contact": {
+    "tete": {
+      "sur": "Contact",
+      "titre1": "Parlons de",
+      "titre2": "votre progression.",
+      "texte": "Une question sur un bilan, un abonnement, un camp ou une équipe entière ? Écrivez-nous.",
+      "action": "Écrire un message",
+      "info": "Success Center · Saint-Prex (VD)"
+    },
+    "infos": {
+      "email": "E-mail",
+      "courrier": "Courrier",
+      "lieu": "Le centre et les camps",
+      "reseaux": "Réseaux"
+    },
+    "carte": {
+      "titre": "Entre Lausanne et Genève",
+      "texte": "Saint-Prex, au bord du Léman, à côté de Morges.",
+      "alt": "Plan simplifié de la rive nord du Léman : Genève, Saint-Prex, Morges, Lausanne",
+      "illustratif": "Plan illustratif"
+    },
+    "form": {
+      "titre": "Votre message",
+      "nom": "Nom et prénom",
+      "email": "E-mail",
+      "sujet": "Sujet",
+      "sBilan": "Un bilan",
+      "sAbo": "Un abonnement",
+      "sCamp": "Un camp",
+      "sClub": "Un club ou une équipe",
+      "sAutre": "Autre chose",
+      "message": "Message",
+      "envoyer": "Envoyer",
+      "donnees": "Vos données servent seulement à répondre à votre message. Politique de confidentialité (nLPD) : à compléter."
+    }
+  },
+  "introuvable": {
+    "sur": "Erreur 404",
+    "titre": "Ballon sorti du terrain.",
+    "texte": "Cette page n'existe pas ou plus. Retour au rond central ?",
+    "retour": "Revenir à l'accueil"
+  }
+}

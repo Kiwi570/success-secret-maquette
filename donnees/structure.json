@@ -1,0 +1,10 @@
+{
+  "@context": "https://schema.org",
+  "@type": "SportsActivityLocation",
+  "name": "Success Secret",
+  "url": "https://success-secret-maquette.vercel.app/",
+  "email": "info@success-secret.ch",
+  "address": { "@type": "PostalAddress", "postOfficeBoxNumber": "1355", "postalCode": "1001", "addressLocality": "Lausanne", "addressCountry": "CH" },
+  "description": "Centre de performance football : six bilans (postural, physique, technique, tactique, mental, personnalité), entraînement spécifique technique, coaching cognitif NeuroTracker et Senaptec, camps et abonnements.",
+  "sameAs": ["https://www.instagram.com/success_secret.ch/", "https://www.tiktok.com/@success.secret.6", "https://www.facebook.com/successsecret22", "https://www.youtube.com/channel/UCrVKPoJacYtIT1vxWglNp6A"]
+}

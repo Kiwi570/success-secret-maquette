@@ -1,0 +1,17 @@
+{
+  "categories": [
+    { "cle": "kids", "nom": "Kids", "ages": "10 à 15 ans" },
+    { "cle": "junior", "nom": "Junior", "ages": "16 à 21 ans" },
+    { "cle": "adultes", "nom": "Adultes", "ages": "plus de 21 ans" }
+  ],
+  "formules": [
+    { "cle": "solo", "nom": "Solo", "detail": "1 joueur" },
+    { "cle": "groupe", "nom": "Groupe", "detail": "5 joueurs" },
+    { "cle": "club", "nom": "Club ou équipe", "detail": "10 joueurs et plus" }
+  ],
+  "prix": {
+    "kids": { "solo": 80, "groupe": 60, "club": 40 },
+    "junior": { "solo": 100, "groupe": 80, "club": 60 },
+    "adultes": { "solo": 120, "groupe": 100, "club": 80 }
+  }
+}

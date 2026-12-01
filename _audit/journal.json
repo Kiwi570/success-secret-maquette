@@ -1,0 +1,99 @@
+{
+  "projet": "success-secret-maquette",
+  "client": "Success Secret",
+  "siteActuel": "https://www.success-secret.ch",
+  "versions": [
+    {
+      "version": 1,
+      "skill": "v11.1.1",
+      "perimetre": [
+        "accueil",
+        "bilans",
+        "cognitif",
+        "equipe",
+        "reserver",
+        "contact",
+        "404"
+      ],
+      "etapes": [
+        {
+          "etape": "analyse, bibliothèque et questions",
+          "budget": 20,
+          "debut": "2026-12-01T16:48:51+01:00",
+          "fin": "2026-12-01T16:59:00+01:00"
+        },
+        {
+          "etape": "plans et document Grok",
+          "budget": 10,
+          "debut": "2026-12-01T16:59:30+01:00",
+          "fin": "2026-12-01T17:02:30+01:00"
+        },
+        {
+          "etape": "construction : accueil",
+          "budget": 40,
+          "debut": "2026-12-01T17:02:30+01:00",
+          "fin": "2026-12-01T17:19:00+01:00"
+        },
+        {
+          "etape": "aperçu de l'accueil en films (attente de la réponse notée à part)",
+          "budget": 5,
+          "debut": "2026-12-01T17:19:00+01:00",
+          "fin": "2026-12-01T17:29:00+01:00"
+        },
+        {
+          "etape": "construction : pages d'onglet, contact et page de catégorie",
+          "budget": 40,
+          "debut": "2026-12-01T17:10:00+01:00",
+          "fin": "2026-12-01T17:17:00+01:00"
+        },
+        {
+          "etape": "audit standard, regard neuf et corrections",
+          "budget": 25,
+          "debut": "2026-12-01T17:31:00+01:00",
+          "fin": "2026-12-01T18:49:00+01:00"
+        },
+        {
+          "etape": "livraison",
+          "budget": 5,
+          "debut": "2026-12-01T18:49:00+01:00",
+          "fin": "2026-12-01T18:55:00+01:00"
+        }
+      ],
+      "attentes": [
+        {
+          "pour": "réponses aux questions",
+          "debut": "2026-12-01T16:59:00+01:00",
+          "fin": "2026-12-01T16:59:30+01:00"
+        },
+        {
+          "pour": "images Grok (reçues pendant la construction)",
+          "debut": "2026-12-01T17:02:30+01:00",
+          "fin": "2026-12-01T17:09:00+01:00"
+        },
+        {
+          "pour": "réponse à l'aperçu de l'accueil",
+          "debut": "2026-12-01T17:29:00+01:00",
+          "fin": "2026-12-01T17:30:00+01:00"
+        }
+      ],
+      "allersRetours": 3,
+      "modules": [],
+      "audit": {
+        "niveau": "standard + passe des formats (complet mesures, écran) + vérification complète ciblée de /, /contact, /reserver",
+        "echecsPremierPassage": 32,
+        "relances": 4,
+        "corrections": [
+          "photos faibles en grand remplacées ou recadrées (teaser cognitif, bilan physique)",
+          "premiers écrans resserrés sur petits écrans et écrans bas (cognitif, contact, équipe, réserver, 404, accueil sans JavaScript)",
+          "contrastes (prix en contour, numéros des tests, surtitre sur fond nuit)",
+          "débordements à 320 et 640 px (noms des co-fondateurs, titre Personnalité, liste des offres)",
+          "roue décorative ignorée par l’audit, identifiants en double",
+          "lien profond vers le formulaire de contact (apparition retirée)"
+        ]
+      },
+      "effetsRetires": [],
+      "grilleDispenses": {},
+      "notes": "Images du site reçues à 16:54 pendant l'analyse (73 photos). Images Grok reçues à 17:09 pendant la construction : 3 au format 16:9/9:16 (format final, gardées). Pages intérieures construites en même temps que l'accueil, avant l'aperçu. Heures recalées sur l'horloge de la machine."
+    }
+  ]
+}

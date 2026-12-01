@@ -1,0 +1,8 @@
+[
+  { "nom": "Détente verticale", "mesure": "Puissance des membres inférieurs" },
+  { "nom": "Détente horizontale", "mesure": "Explosivité" },
+  { "nom": "Sprint 40 m", "mesure": "Vitesse, explosivité, accélération" },
+  { "nom": "Cazorla test", "mesure": "Agilité et puissance" },
+  { "nom": "RAS Test", "mesure": "Capacité musculaire" },
+  { "nom": "Yoyo Test", "mesure": "Endurance (VMA)" }
+]

@@ -1,0 +1,8 @@
+[
+  { "cle": "groupe", "nom": "Spécifique technique en groupe", "duree": "1 h", "prix": "dès 60 CHF", "type": "Réserver" },
+  { "cle": "individuel", "nom": "Spécifique technique individuel", "duree": "", "prix": "dès 100 CHF", "type": "Réserver" },
+  { "cle": "postural", "nom": "Bilan postural", "duree": "1 h", "prix": "150 CHF", "type": "Réserver" },
+  { "cle": "neurotracker", "nom": "Évaluation NeuroTracker", "duree": "1 h", "prix": "80 CHF", "type": "Sur demande" },
+  { "cle": "senaptec", "nom": "Évaluation Senaptec", "duree": "1 h", "prix": "100 CHF", "type": "Réserver" },
+  { "cle": "conseils", "nom": "Conseils", "duree": "1 h", "prix": "100 CHF", "type": "Sur demande" }
+]

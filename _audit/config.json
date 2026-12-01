@@ -1,0 +1,6 @@
+{
+  "siteActuel": "www.success-secret.ch",
+  "pagesTypes": ["/", "/les-bilans", "/coaching-cognitif", "/reserver"],
+  "effets": ["spheres", "roue", "ballons", "grille-tarifs", "demo-neurotracker"],
+  "grille": { "dispenses": {} }
+}

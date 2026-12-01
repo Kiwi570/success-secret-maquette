@@ -1,0 +1,6 @@
+[
+  { "cle": "starter", "nom": "Abo Starter", "prix": 199, "unite": "CHF / mois", "detail": "4 séances techniques spécifiques en groupe par mois", "duree": "Engagement de 6 mois minimum", "populaire": false },
+  { "cle": "elite", "nom": "Abo Élite", "prix": 299, "unite": "CHF / mois", "detail": "8 sessions techniques spécifiques en groupe par mois, et une première évaluation Senaptec sensori-cognitive offerte", "duree": "Engagement de 6 mois minimum", "populaire": true },
+  { "cle": "senaptec", "nom": "Abo Senaptec", "prix": 98, "unite": "CHF / mois", "detail": "4 séances par mois au Success Center, après une première évaluation", "duree": "Engagement de 6 mois", "populaire": false },
+  { "cle": "neurotracker", "nom": "Abo NeuroTracker", "prix": 50, "unite": "CHF / mois", "detail": "Entraînement cognitif suivi par un coach certifié, plus 15 CHF pour les lunettes 3D", "duree": "Engagement de 12 mois", "populaire": false }
+]

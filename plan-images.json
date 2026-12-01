@@ -1,0 +1,430 @@
+[
+ {
+  "source": "recu/success-secret-recu/sports-performance-5.jpg",
+  "nom": "accueil-ouverture",
+  "role": "galerie",
+  "ratio": "4:5",
+  "largeurs": [
+   640,
+   960,
+   1280
+  ],
+  "page": "accueil",
+  "alt": "Un joueur ajuste ses lunettes 3D avant une séance NeuroTracker au Success Center",
+  "beaute": 5,
+  "cadrage": [
+   42,
+   30
+  ]
+ },
+ {
+  "source": "recu/success-secret-recu/specifique-technique-individuel.jpg",
+  "nom": "accueil-crampons",
+  "role": "galerie",
+  "ratio": "4:5",
+  "alt": "Crampons, coupelle et pelouse synthétique pendant une séance individuelle",
+  "beaute": 4
+ },
+ {
+  "source": "recu/success-secret-recu/bilan-postural.jpg",
+  "nom": "accueil-centre",
+  "role": "section-fond",
+  "mobile": true,
+  "source_mobile": "recu/success-secret-recu/bilan-postural-2.png",
+  "alt": "La salle du Success Center : tapis de course, sol bleu nuit tracé de lignes blanches",
+  "beaute": 4
+ },
+ {
+  "source": "recu/success-secret-recu/specifique-technique-groupe-2.jpg",
+  "nom": "accueil-sprint",
+  "role": "galerie",
+  "ratio": "3:2",
+  "largeurs": [
+   800,
+   1280,
+   1600
+  ],
+  "alt": "Jeunes joueurs lancés en sprint entre les plots pendant un entraînement spécifique",
+  "beaute": 5
+ },
+ {
+  "source": "recu/success-secret-recu/joueur-utilisant-neurotracker-2.jpg",
+  "nom": "accueil-neurotracker",
+  "role": "galerie",
+  "ratio": "1:1",
+  "alt": "Un jeune joueur, lunettes 3D sur la tête, suit les sphères du NeuroTracker sur l'écran",
+  "beaute": 4,
+  "largeurs": [
+   800,
+   1200
+  ],
+  "cadrage": [
+   50,
+   50
+  ]
+ },
+ {
+  "source": "recu/success-secret-recu/suivi-performance.jpg",
+  "nom": "accueil-vo2",
+  "role": "galerie",
+  "ratio": "4:5",
+  "alt": "Test d'effort sur vélo avec masque VO2 Max, suivi par un coach",
+  "beaute": 5
+ },
+ {
+  "source": "recu/success-secret-recu/ali-kabalcalman.jpg",
+  "nom": "temoin-kabacalman",
+  "role": "galerie",
+  "ratio": "4:5",
+  "alt": "Ali Kabacalman, joueur du FC Sion, avec un coach de Success Secret",
+  "beaute": 4
+ },
+ {
+  "source": "recu/success-secret-recu/kevin-martin.jpg",
+  "nom": "temoin-martin",
+  "role": "galerie",
+  "ratio": "4:5",
+  "alt": "Kevin Martin, gardien d'Yverdon-Sport, au Success Center",
+  "beaute": 4
+ },
+ {
+  "source": "recu/success-secret-recu/paul-bernardoni.png",
+  "nom": "temoin-bernardoni",
+  "role": "vignette",
+  "ratio": "1:1",
+  "largeurs": [
+   320
+  ],
+  "alt": "Paul Bernardoni, gardien d'Yverdon-Sport",
+  "beaute": 2
+ },
+ {
+  "source": "recu/success-secret-recu/sfc-winter-session-2027.jpg",
+  "nom": "camp-hiver",
+  "role": "galerie",
+  "ratio": "3:2",
+  "largeurs": [
+   640,
+   1024,
+   1600
+  ],
+  "alt": "Photo de groupe des jeunes joueurs et des coachs d'un camp Success Secret",
+  "beaute": 4
+ },
+ {
+  "source": "recu/success-secret-recu/sfc-spring-session-2027.jpg",
+  "nom": "camp-printemps",
+  "role": "galerie",
+  "ratio": "3:2",
+  "largeurs": [
+   640,
+   1024,
+   1600
+  ],
+  "alt": "Jeunes joueurs et coachs réunis sur le terrain synthétique",
+  "beaute": 4
+ },
+ {
+  "source": "recu/success-secret-recu/postural.jpg",
+  "nom": "bilan-postural",
+  "role": "galerie",
+  "ratio": "16:10",
+  "alt": "Jambes équipées de marqueurs devant une mire graduée, pendant un bilan postural",
+  "beaute": 5,
+  "largeurs": [
+   1024,
+   1600,
+   2000
+  ]
+ },
+ {
+  "source": "recu/success-secret-recu/tarifs-2.jpg",
+  "nom": "bilan-physique",
+  "role": "galerie",
+  "ratio": "3:2",
+  "alt": "Un joueur s'élance entre les cellules de chronométrage d'un test de sprint",
+  "beaute": 4,
+  "largeurs": [
+   1024,
+   1600,
+   2000
+  ]
+ },
+ {
+  "source": "recu/success-secret-recu/specifique-technique-individuel-4.jpg",
+  "nom": "bilan-technique",
+  "role": "galerie",
+  "ratio": "4:5",
+  "alt": "Un joueur en maillot Success Secret conduit le ballon pendant une séance technique",
+  "beaute": 4
+ },
+ {
+  "source": "recu/grok/grok-analyse-video.jpg",
+  "nom": "grok/bilan-tactique",
+  "role": "galerie",
+  "ratio": "4:5",
+  "page": "bilans",
+  "emplacement": "Bilan tactique (photo du chapitre)",
+  "priorite": "Conseillée",
+  "gabarit": "scene-metier",
+  "consigne_scene": "Over-the-shoulder view of a video analyst seen from behind in a dark analysis room, a large wall display glowing with a top-down view of a football pitch and abstract tactical arrows and dots, no interface, no readable text, no numbers, the analyst's face fully out of frame, only the back of the head and shoulders in silhouette, cool blue glow on the shoulders",
+  "alt": "Analyse vidéo d'un match sur grand écran, dans une salle sombre",
+  "beaute": 4,
+  "scene": "a dark video analysis room"
+ },
+ {
+  "source": "recu/success-secret-recu/sports-performance-4.jpg",
+  "nom": "bilan-mental",
+  "role": "galerie",
+  "ratio": "4:5",
+  "alt": "Séance d'entraînement cognitif avec lunettes 3D au Success Center",
+  "beaute": 4
+ },
+ {
+  "source": "recu/success-secret-recu/coach-joueur.jpg",
+  "nom": "bilan-personnalite",
+  "role": "galerie",
+  "ratio": "4:5",
+  "alt": "Un coach et un jeune joueur côte à côte, sourires, au bord du terrain",
+  "beaute": 4
+ },
+ {
+  "source": "recu/success-secret-recu/tarifs-3.jpg",
+  "nom": "test-agilite",
+  "role": "vignette",
+  "alt": "Test d'agilité entre les piquets, sous le regard des autres joueurs",
+  "beaute": 4
+ },
+ {
+  "source": "recu/success-secret-recu/tarifs-4.jpg",
+  "nom": "test-detente",
+  "role": "vignette",
+  "alt": "Un joueur saute pour toucher la toise pendant le test de détente verticale",
+  "beaute": 4
+ },
+ {
+  "source": "recu/success-secret-recu/tarifs.jpg",
+  "nom": "test-cellule",
+  "role": "vignette",
+  "alt": "Cellule de chronométrage posée au bord du terrain",
+  "beaute": 4
+ },
+ {
+  "source": "recu/success-secret-recu/sports-performance.jpg",
+  "nom": "cognitif-ouverture",
+  "role": "galerie",
+  "ratio": "4:5",
+  "largeurs": [
+   640,
+   960,
+   1280
+  ],
+  "page": "cognitif",
+  "alt": "Un joueur, lunettes 3D sur les yeux, pendant une séance NeuroTracker",
+  "beaute": 4
+ },
+ {
+  "source": "recu/success-secret-recu/mesurer-ameliorer-fonctions-cognitives.jpg",
+  "nom": "cognitif-ecran",
+  "role": "galerie",
+  "cadrage": [
+   40,
+   40
+  ],
+  "alt": "Le coach montre les sphères du NeuroTracker à deux jeunes joueurs",
+  "beaute": 4,
+  "ratio": "3:2",
+  "largeurs": [
+   800,
+   1280
+  ]
+ },
+ {
+  "source": "recu/success-secret-recu/analyse-postural-success-center-3.jpg",
+  "nom": "cognitif-senaptec",
+  "role": "galerie",
+  "ratio": "4:5",
+  "alt": "Test visuel au Success Center, un œil caché par une palette",
+  "beaute": 4
+ },
+ {
+  "source": "recu/success-secret-recu/sports-performance-2.jpg",
+  "nom": "cognitif-lunettes",
+  "role": "galerie",
+  "ratio": "4:5",
+  "alt": "Lunettes 3D sur les yeux, un joueur suit les sphères à l'écran",
+  "beaute": 4
+ },
+ {
+  "source": "recu/success-secret-recu/specifique-technique-individuel-5.jpg",
+  "nom": "equipe-ouverture",
+  "role": "galerie",
+  "ratio": "4:5",
+  "largeurs": [
+   640,
+   960,
+   1280
+  ],
+  "page": "equipe",
+  "alt": "Un coach Success Secret marche sur le terrain sous un ciel bleu",
+  "beaute": 4
+ },
+ {
+  "source": "recu/success-secret-recu/coach-cognitive.jpg",
+  "nom": "equipe-sebastien",
+  "role": "portrait",
+  "ratio": "4:5",
+  "largeurs": [
+   480,
+   800
+  ],
+  "alt": "Sébastien Le Neün",
+  "beaute": 4
+ },
+ {
+  "source": "recu/success-secret-recu/coach-specifique-technique.jpg",
+  "nom": "equipe-alexandre",
+  "role": "portrait",
+  "ratio": "4:5",
+  "largeurs": [
+   480,
+   800
+  ],
+  "alt": "Alexandre Badibanga",
+  "beaute": 4
+ },
+ {
+  "source": "recu/success-secret-recu/posturolgue.jpg",
+  "nom": "equipe-vincent",
+  "role": "portrait",
+  "ratio": "4:5",
+  "largeurs": [
+   480,
+   800
+  ],
+  "alt": "Vincent Leclercq",
+  "beaute": 3
+ },
+ {
+  "source": "recu/success-secret-recu/coach-mental.jpg",
+  "nom": "equipe-yann",
+  "role": "portrait",
+  "ratio": "4:5",
+  "largeurs": [
+   480
+  ],
+  "alt": "Yann Ducret",
+  "beaute": 3
+ },
+ {
+  "source": "recu/success-secret-recu/yann-ducret.jpg",
+  "nom": "equipe-paul",
+  "role": "portrait",
+  "ratio": "4:5",
+  "largeurs": [
+   480
+  ],
+  "alt": "Paul Craciun",
+  "beaute": 3
+ },
+ {
+  "source": "recu/success-secret-recu/vincent-leclercq.jpg",
+  "nom": "equipe-vadim",
+  "role": "portrait",
+  "ratio": "4:5",
+  "largeurs": [
+   480
+  ],
+  "alt": "Coach Vadim",
+  "beaute": 3
+ },
+ {
+  "source": "recu/success-secret-recu/coach-vadim.jpg",
+  "nom": "equipe-lancelot",
+  "role": "portrait",
+  "ratio": "4:5",
+  "largeurs": [
+   480
+  ],
+  "alt": "Coach Lancelot",
+  "beaute": 4
+ },
+ {
+  "source": "recu/success-secret-recu/coach-lancelot.jpg",
+  "nom": "equipe-matteo",
+  "role": "portrait",
+  "ratio": "4:5",
+  "largeurs": [
+   480
+  ],
+  "alt": "Coach Matteo",
+  "beaute": 3
+ },
+ {
+  "source": "recu/success-secret-recu/coach-matteo.jpg",
+  "nom": "equipe-laurent",
+  "role": "portrait",
+  "ratio": "4:5",
+  "largeurs": [
+   480
+  ],
+  "alt": "Coach Laurent",
+  "beaute": 3
+ },
+ {
+  "source": "recu/success-secret-recu/services.jpg",
+  "nom": "reserver-ouverture",
+  "role": "section-fond",
+  "mobile": true,
+  "page": "reserver",
+  "alt": "Un joueur en maillot Success Secret conduit le ballon sur le terrain",
+  "beaute": 4,
+  "cadrage": [
+   55,
+   45
+  ]
+ },
+ {
+  "source": "recu/success-secret-recu/analyse-postural-success-center-4.jpg",
+  "nom": "contact-ouverture",
+  "role": "galerie",
+  "ratio": "4:5",
+  "largeurs": [
+   640,
+   960,
+   1280
+  ],
+  "page": "contact",
+  "alt": "Analyse de la posture d'un joueur dans la salle du Success Center",
+  "beaute": 4
+ },
+ {
+  "source": "recu/grok/grok-terrain-nuit.jpg",
+  "nom": "grok/appel-terrain-nuit",
+  "role": "section-fond",
+  "mobile": true,
+  "source_mobile": "recu/grok/grok-terrain-nuit-mobile.jpg",
+  "zone_texte": "gauche",
+  "page": "accueil",
+  "emplacement": "Accueil, appel final (grande image plein cadre sous la citation de Sénèque)",
+  "priorite": "Indispensable",
+  "gabarit": "ouverture",
+  "scene": "an empty artificial-turf football training pitch at night under four floodlights, seen from a low angle at the corner, white lines receding into soft blue mist, one football resting on the penalty spot far away",
+  "alt": "Terrain d'entraînement vide la nuit, sous les projecteurs",
+  "beaute": 5
+ },
+ {
+  "source": "recu/grok/grok-ballon-404.jpg",
+  "nom": "grok/page-404",
+  "role": "section-fond",
+  "mobile": true,
+  "zone_texte": "gauche",
+  "page": "404",
+  "emplacement": "Page 404, en tête de page",
+  "priorite": "Indispensable",
+  "gabarit": "404",
+  "scene": "a single white football left alone near the corner flag of an empty pitch at night",
+  "alt": "Un ballon oublié au pied du poteau de corner, la nuit",
+  "beaute": 4
+ }
+]

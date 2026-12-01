@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="fr" data-v="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Contact : Success Secret, Saint-Prex</title>
+<meta name="description" content="Écrire à Success Secret, poser une question sur un bilan, un abonnement ou un camp.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://success-secret-maquette.vercel.app/contact">
+<style>:root{--fond:#0B0E2A;--texte:#F4F3EF;--voile-fond:#0B0E2A;--ouverture-fond:#0B0E2A;--menu-fond:#0B0E2A}:root { --entete-h: 72px; --barres-h: 0px; } html { background: var(--fond); color: var(--texte); scrollbar-gutter: stable; } body { margin: 0; background: var(--fond); } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime] { opacity: 0; } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime].vu { opacity: 1; } [data-voile] { position: fixed; inset: 0; z-index: 900; background: var(--voile-fond); transform: translateY(100%); visibility: hidden; pointer-events: none; } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) [data-voile] { transform: none; visibility: visible; } html.secours [data-voile] { visibility: hidden !important; } .ouverture-panneau { position: fixed; inset: 0; z-index: 850; display: none; place-content: center; justify-items: center; background: var(--ouverture-fond, var(--voile-fond)); color: var(--fond); text-align: center; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) .ouverture-panneau { display: grid; } html.defilement-bloque, html.defilement-bloque body, html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie), html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) body, html[data-arrivee="voile"]:not(.voile-leve):not(.secours), html[data-arrivee="voile"]:not(.voile-leve):not(.secours) body { overflow: hidden; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) { background-color: var(--ouverture-fond, var(--voile-fond)); } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) { background-color: var(--voile-fond); }</style>
+<script>(function () {
+var d = document.documentElement, ss = null, ls = null;
+try { ss = window.sessionStorage; ls = window.localStorage; } catch (e) {}
+d.classList.add('js');
+var nav = performance.getEntriesByType ? performance.getEntriesByType('navigation')[0] : null;
+var type = nav ? nav.type : 'navigate';
+var depart = null;
+try { depart = JSON.parse(ss.getItem('socle:depart') || 'null'); ss.removeItem('socle:depart'); } catch (e) {}
+if (depart && !(Date.now() - depart.t < 15000)) depart = null;
+var mode = type === 'back_forward' ? 'retour' : type === 'reload' ? 'intro' : depart ? 'voile' : 'intro';
+d.setAttribute('data-arrivee', mode);
+if (mode === 'voile' && depart.couleur) d.style.setProperty('--voile-fond', depart.couleur);
+if (type === 'reload' && 'scrollRestoration' in history) {
+history.scrollRestoration = 'manual';
+}
+try {
+var choisie = ls && ls.getItem('socle:langue');
+var langue = (d.lang || '').slice(0, 2);
+if (choisie && choisie !== langue && type === 'navigate' && !depart) {
+var alt = document.querySelector('link[rel="alternate"][hreflang="' + choisie + '"]');
+if (alt) location.replace(new URL(alt.href).pathname + location.search + location.hash);
+}
+} catch (e) {}
+setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('secours'); }, 2000);
+})();</script>
+<link rel="preload" href="/assets/fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/socle.css?v=1">
+<link rel="stylesheet" href="/assets/css/site.css?v=1">
+<link rel="modulepreload" href="/assets/js/site.js?v=1">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<script src="/assets/vendor/gsap.min.js" defer></script>
+<script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
+<script src="/assets/vendor/SplitText.min.js" defer></script>
+<script type="module" src="/assets/js/site.js?v=1"></script>
+<meta name="theme-color" content="#0B0E2A">
+<link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Success Secret">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Contact : Success Secret, Saint-Prex">
+<meta property="og:description" content="Écrire à Success Secret, poser une question sur un bilan, un abonnement ou un camp.">
+<meta property="og:url" content="https://success-secret-maquette.vercel.app/contact">
+<meta property="og:image" content="https://success-secret-maquette.vercel.app/assets/partage/contact-fr.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Analyse de la posture d&#39;un joueur au Success Center">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SportsActivityLocation","name":"Success Secret","url":"https://success-secret-maquette.vercel.app/","email":"info@success-secret.ch","address":{"@type":"PostalAddress","postOfficeBoxNumber":"1355","postalCode":"1001","addressLocality":"Lausanne","addressCountry":"CH"},"description":"Centre de performance football : six bilans (postural, physique, technique, tactique, mental, personnalité), entraînement spécifique technique, coaching cognitif NeuroTracker et Senaptec, camps et abonnements.","sameAs":["https://www.instagram.com/success_secret.ch/","https://www.tiktok.com/@success.secret.6","https://www.facebook.com/successsecret22","https://www.youtube.com/channel/UCrVKPoJacYtIT1vxWglNp6A"]}</script>
+</head>
+<body id="haut">
+<div data-voile data-forme="vague" aria-hidden="true"><svg class="voile-vague voile-vague--haut" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0 120 C 240 20 480 20 720 70 S 1200 130 1440 40 V 120 H 0 Z"/></svg><svg class="voile-vague voile-vague--bas" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0 C 240 100 480 100 720 50 S 1200 -10 1440 80 V 0 H 0 Z"/></svg><div class="voile-contenu"><img src="/assets/images/logo-clair.svg" alt="" width="56" height="56"><span data-voile-libelle>Contact</span></div></div>
+<div class="ouverture-panneau" data-ouverture aria-hidden="true">
+  <canvas class="ouverture-spheres" data-audit-ignorer></canvas>
+  <svg class="ouverture-logo" viewBox="25 15 510 660" width="72" height="93" data-ouverture-objet><path class="logo-piece logo-piece--1" d="M 217.387 21.285 C 214.020 23.220, 37.246 199.164, 36.065 201.756 C 35.479 203.042, 35 205.749, 35 207.771 C 35 211.281, 36.805 213.247, 74.750 251.059 C 96.613 272.844, 165.840 341.818, 228.588 404.334 L 342.676 518 347.560 518 L 352.444 518 372.222 498.222 L 392 478.444 392.004 473.972 L 392.008 469.500 263.268 340.803 C 192.460 270.020, 134.128 211.212, 133.640 210.119 C 131.152 204.543, 132.184 203.307, 175.504 159.996 L 217.009 118.500 222.001 118.500 L 226.994 118.500 286.747 178.013 C 396.054 286.881, 390.930 282, 395.901 282 C 399.457 282, 400.788 281.412, 403.600 278.600 L 407 275.200 406.995 238.350 C 406.990 205.024, 406.823 201.236, 405.245 198.740 C 402.995 195.181, 229.208 22.710, 226.316 21.166 C 223.541 19.685, 220.091 19.731, 217.387 21.285"/><path class="logo-piece logo-piece--2" d="M 358.500 21.844 C 352.765 25.570, 321.031 58.402, 320.158 61.512 C 318.434 67.657, 319.674 69.162, 358.721 108.285 C 447.593 197.331, 523.705 271.888, 526.434 272.573 C 529.848 273.430, 535.270 271.044, 537.441 267.730 C 539.520 264.557, 541.008 197.585, 539.127 191.884 C 538.213 189.115, 518.465 168.981, 453.467 104.547 C 360.524 12.411, 365.862 17.061, 358.500 21.844"/><path class="logo-piece logo-piece--3" d="M 217.500 162.417 C 213.090 164.421, 178.296 199.909, 177.466 203.250 C 177.091 204.762, 177.090 207.221, 177.464 208.713 C 177.920 210.531, 220.658 253.794, 307.120 339.963 L 436.095 468.500 436.012 472.500 C 435.966 474.700, 435.383 477.443, 434.715 478.595 C 432.591 482.256, 352.599 560.689, 350.228 561.435 C 344.285 563.303, 344.580 563.572, 260.025 479.398 L 178.260 398 173.852 398 C 168.570 398, 165.286 400.072, 163.394 404.599 C 161.391 409.393, 161.359 474.546, 163.358 479.282 C 164.175 481.220, 199.969 517.589, 253.328 570.699 C 348.124 665.053, 344.948 662.196, 351.323 658.840 C 355.852 656.457, 532.186 480.799, 533.709 477.155 C 534.510 475.238, 534.844 472.568, 534.487 470.943 C 533.951 468.500, 301.820 235.492, 240 175.342 C 225.623 161.354, 223.070 159.887, 217.500 162.417"/><path class="logo-piece logo-piece--4" d="M 36.321 408.613 C 30.058 411.702, 29.897 412.887, 30.214 453.475 L 30.500 489.997 99.500 559.076 C 189.722 649.400, 200.824 660, 205.214 660 C 209.889 660, 211.385 658.815, 230.318 640.113 C 250.534 620.143, 252.455 617.031, 248.715 610.322 C 246.592 606.515, 47.331 409.076, 44.541 408.016 C 41.032 406.681, 40.101 406.749, 36.321 408.613"/></svg>
+  <p class="ouverture-nom">Success Secret</p>
+  <p class="ouverture-ligne">Believe in progress</p>
+</div>
+<a class="evitement" href="#contenu">Aller au contenu</a>
+<header data-entete>
+  <div class="entete-rangee">
+    <a class="entete-logo" href="/" aria-label="Success Secret, accueil" data-libelle="Accueil">
+      <img src="/assets/images/logo-clair.svg" alt="" width="28" height="36"><span>Success Secret</span>
+    </a>
+    <nav data-nav aria-label="Navigation principale">
+      <ul><li><a href="/les-bilans" data-libelle="Les bilans">Les bilans</a></li><li><a href="/coaching-cognitif" data-libelle="Coaching cognitif">Coaching cognitif</a></li><li><a href="/equipe" data-libelle="L&#39;équipe">L&#39;équipe</a></li><li><a href="/contact" data-libelle="Contact" aria-current="page">Contact</a></li></ul>
+    </nav>
+    <div class="entete-actions">
+      <a class="bouton" href="/reserver" data-libelle="Réserver">Réserver</a>
+      <button type="button" data-menu-bouton aria-controls="menu" aria-expanded="false" data-libelle-ouvrir="Menu" data-libelle-fermer="Fermer"><span data-libelle-bouton>Menu</span></button>
+      <a class="menu-sansjs" href="#menu" data-menu-lien>Menu</a>
+    </div>
+  </div>
+</header>
+<script>/* Avant le premier affichage : rangées de la navigation (même règle que ajusterNav dans assets/js/socle/entete.js)
+   et hauteur réelle de l'en-tête, pour que rien ne saute quand le JavaScript du site prend la main. */
+(function () {
+  var h = document.documentElement, u = document.querySelector('[data-nav] ul'), e = document.querySelector('[data-entete]');
+  if (u) {
+    var deborde = function () { return u.scrollWidth > u.clientWidth + 1; }, c = deborde();
+    if (c && window.matchMedia('(min-width: 900px)').matches) {
+      h.classList.add('nav-deux-rangees'); c = deborde();
+      if (c) { h.classList.add('nav-deux-lignes'); var a = u.querySelector('a'); c = !a || u.getBoundingClientRect().height > a.getBoundingClientRect().height * 2.5; }
+      if (c) h.classList.remove('nav-deux-rangees', 'nav-deux-lignes');
+    }
+    if (c) h.classList.add('nav-compacte');
+  }
+  if (e) h.style.setProperty('--entete-h', Math.round(e.getBoundingClientRect().height) + 'px');
+})();</script>
+<span id="menu-ferme" aria-hidden="true"></span>
+<div id="menu" data-menu role="dialog" aria-modal="true" aria-label="Menu">
+  <p class="menu-sansjs-fermer"><a href="#menu-ferme">Fermer</a></p>
+  <ul><li style="--i:0"><a href="/" class="menu-lien" data-libelle="Accueil">Accueil</a></li><li style="--i:1"><a href="/les-bilans" class="menu-lien" data-libelle="Les bilans">Les bilans</a></li><li style="--i:2"><a href="/coaching-cognitif" class="menu-lien" data-libelle="Coaching cognitif">Coaching cognitif</a></li><li style="--i:3"><a href="/equipe" class="menu-lien" data-libelle="L&#39;équipe">L&#39;équipe</a></li><li style="--i:4"><a href="/reserver" class="menu-lien" data-libelle="Réserver">Réserver</a></li><li style="--i:5"><a href="/contact" class="menu-lien" data-libelle="Contact" aria-current="page">Contact</a></li></ul>
+  <p class="menu-action"><a href="/reserver" class="bouton" data-libelle="Réserver">Réserver</a></p>
+  <p class="menu-contact">Écrire à <span class="email-texte">info@success-secret.ch</span></p>
+</div>
+<main id="contenu" tabindex="-1">
+<section class="clair tete-contact" id="debut">
+  <div class="conteneur grille-2">
+    <div>
+      <p class="sur masque-ecran-bas" data-anime>Contact</p>
+      <h1 data-anime="lignes">Parlons de <em>votre progression.</em></h1>
+      <p class="intro masque-petit masque-ecran-bas" data-anime>Une question sur un bilan, un abonnement, un camp ou une équipe entière ? Écrivez-nous.</p>
+      <p class="actions" data-anime><a class="bouton" href="#message" data-sans-transition data-action-principale>Écrire un message</a></p>
+      <div class="carte-email" data-anime data-iris-centre data-info-cle>
+        <span>E-mail</span>
+        <span class="email-texte">info@success-secret.ch</span>
+      </div>
+      <p class="tete-info masque-petit" style="color:var(--texte-doux)">Success Center · Saint-Prex (VD)</p>
+    </div>
+    <form class="contact-form" id="message" data-formulaire action="#" method="post">
+      <h2>Votre message</h2>
+      <div class="champ"><label for="c-nom">Nom et prénom</label><input id="c-nom" name="nom" autocomplete="name" required></div>
+      <div class="champ"><label for="c-email">E-mail</label><input id="c-email" name="email" type="email" autocomplete="email" required></div>
+      <div class="champ"><label for="c-sujet">Sujet</label>
+        <select id="c-sujet" name="sujet"><option value="bilan">Un bilan</option><option value="abonnement">Un abonnement</option><option value="camp">Un camp</option><option value="club">Un club ou une équipe</option><option value="autre">Autre chose</option></select></div>
+      <div class="champ"><label for="c-message">Message</label><textarea id="c-message" name="message" rows="4" required></textarea></div>
+      <p class="mention-donnees">Vos données servent seulement à répondre à votre message. Politique de confidentialité (nLPD) : à compléter.</p>
+      <button type="submit" class="bouton">Envoyer</button>
+      <p data-message-envoi tabindex="-1" hidden style="margin-top:16px"></p>
+    </form>
+  </div>
+</section>
+<section class="section" id="lieu">
+  <div class="conteneur">
+    <p class="sur">Le centre et les camps</p>
+    <h2 class="h2" data-anime="lignes">Entre Lausanne et Genève</h2>
+    <dl class="contact-infos" data-anime="cascade">
+      <div><dt>Le centre et les camps</dt><dd>Success Center · Saint-Prex (VD)</dd></div>
+      <div><dt>Courrier</dt><dd>Success Secret<br>Case postale 1355, 1001 Lausanne</dd></div>
+      <div><dt>Réseaux</dt><dd><a href="https://www.instagram.com/success_secret.ch/" target="_blank" rel="noopener">Instagram<span class="visuellement-cache"> (nouvel onglet)</span></a><a href="https://www.tiktok.com/@success.secret.6" target="_blank" rel="noopener">TikTok<span class="visuellement-cache"> (nouvel onglet)</span></a><a href="https://www.facebook.com/successsecret22" target="_blank" rel="noopener">Facebook<span class="visuellement-cache"> (nouvel onglet)</span></a><a href="https://www.youtube.com/channel/UCrVKPoJacYtIT1vxWglNp6A" target="_blank" rel="noopener">YouTube<span class="visuellement-cache"> (nouvel onglet)</span></a></dd></div>
+    </dl>
+    <div class="lieu-grille">
+      <figure class="plan" data-visuel style="margin:0">
+        <svg viewBox="0 0 800 520" role="img" aria-label="Plan simplifié de la rive nord du Léman : Genève, Saint-Prex, Morges, Lausanne" data-fx="trace">
+          <path d="M0 520 L0 330 C 70 318 120 300 170 300 C 240 300 280 250 340 232 C 400 214 430 196 470 190 C 540 180 600 150 660 150 C 720 150 770 170 800 176 L800 520 Z" fill="#1c3b73" opacity=".85"/>
+          <path data-fx-trait d="M0 330 C 70 318 120 300 170 300 C 240 300 280 250 340 232 C 400 214 430 196 470 190 C 540 180 600 150 660 150 C 720 150 770 170 800 176" fill="none" stroke="#5FE0F0" stroke-width="3"/>
+          <text x="560" y="330" fill="#9fb3e6" font-size="26" font-style="italic" font-family="Georgia, serif">Léman</text>
+          <g font-family="Arial, sans-serif" font-weight="700" font-size="20" fill="#F4F3EF">
+            <circle cx="70" cy="322" r="7" fill="#F4F3EF"/><text x="40" y="300">Genève</text>
+            <circle cx="470" cy="190" r="7" fill="#F4F3EF"/><text x="470" y="170">Morges</text>
+            <circle cx="680" cy="150" r="7" fill="#F4F3EF"/><text x="650" y="128">Lausanne</text>
+          </g>
+          <g>
+            <circle cx="390" cy="218" r="26" fill="#5FE0F0" opacity=".25"/>
+            <circle cx="390" cy="218" r="12" fill="#5FE0F0"/>
+            <text x="330" y="270" font-family="Arial, sans-serif" font-weight="800" font-size="24" fill="#5FE0F0">Saint-Prex</text>
+          </g>
+        </svg>
+        <figcaption class="plan-note">Plan illustratif</figcaption>
+      </figure>
+      <figure class="media " data-fx="parallaxe" style="--cadrage:50% 40%">
+  <picture>
+    <img src="/assets/images/contact-ouverture-1280.webp" srcset="/assets/images/contact-ouverture-640.webp 640w, /assets/images/contact-ouverture-960.webp 960w, /assets/images/contact-ouverture-1280.webp 1280w" sizes="(max-width: 760px) 92vw, 34vw" alt="Analyse de la posture d’un joueur dans la salle du Success Center" width="1280" height="1600" loading="lazy" decoding="async">
+  </picture>
+</figure>
+    </div>
+    <p class="intro" style="margin-top:24px">Saint-Prex, au bord du Léman, à côté de Morges.</p>
+  </div>
+</section>
+</main>
+<footer class="pied" id="pied">
+  <div class="conteneur pied-haut">
+    <p class="pied-devise" aria-hidden="true">Believe in <em>success.</em></p>
+    <a href="/reserver" class="bouton" data-libelle="Réserver">Réserver</a>
+  </div>
+  <div class="conteneur pied-grille">
+    <div>
+      <p class="pied-marque"><img src="/assets/images/logo-clair.svg" alt="" width="22" height="28"><strong>Success Secret</strong></p>
+      <p>Centre de performance football à Saint-Prex. Bilans, entraînement spécifique et coaching cognitif, pensés par d&#39;anciens footballeurs professionnels.</p>
+    </div>
+    <nav aria-label="Sommaire">
+      <p><strong>Sommaire</strong></p>
+      <ul><li><a href="/" data-libelle="Accueil">Accueil</a></li><li><a href="/les-bilans" data-libelle="Les bilans">Les bilans</a></li><li><a href="/coaching-cognitif" data-libelle="Coaching cognitif">Coaching cognitif</a></li><li><a href="/equipe" data-libelle="L&#39;équipe">L&#39;équipe</a></li><li><a href="/reserver" data-libelle="Réserver">Réserver</a></li><li><a href="/contact" data-libelle="Contact" aria-current="page">Contact</a></li></ul>
+    </nav>
+    <div>
+      <p><strong>Contact</strong></p>
+      <p>Écrire à<br><span class="email-texte">info@success-secret.ch</span></p>
+      <p>Saint-Prex (VD)<br>Case postale 1355, 1001 Lausanne</p>
+    </div>
+    <div>
+      <p><strong>Suivre nos activités</strong></p>
+      <ul><li><a href="https://www.instagram.com/success_secret.ch/" target="_blank" rel="noopener">Instagram<span class="visuellement-cache"> (nouvel onglet)</span></a></li><li><a href="https://www.tiktok.com/@success.secret.6" target="_blank" rel="noopener">TikTok<span class="visuellement-cache"> (nouvel onglet)</span></a></li><li><a href="https://www.facebook.com/successsecret22" target="_blank" rel="noopener">Facebook<span class="visuellement-cache"> (nouvel onglet)</span></a></li><li><a href="https://www.youtube.com/channel/UCrVKPoJacYtIT1vxWglNp6A" target="_blank" rel="noopener">YouTube<span class="visuellement-cache"> (nouvel onglet)</span></a></li></ul>
+    </div>
+  </div>
+  <div class="conteneur pied-bas">
+    <p>Mentions légales · Politique de confidentialité : à compléter</p>
+    <p>Maquette de démonstration. Réservations et formulaires simulés : rien n&#39;est envoyé.</p>
+    <p><a href="#haut" data-sans-transition>Retour en haut</a></p>
+  </div>
+</footer>
+<div data-barre-fixe>
+  <a href="/contact" class="bouton bouton--contour" data-libelle="Contact" aria-current="page">Contact</a>
+  <a class="bouton" href="/reserver" data-libelle="Réserver">Réserver</a>
+</div>
+</body>
+</html>

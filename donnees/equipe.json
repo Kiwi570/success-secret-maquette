@@ -1,0 +1,17 @@
+{
+  "fondateurs": [
+    { "nom": "Sébastien Le Neün", "role": "Co-fondateur · spécialiste NeuroTracker et Senaptec", "texte": "Ancien footballeur professionnel, référent officiel NeuroTrackerX et formateur en optimisation de la performance, dans le sensori-moteur et le cognitif.", "image": "equipe-sebastien" },
+    { "nom": "Alexandre Badibanga", "role": "Co-fondateur · coach M15-M16 Élite", "texte": "Coach spécifique technique, plus de dix ans d'expérience, passé par la Challenge League.", "image": "equipe-alexandre" },
+    { "nom": "Vincent Leclercq", "role": "Co-fondateur · expert biomédical", "texte": "Expert en orthopédie depuis 1997, spécialiste de l'articulation du genou. Il mène les bilans posturaux.", "image": "equipe-vincent" }
+  ],
+  "specialistes": [
+    { "nom": "Yann Ducret", "role": "Préparateur mental", "image": "equipe-yann" },
+    { "nom": "Paul Craciun", "role": "Physiothérapeute du sport MSc", "image": "equipe-paul" }
+  ],
+  "coachs": [
+    { "nom": "Vadim", "role": "Coach", "image": "equipe-vadim" },
+    { "nom": "Lancelot", "role": "Coach", "image": "equipe-lancelot" },
+    { "nom": "Matteo", "role": "Coach", "image": "equipe-matteo" },
+    { "nom": "Laurent", "role": "Coach", "image": "equipe-laurent" }
+  ]
+}

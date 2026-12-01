@@ -1,0 +1,241 @@
+{
+  "avertissements": [
+    "logo pris dans assets/images (logo-clair.svg) : aucun logo dans donnees/images.json, vérifier que ce n'est pas celui du socle"
+  ],
+  "cartes": [
+    {
+      "page": "accueil",
+      "langue": "fr",
+      "fichier": "assets/partage/accueil-fr.jpg",
+      "gabarit": "droite",
+      "image": "accueil-ouverture-1280.webp",
+      "poids": 59764,
+      "sujet": {
+        "x": 764,
+        "y": 197,
+        "l": 206,
+        "h": 272
+      },
+      "textes": [
+        {
+          "x": 64,
+          "y": 56,
+          "l": 280,
+          "h": 64
+        },
+        {
+          "x": 64,
+          "y": 235,
+          "l": 480,
+          "h": 193
+        },
+        {
+          "x": 64,
+          "y": 543,
+          "l": 480,
+          "h": 35
+        },
+        {
+          "x": 600,
+          "y": 0,
+          "l": 90,
+          "h": 630
+        }
+      ],
+      "recouvrement": 0
+    },
+    {
+      "page": "bilans",
+      "langue": "fr",
+      "fichier": "assets/partage/bilans-fr.jpg",
+      "gabarit": "droite",
+      "image": "bilan-postural-1600.webp",
+      "poids": 61117,
+      "sujet": {
+        "x": 601,
+        "y": 1,
+        "l": 598,
+        "h": 624
+      },
+      "textes": [
+        {
+          "x": 64,
+          "y": 56,
+          "l": 280,
+          "h": 64
+        },
+        {
+          "x": 64,
+          "y": 235,
+          "l": 480,
+          "h": 193
+        },
+        {
+          "x": 64,
+          "y": 543,
+          "l": 480,
+          "h": 35
+        }
+      ],
+      "recouvrement": 0
+    },
+    {
+      "page": "cognitif",
+      "langue": "fr",
+      "fichier": "assets/partage/cognitif-fr.jpg",
+      "gabarit": "droite",
+      "image": "cognitif-ouverture-1280.webp",
+      "poids": 50174,
+      "sujet": {
+        "x": 764,
+        "y": 157,
+        "l": 200,
+        "h": 264
+      },
+      "textes": [
+        {
+          "x": 64,
+          "y": 56,
+          "l": 280,
+          "h": 64
+        },
+        {
+          "x": 64,
+          "y": 235,
+          "l": 480,
+          "h": 193
+        },
+        {
+          "x": 64,
+          "y": 543,
+          "l": 480,
+          "h": 35
+        },
+        {
+          "x": 600,
+          "y": 0,
+          "l": 90,
+          "h": 630
+        }
+      ],
+      "recouvrement": 0
+    },
+    {
+      "page": "contact",
+      "langue": "fr",
+      "fichier": "assets/partage/contact-fr.jpg",
+      "gabarit": "droite",
+      "image": "contact-ouverture-1280.webp",
+      "poids": 78613,
+      "sujet": {
+        "x": 848,
+        "y": 273,
+        "l": 75,
+        "h": 99
+      },
+      "textes": [
+        {
+          "x": 64,
+          "y": 56,
+          "l": 280,
+          "h": 64
+        },
+        {
+          "x": 64,
+          "y": 267,
+          "l": 480,
+          "h": 129
+        },
+        {
+          "x": 64,
+          "y": 543,
+          "l": 480,
+          "h": 35
+        },
+        {
+          "x": 600,
+          "y": 0,
+          "l": 90,
+          "h": 630
+        }
+      ],
+      "recouvrement": 0
+    },
+    {
+      "page": "equipe",
+      "langue": "fr",
+      "fichier": "assets/partage/equipe-fr.jpg",
+      "gabarit": "droite",
+      "image": "equipe-ouverture-1280.webp",
+      "poids": 91824,
+      "sujet": {
+        "x": 754,
+        "y": 75,
+        "l": 176,
+        "h": 527
+      },
+      "textes": [
+        {
+          "x": 64,
+          "y": 56,
+          "l": 280,
+          "h": 64
+        },
+        {
+          "x": 64,
+          "y": 235,
+          "l": 480,
+          "h": 193
+        },
+        {
+          "x": 64,
+          "y": 543,
+          "l": 480,
+          "h": 35
+        },
+        {
+          "x": 600,
+          "y": 0,
+          "l": 90,
+          "h": 630
+        }
+      ],
+      "recouvrement": 0
+    },
+    {
+      "page": "reserver",
+      "langue": "fr",
+      "fichier": "assets/partage/reserver-fr.jpg",
+      "gabarit": "plein",
+      "image": "reserver-ouverture-1280.webp",
+      "poids": 63909,
+      "sujet": {
+        "x": 847,
+        "y": 0,
+        "l": 127,
+        "h": 167
+      },
+      "textes": [
+        {
+          "x": 64,
+          "y": 404,
+          "l": 820,
+          "h": 129
+        },
+        {
+          "x": 64,
+          "y": 547,
+          "l": 820,
+          "h": 35
+        },
+        {
+          "x": 1087,
+          "y": 518,
+          "l": 49,
+          "h": 64
+        }
+      ],
+      "recouvrement": 0
+    }
+  ]
+}

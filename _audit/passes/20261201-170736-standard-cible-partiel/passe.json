@@ -1,0 +1,17 @@
+{
+ "id": "20261201-170736-standard-cible-partiel",
+ "date": "2026-12-01T17:14:17.574Z",
+ "niveau": "standard",
+ "pages": "/,/coaching-cognitif,/contact,/les-bilans,/reserver",
+ "etapes": [
+  "fichiers",
+  "mesures",
+  "parcours"
+ ],
+ "version": "1",
+ "echecs": 0,
+ "aRegarder": 12,
+ "nonLances": 0,
+ "manquants": 0,
+ "statut": "complet"
+}
